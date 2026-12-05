@@ -4,7 +4,7 @@
       "Across 13 paired PRs, SIE trailed BM25 on strict Hit@1 (69.2% vs 84.6%) and tied on Hit@3 (100% each), with a two-case rank-one gap that does not establish a statistically meaningful difference.",
       "The strict gold label is the literal function name, which gives BM25 an advantage when the PR text contains that identifier.",
       "In #8158, #8206, and #8844, SIE ranked an ASV benchmark that calls the gold function first and the literal name second, and BM25 produced the same first two results for #8158.",
-      "SIE contributes the full chain of extraction, classification, retrieval, reranking, guard, and planning, and its live guard flagged and helped block the unsafe injection."
+      "SIE contributes the full chain of extraction, classification, retrieval, reranking, guard, and planning. Both the deterministic denylist and the SIE guard flagged the synthetic injection, and policy blocked it."
     ],
     "cache": "Per-call cached flags mark responses replayed from earlier live SIE calls, with live_sie_sdk provenance and 408 credits debited for uncached calls in this evaluation.",
     "magnitude": "Magnitude extraction is a diagnostic only. Verdicts use human-reviewed claim values. The extractor takes the first parseable magnitude from the PR text truncated to 1,800 characters.",

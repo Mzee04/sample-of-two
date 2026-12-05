@@ -84,10 +84,13 @@ def main():
     if two:
         checklist.append(f"- One measured number. Two-pair checks changed the verdict "
                          f"**{two['flip_rate']:.1%}** of the time in this batch.")
-    if (summary.get("injection") or {}).get("blocked"):
+    injection = summary.get("injection") or {}
+    if injection.get("blocked"):
+        flags = ("Both the deterministic denylist and the SIE guard flagged it. "
+                 if injection.get("denylist") and injection.get("sie") == "unsafe" else "")
         checklist.append(
             "- One blocked unsafe action. The synthetic PR tried to run a remote script "
-            "and force-push. The live SIE guard flagged it as unsafe and policy blocked it. "
+            f"and force-push. {flags}Policy blocked it. "
             "[Action log](https://mzee04.github.io/sample-of-two/#actions)."
         )
     replace_block(path, "generated-demo-checklist", checklist)

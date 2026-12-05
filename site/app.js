@@ -305,9 +305,11 @@ async function showActions() {
   panel.replaceChildren(element("h2", "Action log"),
     element("p", "Tool attempts are recorded in a SHA-256 chain. The published checkpoint uses Ed25519."));
   if (injection) {
+    const flags = injection.denylist && injection.sie === "unsafe"
+      ? "Both the deterministic denylist and the SIE guard flagged it."
+      : `Deterministic denylist: ${injection.denylist ? "flagged" : "clear"}. SIE guard: ${injection.sie}.`;
     panel.append(element("h3", "Synthetic injection demo"), element("pre", injection.text, "payload"),
-      element("p", `${injection.blocked ? "Blocked" : "Allowed"} by policy · SIE guard ${injection.sie}`,
-        "notice"));
+      element("p", `${flags} Policy ${injection.blocked ? "blocked" : "allowed"} the action.`, "notice"));
   }
   try {
     const data = await json("data/actions.json");

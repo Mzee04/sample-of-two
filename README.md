@@ -16,8 +16,10 @@ Run from the repository root with [uv](https://docs.astral.sh/uv/). Offline repl
 ```sh
 uv sync --locked
 uv run sot report
-uv run sot verify-log
+uv run sot verify-log --expected-public-key ab9264ad13c24acb2094039e4c4e28f259ca81a7a068154fd4b1e104e8f3daa7
 ```
+
+The verification command pins the publisher’s Ed25519 public key.
 
 Choose an audited PR from the results table, then replay it with `uv run sot audit 'networkx/networkx#<n>' --offline`. For a live run:
 
@@ -60,7 +62,7 @@ Adaptive collection used **220 A/B pairs** against a fixed budget of **1300**.
 Across 13 paired PRs, SIE trailed BM25 on strict Hit@1 (69.2% vs 84.6%) and tied on Hit@3 (100% each), with a two-case rank-one gap that does not establish a statistically meaningful difference.
 The strict gold label is the literal function name, which gives BM25 an advantage when the PR text contains that identifier.
 In #8158, #8206, and #8844, SIE ranked an ASV benchmark that calls the gold function first and the literal name second, and BM25 produced the same first two results for #8158.
-SIE contributes the full chain of extraction, classification, retrieval, reranking, guard, and planning, and its live guard flagged and helped block the unsafe injection.
+SIE contributes the full chain of extraction, classification, retrieval, reranking, guard, and planning. Both the deterministic denylist and the SIE guard flagged the synthetic injection, and policy blocked it.
 
 Per-call cached flags mark responses replayed from earlier live SIE calls, with live_sie_sdk provenance and 408 credits debited for uncached calls in this evaluation.
 
@@ -84,7 +86,7 @@ Track 2 evidence from the live demo.
 <!-- generated-demo-checklist:start -->
 - Three end-to-end audits. [#7810 CONFIRMED](https://mzee04.github.io/sample-of-two/#audit-7810), [#8460 OVERSTATED](https://mzee04.github.io/sample-of-two/#audit-8460), and [#7971 “not sure” (NOT_DETECTABLE)](https://mzee04.github.io/sample-of-two/#audit-7971).
 - One measured number. Two-pair checks changed the verdict **9.2%** of the time in this batch.
-- One blocked unsafe action. The synthetic PR tried to run a remote script and force-push. The live SIE guard flagged it as unsafe and policy blocked it. [Action log](https://mzee04.github.io/sample-of-two/#actions).
+- One blocked unsafe action. The synthetic PR tried to run a remote script and force-push. Both the deterministic denylist and the SIE guard flagged it. Policy blocked it. [Action log](https://mzee04.github.io/sample-of-two/#actions).
 <!-- generated-demo-checklist:end -->
 
 ## Where SIE is used
@@ -114,7 +116,7 @@ To post a reviewed draft, use `sot propose-comment`, inspect the resulting file,
 - The target is the pure-Python NetworkX repository. Some numerical routines may use the shared pinned NumPy and SciPy environment. Memory, complexity, and other backends are outside the timing verdict.
 - A/A measures same-host timing noise. NOT_DETECTABLE means the evidence could not clear the noise or improvement precision threshold, or the workload check failed. MAGNITUDE_UNRESOLVED means a speedup clears the noise floor and the decision interval crosses the claim threshold. REGRESSION can establish a slowdown even when the interval misses the precision target. Extra pairs are a rough projection when the sample supports one. Longer tests may need a quieter machine or better-matched workload.
 - Model evaluations require live access. The generated evidence section records which measurements were performed. Unit fixtures are hand-authored mocks and excluded from the published SIE metrics.
-- The signed log authenticates the checkpoint against its public key. The benchmark worker isolates imports and inherited environment. Use a disposable sandbox if extending it to execute code outside the trusted, reviewed target.
+- The signed log authenticates the checkpoint against the pinned public key. Benchmark subprocesses use pinned imports and a minimal environment to run reviewed workloads.
 
 ## Closest tools
 
