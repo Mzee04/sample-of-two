@@ -1,6 +1,7 @@
 """Render public evidence from raw measurements, with no provider calls."""
 
 from pathlib import Path
+from statistics import mean
 
 import numpy as np
 
@@ -76,6 +77,16 @@ def build(root):
                   "pairs": len(raw["ab"]), "control_pairs": len(raw["aa"]),
                   "stop_reason": raw["stop_reason"], "source": raw["source"], "sie": raw["sie"],
                   "route": raw.get("routes"), "routing_status": raw.get("routing_status")}
+        author_trials = site / f"data/{pr}-author-method.json"
+        if author_trials.is_file():
+            trials = read_json(author_trials)
+            if any(trials[role]["sha"] != case[role] for role in ("base", "head")):
+                raise ValueError(f"author-method revisions differ from audit for PR {pr}")
+            base, head = (mean(sorted(trials[role]["trials_seconds"])[:trials["top_trials"]])
+                          for role in ("base", "head"))
+            record["author_method"] = {
+                "base_seconds": base, "head_seconds": head, "effect": 1 - head / base,
+            }
         if len(raw["ab"]) >= BATCH and decision.get("matching_workload_output"):
             record["two_run"], samples = mini_experiment(
                 [row["seconds"] for row in raw["ab"]], decision, case["claimed_effect"], seed=pr)
@@ -96,6 +107,14 @@ def build(root):
         if context := notes.get("cases", {}).get(str(pr)):
             case_report += "## Interpreting this audit\n\n"
             case_report += "\n\n".join(context)
+            if check := record.get("author_method"):
+                case_report += (
+                    f"\n\nLocal author-method check: {check['base_seconds']:.3f} s base, "
+                    f"{check['head_seconds']:.3f} s head, "
+                    f"{percent(check['effect'])} elapsed-time reduction. "
+                    f"[Trial timings](https://mzee04.github.io/sample-of-two/data/"
+                    f"{pr}-author-method.json)"
+                )
             case_report += f"\n\n[Author's mini-benchmark]({case['url']})\n"
         else:
             case_report += f"{case['reproduction']}\n"

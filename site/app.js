@@ -168,6 +168,13 @@ async function showAudit() {
   for (const paragraph of caseNotes) {
     panel.append(element("p", paragraph, "audit-desc"));
   }
+  if (selected.author_method) {
+    const local = selected.author_method;
+    const readings = link("Trial timings", `data/${c.pr}-author-method.json`);
+    const outcome = element("p", `Local author-method check: ${local.base_seconds.toFixed(3)} s base, ${local.head_seconds.toFixed(3)} s head, ${fmt(local.effect)} elapsed-time reduction. `, "audit-desc");
+    outcome.append(readings);
+    panel.append(outcome);
+  }
   const details = element("div", null, "audit-details");
   details.append(detail("Reviewed benchmark", c.benchmark),
     detail("Sampling", `${selected.pairs} A/B pairs · ${selected.control_pairs} A/A pairs`),

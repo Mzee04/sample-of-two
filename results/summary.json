@@ -3245,6 +3245,11 @@
       }
     },
     {
+      "author_method": {
+        "base_seconds": 0.456356287003,
+        "effect": -1.507729336601,
+        "head_seconds": 1.144418048859
+      },
       "case": {
         "author_head": "15480eab86c1b533b49c2eac82cab81d632a56f6",
         "base": "860948df5b1f3d6f0c22d88c2b2b668c319dc3eb",

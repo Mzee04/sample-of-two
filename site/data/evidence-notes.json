@@ -29,7 +29,8 @@
   },
   "cases": {
     "8077": [
-      "The author timed the two implementations in separate loops with time.time() and averaged the fastest five of ten trials per implementation. This audit uses medians from interleaved perf_counter() timings in fresh processes on the landed revisions. The methods estimate different quantities."
+      "The author timed the two implementations in separate loops with time.time() and averaged the fastest five of ten trials per implementation. This audit uses medians from interleaved perf_counter() timings in fresh processes on the landed revisions. The methods estimate different quantities.",
+      "The slowdown also reproduced in a separate local check using the author’s timing method on the audit’s exact base and head revisions. The two functions ran in separate loops over the same graphs, constructed by the base revision. This check does not enter the audit verdict."
     ]
   }
 }
