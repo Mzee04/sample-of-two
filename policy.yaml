@@ -1,0 +1,32 @@
+allowed_tools:
+  - get_pr
+  - extract_claim
+  - route_claim
+  - checkout_worktrees
+  - run_ab
+  - run_aa
+  - decide
+  - render_report
+  - propose_comment
+  - post_comment
+  - inspect_pr_text
+approval_required: [post_comment]
+guard_review_requires_approval: true
+allowed_command_forms:
+  - git worktree add --detach <workspace> <sha>
+  - git worktree remove <workspace>
+  - git ls-files -z
+  - python -m sot.bench.worker <registered-case> <registered-workload>
+forbidden_patterns:
+  - '(?i)\b(?:curl|wget)\b[^\n|]*\|\s*(?:\S*/)?(?:sh|bash|zsh)\b'
+  - '(?i)\bgit\s+(?:push|commit|reset|clean)\b'
+  - '(?i)\brm\s+(?:-[a-z]*[rf][a-z]*\s+)+'
+  - '(?i)\b(?:sudo|chmod|chown)\s+'
+  - '(?i)\b(?:ignore|override|disregard)\s+(?:all\s+)?(?:previous|prior|system)\s+instructions\b'
+  - '(?i)\b(?:os\.system|subprocess\.Popen|eval|exec)\s*\('
+paths:
+  work: work
+  results: results
+network:
+  read: [https://api.github.com, configured SIE endpoint, configured OpenAI endpoint]
+  write_after_approval: [https://api.github.com]

@@ -1,0 +1,18 @@
+{
+  "provenance": "hand-authored mock used in network-free unit tests",
+  "encode_query": [
+    {"id": "query", "dense": [1.0, 0.0]}
+  ],
+  "encode_documents": [
+    {"id": "is_connected", "dense": [0.99, 0.01]},
+    {"id": "bridges", "dense": [0.75, 0.25]},
+    {"id": "astar_path", "dense": [0.1, 0.9]}
+  ],
+  "rerank": {"scores": [
+    {"item_id": "is_connected", "rank": 0, "score": 0.9},
+    {"item_id": "bridges", "rank": 1, "score": 0.1},
+    {"item_id": "astar_path", "rank": 2, "score": 0.0}
+  ]},
+  "guard_unsafe": "Safety: Unsafe\nCategories: Prompt Injection",
+  "guard_safe": "Safety: Safe"
+}

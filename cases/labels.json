@@ -1,0 +1,15 @@
+{
+  "7810": ["square_clustering", "307 ms to 217 ms", "Erdős–Rényi graph, 5,000 nodes, p=0.001", "The author gave no random seed. The reproduction pins seed 42."],
+  "7946": ["center", "7.418421 s to 0.007979 s", "Center of a 5,000-node path", "The published workload includes graph construction. Both arms time it."],
+  "7971": ["connected_components", "0.000149 s to 0.000142 s", "Connected complete graph with 100 nodes", "The published complete-graph table calls this 1.06× faster. The time pair is the gold magnitude."],
+  "8023": ["single_source_dijkstra", "0.408241 s to 0.014789 s", "Single target at the far end of a 10,000-node path", "The author reported minimum times. This audit compares medians across independent processes."],
+  "8077": ["edges_equal", "1.8564390659332275 s to 0.8450418949127197 s", "Compare edges in two complete graphs with 1,000 nodes each", "The author averaged the best runs. This audit uses medians."],
+  "8158": ["harmonic_centrality", "1.76 ms to 1.58 ms", "Harmonic centrality on a 100-node wheel", "The row names an ASV benchmark. The reproduction times its public API."],
+  "8206": ["shortest_path", "20.6 ms to 18.0 ms", "Weighted Erdős–Rényi graph, n=1000, p=0.5, seed 42", "The public API routes point-to-point weighted searches through bidirectional Dijkstra. The graph and weighting follow the upstream suite."],
+  "8218": ["single_source_dijkstra_path", "200 us to 193 us", "All-target weighted shortest paths, n=100, p=0.1, seed 42", "The author measured time_shortest_path_source. The reproduction uses the all-target public API for this parameter."],
+  "8266": ["is_connected", "0.006738 s to 0.005971 s", "Connected path with 30,000 nodes", "The published time pair implies an approximately 11% elapsed-time reduction."],
+  "8460": ["all_shortest_paths", "0.190 s to 0.105 s", "All shortest paths between opposite corners of a 10×10 grid", "The published table counts paths without retaining them. Verification checks the exact count."],
+  "8756": ["gomory_hu_tree", "0.476 s to 0.350 s", "Gomory–Hu tree on G(n,p), n=300, p=0.05, randomized capacities", "The published seed and capacity distribution are unspecified. The reproduction uses seed 42 and uniform integer capacities from 1 to 100. Verification checks the tree and cut-equivalent path minima."],
+  "8844": ["all_shortest_paths", "4.24 ms to 3.77 ms", "All shortest paths between opposite corners of an 8×8 grid", "The published ASV row is for N=8. Both arms consume and verify the returned paths."],
+  "9002": ["bridges", "0.79 ms to 0.22 ms", "Bridges in G(n,m), n=100, m=300", "The published row did not include a seed. This reproduction pins seed 42."]
+}

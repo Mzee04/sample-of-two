@@ -1,0 +1,30 @@
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  tests:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+      - uses: astral-sh/setup-uv@68559e99cc807c1eb7e9238fd43a15bba460eec2 # v10.3.3
+        with:
+          version: 0.11.25
+      - run: uv sync --locked
+      - run: uv run --frozen --offline ruff check .
+      - run: uv run --frozen --offline pytest
+      - run: uv run --frozen --offline sot --help
+      - run: node --check site/app.js
+      - run: |
+          test "$(sed -n '1s/:.*//p;2s/:.*//p;3s/:.*//p;4s/:.*//p' README.md)" = "$(printf 'Workflow\nInput\nAction\nProof')"
+          git check-ignore -q .env
+          rg -Fx 'Superlinked has permission to republish this project as an example.' README.md
+      - run: |
+          if test -f results/action_log.signature.json; then
+            uv run --frozen --offline sot verify-log
+            uv run --frozen --offline sot report
+            git diff --exit-code -- results site/data
+          fi
