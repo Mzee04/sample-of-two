@@ -83,8 +83,11 @@ def audit(pr: str, offline: bool = False, max_pairs: int = 100, seconds: float =
     typer.echo(f"{len(raw['ab'])} A/B pairs · {len(raw['aa'])} A/A pairs · {decision['reason']}")
     if decision["verdict"] == "NOT_DETECTABLE":
         extra = decision.get("extra_pairs")
-        typer.echo("I'm not sure. "
-                   f"Estimated additional pairs: {extra if extra is not None else 'unavailable'}.")
+        if extra is None:
+            typer.echo("I'm not sure. An additional-pair estimate is unavailable.")
+        else:
+            typer.echo(f"I'm not sure. Estimated additional pairs: {extra} "
+                       f"({decision['extra_ab_pairs']} A/B and {decision['extra_aa_pairs']} A/A).")
     print_json(decision)
 
 

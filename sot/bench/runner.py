@@ -173,5 +173,5 @@ def decide_raw(raw, claimed):
     assessment["matching_workload_output"] = len(proof) == 1
     if len(proof) != 1:
         assessment.update(verdict="NOT_DETECTABLE", reason="functional output differed",
-                          extra_pairs=None)
+                          extra_pairs=None, extra_ab_pairs=None, extra_aa_pairs=None)
     return assessment

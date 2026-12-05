@@ -1,0 +1,180 @@
+{
+  "catalog_size": 71,
+  "diff_context": false,
+  "keyword": {
+    "hit_at_1": 0.8461538461538461,
+    "hit_at_3": 1
+  },
+  "rows": [
+    {
+      "gold": "square_clustering",
+      "gold_effect": 0.2931596091205212,
+      "keyword": {
+        "latency_seconds": 0.0018917909983429126,
+        "ranking": [
+          "square_clustering",
+          "single_source_dijkstra",
+          "center"
+        ]
+      },
+      "pr": 7810
+    },
+    {
+      "gold": "center",
+      "gold_effect": 0.9989244341888928,
+      "keyword": {
+        "latency_seconds": 0.0015476249973289669,
+        "ranking": [
+          "center",
+          "distance_measures.RandomUnlabeledTree.time_tree_center",
+          "distance_measures.RandomUnlabeledTree.time_center"
+        ]
+      },
+      "pr": 7946
+    },
+    {
+      "gold": "connected_components",
+      "gold_effect": 0.0469798657718119,
+      "keyword": {
+        "latency_seconds": 0.001747916998283472,
+        "ranking": [
+          "connected_components",
+          "shortest_path",
+          "single_source_dijkstra_path"
+        ]
+      },
+      "pr": 7971
+    },
+    {
+      "gold": "single_source_dijkstra",
+      "gold_effect": 0.9637738492704064,
+      "keyword": {
+        "latency_seconds": 0.0022569590000784956,
+        "ranking": [
+          "single_source_dijkstra",
+          "single_source_dijkstra_path",
+          "benchmark_shortest_path.UndirectedGraphAtlasSevenNodesConnected.time_multi_source_dijkstra_over_atlas"
+        ]
+      },
+      "pr": 8023
+    },
+    {
+      "gold": "edges_equal",
+      "gold_effect": 0.5448049384330753,
+      "keyword": {
+        "latency_seconds": 0.0015075420014909469,
+        "ranking": [
+          "edges_equal",
+          "benchmark_shortest_path.UndirectedGraphAtlasSevenNodesConnected.time_multi_source_dijkstra_over_atlas",
+          "gomory_hu_tree"
+        ]
+      },
+      "pr": 8077
+    },
+    {
+      "gold": "harmonic_centrality",
+      "gold_effect": 0.10227272727272729,
+      "keyword": {
+        "latency_seconds": 0.0016262909994111396,
+        "ranking": [
+          "benchmark_harmonic_centrality.HarmonicCentralityBenchmarks.time_harmonic_centrality_node_subset",
+          "harmonic_centrality",
+          "benchmark_harmonic_centrality.HarmonicCentralityBenchmarks.time_harmonic_centrality_single_node"
+        ]
+      },
+      "pr": 8158
+    },
+    {
+      "gold": "shortest_path",
+      "gold_effect": 0.12621359223300965,
+      "keyword": {
+        "latency_seconds": 0.0015795420003996696,
+        "ranking": [
+          "single_source_dijkstra_path",
+          "shortest_path",
+          "single_source_dijkstra"
+        ]
+      },
+      "pr": 8206
+    },
+    {
+      "gold": "single_source_dijkstra_path",
+      "gold_effect": 0.03499999999999992,
+      "keyword": {
+        "latency_seconds": 0.0013921659992774948,
+        "ranking": [
+          "single_source_dijkstra_path",
+          "shortest_path",
+          "single_source_dijkstra"
+        ]
+      },
+      "pr": 8218
+    },
+    {
+      "gold": "is_connected",
+      "gold_effect": 0.11383199762540819,
+      "keyword": {
+        "latency_seconds": 0.0009004579987959005,
+        "ranking": [
+          "is_connected",
+          "connected_components",
+          "single_source_dijkstra"
+        ]
+      },
+      "pr": 8266
+    },
+    {
+      "gold": "all_shortest_paths",
+      "gold_effect": 0.44736842105263164,
+      "keyword": {
+        "latency_seconds": 0.0021887920011067763,
+        "ranking": [
+          "all_shortest_paths",
+          "single_source_dijkstra_path",
+          "single_source_dijkstra"
+        ]
+      },
+      "pr": 8460
+    },
+    {
+      "gold": "gomory_hu_tree",
+      "gold_effect": 0.26470588235294124,
+      "keyword": {
+        "latency_seconds": 0.002506083001208026,
+        "ranking": [
+          "gomory_hu_tree",
+          "single_source_dijkstra",
+          "center"
+        ]
+      },
+      "pr": 8756
+    },
+    {
+      "gold": "all_shortest_paths",
+      "gold_effect": 0.11084905660377375,
+      "keyword": {
+        "latency_seconds": 0.0008838329995342065,
+        "ranking": [
+          "all_shortest_paths",
+          "single_source_dijkstra_path",
+          "benchmark_shortest_path.AllShortestPathsGrid.time_all_shortest_paths"
+        ]
+      },
+      "pr": 8844
+    },
+    {
+      "gold": "bridges",
+      "gold_effect": 0.7215189873417722,
+      "keyword": {
+        "latency_seconds": 0.001065042000846006,
+        "ranking": [
+          "bridges",
+          "edges_equal",
+          "center"
+        ]
+      },
+      "pr": 9002
+    }
+  ],
+  "sie": null
+}

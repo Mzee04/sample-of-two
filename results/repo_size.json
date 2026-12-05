@@ -1,0 +1,7 @@
+{
+  "lines": 312233,
+  "method": "git ls-files -z, non-binary regular files, byte splitlines",
+  "repository": "networkx/networkx",
+  "sha": "b09a78d3536eb08b0874abe621c22eb7771a5c7c",
+  "tracked_text_files": 946
+}

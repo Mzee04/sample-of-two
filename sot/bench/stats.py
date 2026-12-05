@@ -24,6 +24,8 @@ class Decision:
     aa_noise_floor: float
     min_detectable_effect: float
     extra_pairs: int | None
+    extra_ab_pairs: int | None
+    extra_aa_pairs: int | None
     mann_whitney_p: float
     rank_biserial: float
     reason: str
@@ -85,18 +87,26 @@ def analyze(pairs, aa, claimed, *, max_pairs=100, seed=17, diagnostics=True, noi
     elif verdict == "NOT_DETECTABLE":
         reason = "the adjusted interval overlaps the measured A/A noise band"
     radius = max(effect - decision_ci[0], decision_ci[1] - effect)
-    # For an inconclusive estimate, quantify sensitivity to the advertised effect
-    # if the observed effect is inside the control band.
+    # If the observed effect is buried in the control, project sensitivity
+    # to the author's claim. Retain observed A/A bias as a persistent floor.
     target = abs(effect) if abs(effect) > noise else abs(claimed)
-    margin = min(TARGET_HALF_WIDTH, target - noise)
-    extra = None
+    control_bias = abs(float(reduction(control)))
+    margin = min(TARGET_HALF_WIDTH, (target - control_bias) / 2)
+    extra_ab = extra_aa = extra = None
     if verdict == "NOT_DETECTABLE" and margin > 0 and not noisy:
-        projected = ceil(len(values) * (max(radius, half_width) / margin) ** 2)
-        extra = max(BATCH, BATCH * ceil((projected - len(values)) / BATCH))
+        def projected_extra(count, observed_width):
+            total = ceil(count * (observed_width / margin) ** 2)
+            return max(0, BATCH * ceil((total - count) / BATCH))
+
+        extra_ab = projected_extra(len(values), radius)
+        extra_aa = projected_extra(len(control), max(0, noise - control_bias))
+        if extra_aa + extra_ab == 0:
+            extra_ab = BATCH
+        extra = extra_aa + extra_ab
     test = mannwhitneyu(values[:, 0], values[:, 1], alternative="two-sided") if diagnostics else None
     return asdict(Decision(
         verdict, effect, 1 / (1 - effect), ci.tolist(), decision_ci.tolist(),
-        half_width, noise, float(noise + radius), extra,
+        half_width, noise, float(noise + radius), extra, extra_ab, extra_aa,
         float(test.pvalue) if test else 1.0,
         float(2 * test.statistic / len(values) ** 2 - 1) if test else 0.0,
         reason,
