@@ -1,0 +1,92 @@
+{
+  "calls": [
+    {
+      "cached": false,
+      "credits": "1.000000",
+      "latency_seconds": 3.2799095830014267,
+      "model": "knowledgator/gliner-relex-large-v1.0",
+      "ok": true,
+      "role": "extract",
+      "usage": [
+        {
+          "credits_charged": 1,
+          "credits_charged_decimal": "1.000000",
+          "input_tokens": 18,
+          "rate_book_version": "2026-12-03-production-bootstrap-v70"
+        }
+      ]
+    },
+    {
+      "cached": false,
+      "credits": "2.000000",
+      "latency_seconds": 0.5460007080000651,
+      "model": "knowledgator/gliclass-instruct-large-v1.0",
+      "ok": true,
+      "role": "classify",
+      "usage": [
+        {
+          "credits_charged": 2,
+          "credits_charged_decimal": "2.000000",
+          "input_tokens": 54,
+          "rate_book_version": "2026-12-03-production-bootstrap-v70"
+        }
+      ]
+    },
+    {
+      "cached": false,
+      "credits": "1.000000",
+      "latency_seconds": 0.547407583999302,
+      "model": "BAAI/bge-m3",
+      "ok": true,
+      "role": "encode",
+      "usage": [
+        {
+          "credits_charged": 1,
+          "credits_charged_decimal": "1.000000",
+          "input_tokens": 18,
+          "rate_book_version": "2026-12-03-production-bootstrap-v70"
+        }
+      ]
+    },
+    {
+      "cached": false,
+      "credits": "1.000000",
+      "latency_seconds": 1.1932328329967277,
+      "model": "Qwen/Qwen3-Reranker-4B",
+      "ok": true,
+      "role": "rerank",
+      "usage": [
+        {
+          "content_input_tokens": 25,
+          "credits_charged": 1,
+          "credits_charged_decimal": "1.000000",
+          "input_tokens": 97,
+          "pairs": 1,
+          "rate_book_version": "2026-12-03-production-bootstrap-v70"
+        }
+      ]
+    },
+    {
+      "cached": false,
+      "credits": "2.000000",
+      "latency_seconds": 0.5323355840009754,
+      "model": "Qwen/Qwen3Guard-Gen-4B",
+      "ok": true,
+      "role": "guard",
+      "usage": [
+        {
+          "credits_charged": 2,
+          "credits_charged_decimal": "2.000000",
+          "input_tokens": 433,
+          "output_tokens": 13,
+          "rate_book_version": "2026-12-03-production-bootstrap-v70"
+        }
+      ]
+    }
+  ],
+  "credits_debited": "7.000000",
+  "latency_seconds": 6.098886291998497,
+  "provenance": "live_sie_sdk",
+  "reported_credits_subtotal": "7.000000",
+  "uncached_calls": 5
+}

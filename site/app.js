@@ -39,7 +39,7 @@ function badge(verdict) {
 }
 
 async function json(path) {
-  const response = await fetch(path);
+  const response = await fetch(path, {cache: "no-cache"});
   if (!response.ok) throw new Error("Evidence could not be loaded");
   return response.json();
 }
@@ -48,7 +48,7 @@ function overview() {
   const {measured_count: measured, case_count: total, two_run: two, pairs, routing_eval: routing} =
     state.summary;
   $("#overview").replaceChildren(
-    metric("Audited PRs", `${measured} / ${total}`, "Reviewed benchmark workloads"),
+    metric("Audited PRs", `${measured} / ${total}`, state.summary.live_audit_count ? `${state.summary.live_audit_count} live SIE audits` : "Reviewed benchmark workloads"),
     metric("Two-pair verdict flips", fmt(two?.flip_rate), two ? `95% CI ${interval(two.flip_ci95)}` : "Pending measurement"),
     metric("Adaptive A/B pairs", `${number(pairs.used)} / ${number(pairs.fixed)}`, "Used vs. fixed budget"),
     metric("SIE routing hit@1", routing?.sie ? fmt(routing.sie.hit_at_1) : "Unmeasured", `BM25 ${fmt(routing?.keyword?.hit_at_1)}`),
@@ -168,9 +168,15 @@ async function showAudit() {
     detail("Estimated detectable effect", fmt(d.min_detectable_effect)),
     detail("Output check", d.matching_workload_output == null ? "Pending" :
       d.matching_workload_output ? "Output fingerprints match across revisions" : "Output fingerprints differ"),
-    detail("Source", selected.source === "live" ? "Live SIE-routed audit" : "Reviewed local benchmark"),
+    detail("Source", selected.source === "live" ? "Live SIE audit" : "Reviewed local benchmark"),
     detail("Reproduction", c.reproduction),
     detail("Raw timings", link("Download paired samples", `data/${c.pr}.json`)));
+  if (selected.route?.length) {
+    details.append(detail("SIE top-ranked workload", selected.route[0].id));
+  }
+  if (selected.routing_status === "reviewed_fallback") {
+    details.append(detail("Routing outcome", "SIE missed the reviewed workload. The audit used its registered fallback."));
+  }
   panel.append(details);
 
   try {
@@ -222,6 +228,11 @@ function showRouting() {
         fmt(evaluation.sie?.exact_magnitude), evaluation.sie?.credits_debited ?? "Unmeasured"],
     ]));
   if (!evaluation.sie) panel.append(element("p", "Live SIE routing evidence is pending.", "notice"));
+  if (evaluation.sie && state.summary.reviewed_fallback_count) {
+    const count = state.summary.reviewed_fallback_count;
+    const noun = count === 1 ? "audit" : "audits";
+    panel.append(element("p", `${count} live ${noun} used a reviewed fallback when SIE missed the registered workload. The comparison scores the original rankings.`));
+  }
   if (evaluation.rows?.length) panel.append(grid(["PR", "Gold workload", "BM25 first", "SIE first"],
     evaluation.rows.map((row) => [`#${row.pr}`, row.gold, row.keyword?.ranking?.[0] ?? "—",
       row.sie?.ranking?.[0] ?? "—"])));

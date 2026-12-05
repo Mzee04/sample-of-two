@@ -4,6 +4,6 @@ Optimize `_build_paths_from_predecessors` stack logic for 30-40% speedup — 0.1
 
 **OVERSTATED**. the adjusted interval clears the measured A/A noise floor.
 
-Measured +34.5% with 95% interval [+33.2%, +36.2%]. Collected 10 A/B pairs and 10 A/A pairs.
+Measured +35.1% with 95% interval [+34.8%, +35.6%]. Collected 10 A/B pairs and 10 A/A pairs.
 
 The published table counts paths without retaining them. Verification checks the exact count.

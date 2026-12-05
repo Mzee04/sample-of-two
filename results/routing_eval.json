@@ -10,171 +10,1419 @@
       "gold": "square_clustering",
       "gold_effect": 0.2931596091205212,
       "keyword": {
-        "latency_seconds": 0.0018917909983429126,
+        "latency_seconds": 0.0014502499980153516,
         "ranking": [
           "square_clustering",
           "single_source_dijkstra",
           "center"
         ]
       },
-      "pr": 7810
+      "pr": 7810,
+      "sie": {
+        "meter": {
+          "calls": [
+            {
+              "cached": true,
+              "credits": "0",
+              "latency_seconds": 0.0002876250000554137,
+              "model": "knowledgator/gliclass-instruct-large-v1.0",
+              "ok": true,
+              "role": "classify",
+              "usage": []
+            },
+            {
+              "cached": true,
+              "credits": "0",
+              "latency_seconds": 0.00016362500173272565,
+              "model": "knowledgator/gliner-relex-large-v1.0",
+              "ok": true,
+              "role": "extract",
+              "usage": []
+            },
+            {
+              "cached": true,
+              "credits": "0",
+              "latency_seconds": 0.000257874999078922,
+              "model": "BAAI/bge-m3",
+              "ok": true,
+              "role": "encode",
+              "usage": []
+            },
+            {
+              "cached": true,
+              "credits": "0",
+              "latency_seconds": 0.002660042002389673,
+              "model": "BAAI/bge-m3",
+              "ok": true,
+              "role": "encode",
+              "usage": []
+            },
+            {
+              "cached": true,
+              "credits": "0",
+              "latency_seconds": 0.0025525000019115396,
+              "model": "BAAI/bge-m3",
+              "ok": true,
+              "role": "encode",
+              "usage": []
+            },
+            {
+              "cached": true,
+              "credits": "0",
+              "latency_seconds": 0.0025245420038118027,
+              "model": "BAAI/bge-m3",
+              "ok": true,
+              "role": "encode",
+              "usage": []
+            },
+            {
+              "cached": true,
+              "credits": "0",
+              "latency_seconds": 0.00017033400217769668,
+              "model": "Qwen/Qwen3-Reranker-4B",
+              "ok": true,
+              "role": "rerank",
+              "usage": []
+            }
+          ],
+          "credits_debited": null,
+          "latency_seconds": 0.008616543011157773,
+          "provenance": "live_sie_sdk",
+          "reported_credits_subtotal": null,
+          "uncached_calls": 0
+        },
+        "normalized_magnitude": null,
+        "ranking": [
+          "square_clustering",
+          "benchmark_algorithms.AlgorithmBenchmarksConnectedGraphsOnly.time_square_clustering",
+          "connected_components"
+        ]
+      }
     },
     {
       "gold": "center",
       "gold_effect": 0.9989244341888928,
       "keyword": {
-        "latency_seconds": 0.0015476249973289669,
+        "latency_seconds": 0.0014691250034957193,
         "ranking": [
           "center",
           "distance_measures.RandomUnlabeledTree.time_tree_center",
           "distance_measures.RandomUnlabeledTree.time_center"
         ]
       },
-      "pr": 7946
+      "pr": 7946,
+      "sie": {
+        "meter": {
+          "calls": [
+            {
+              "cached": true,
+              "credits": "0",
+              "latency_seconds": 0.00011491699842736125,
+              "model": "knowledgator/gliclass-instruct-large-v1.0",
+              "ok": true,
+              "role": "classify",
+              "usage": []
+            },
+            {
+              "cached": true,
+              "credits": "0",
+              "latency_seconds": 0.0001363340052193962,
+              "model": "knowledgator/gliner-relex-large-v1.0",
+              "ok": true,
+              "role": "extract",
+              "usage": []
+            },
+            {
+              "cached": true,
+              "credits": "0",
+              "latency_seconds": 0.0002529580015107058,
+              "model": "BAAI/bge-m3",
+              "ok": true,
+              "role": "encode",
+              "usage": []
+            },
+            {
+              "cached": true,
+              "credits": "0",
+              "latency_seconds": 0.0022079590053181164,
+              "model": "BAAI/bge-m3",
+              "ok": true,
+              "role": "encode",
+              "usage": []
+            },
+            {
+              "cached": true,
+              "credits": "0",
+              "latency_seconds": 0.002158041999791749,
+              "model": "BAAI/bge-m3",
+              "ok": true,
+              "role": "encode",
+              "usage": []
+            },
+            {
+              "cached": true,
+              "credits": "0",
+              "latency_seconds": 0.0021950829977868125,
+              "model": "BAAI/bge-m3",
+              "ok": true,
+              "role": "encode",
+              "usage": []
+            },
+            {
+              "cached": true,
+              "credits": "0",
+              "latency_seconds": 0.00011900000390596688,
+              "model": "Qwen/Qwen3-Reranker-4B",
+              "ok": true,
+              "role": "rerank",
+              "usage": []
+            }
+          ],
+          "credits_debited": null,
+          "latency_seconds": 0.007184293011960108,
+          "provenance": "live_sie_sdk",
+          "reported_credits_subtotal": null,
+          "uncached_calls": 0
+        },
+        "normalized_magnitude": 0.999,
+        "ranking": [
+          "center",
+          "distance_measures.RandomUnlabeledTree.time_center",
+          "distance_measures.RandomUnlabeledTree.time_tree_center"
+        ]
+      }
     },
     {
       "gold": "connected_components",
       "gold_effect": 0.0469798657718119,
       "keyword": {
-        "latency_seconds": 0.001747916998283472,
+        "latency_seconds": 0.001649834004638251,
         "ranking": [
           "connected_components",
           "shortest_path",
           "single_source_dijkstra_path"
         ]
       },
-      "pr": 7971
+      "pr": 7971,
+      "sie": {
+        "meter": {
+          "calls": [
+            {
+              "cached": true,
+              "credits": "0",
+              "latency_seconds": 0.00011654200352495536,
+              "model": "knowledgator/gliclass-instruct-large-v1.0",
+              "ok": true,
+              "role": "classify",
+              "usage": []
+            },
+            {
+              "cached": true,
+              "credits": "0",
+              "latency_seconds": 0.00011233399709453806,
+              "model": "knowledgator/gliner-relex-large-v1.0",
+              "ok": true,
+              "role": "extract",
+              "usage": []
+            },
+            {
+              "cached": true,
+              "credits": "0",
+              "latency_seconds": 0.00023291599791264161,
+              "model": "BAAI/bge-m3",
+              "ok": true,
+              "role": "encode",
+              "usage": []
+            },
+            {
+              "cached": true,
+              "credits": "0",
+              "latency_seconds": 0.0022312910004984587,
+              "model": "BAAI/bge-m3",
+              "ok": true,
+              "role": "encode",
+              "usage": []
+            },
+            {
+              "cached": true,
+              "credits": "0",
+              "latency_seconds": 0.0023489590021199547,
+              "model": "BAAI/bge-m3",
+              "ok": true,
+              "role": "encode",
+              "usage": []
+            },
+            {
+              "cached": true,
+              "credits": "0",
+              "latency_seconds": 0.002170500003558118,
+              "model": "BAAI/bge-m3",
+              "ok": true,
+              "role": "encode",
+              "usage": []
+            },
+            {
+              "cached": true,
+              "credits": "0",
+              "latency_seconds": 0.0001578330047777854,
+              "model": "Qwen/Qwen3-Reranker-4B",
+              "ok": true,
+              "role": "rerank",
+              "usage": []
+            }
+          ],
+          "credits_debited": null,
+          "latency_seconds": 0.007370375009486452,
+          "provenance": "live_sie_sdk",
+          "reported_credits_subtotal": null,
+          "uncached_calls": 0
+        },
+        "normalized_magnitude": 0.997275204359673,
+        "ranking": [
+          "connected_components",
+          "is_connected",
+          "shortest_path"
+        ]
+      }
     },
     {
       "gold": "single_source_dijkstra",
       "gold_effect": 0.9637738492704064,
       "keyword": {
-        "latency_seconds": 0.0022569590000784956,
+        "latency_seconds": 0.0019150830048602074,
         "ranking": [
           "single_source_dijkstra",
           "single_source_dijkstra_path",
           "benchmark_shortest_path.UndirectedGraphAtlasSevenNodesConnected.time_multi_source_dijkstra_over_atlas"
         ]
       },
-      "pr": 8023
+      "pr": 8023,
+      "sie": {
+        "meter": {
+          "calls": [
+            {
+              "cached": false,
+              "credits": "4.000000",
+              "latency_seconds": 0.4262197499992908,
+              "model": "knowledgator/gliclass-instruct-large-v1.0",
+              "ok": true,
+              "role": "classify",
+              "usage": [
+                {
+                  "credits_charged": 4,
+                  "credits_charged_decimal": "4.000000",
+                  "input_tokens": 192,
+                  "rate_book_version": "2026-12-03-production-bootstrap-v70"
+                }
+              ]
+            },
+            {
+              "cached": true,
+              "credits": "0",
+              "latency_seconds": 0.00017220799782080576,
+              "model": "knowledgator/gliner-relex-large-v1.0",
+              "ok": true,
+              "role": "extract",
+              "usage": []
+            },
+            {
+              "cached": true,
+              "credits": "0",
+              "latency_seconds": 0.0002649999951245263,
+              "model": "BAAI/bge-m3",
+              "ok": true,
+              "role": "encode",
+              "usage": []
+            },
+            {
+              "cached": true,
+              "credits": "0",
+              "latency_seconds": 0.0022916250018170103,
+              "model": "BAAI/bge-m3",
+              "ok": true,
+              "role": "encode",
+              "usage": []
+            },
+            {
+              "cached": true,
+              "credits": "0",
+              "latency_seconds": 0.002210582999396138,
+              "model": "BAAI/bge-m3",
+              "ok": true,
+              "role": "encode",
+              "usage": []
+            },
+            {
+              "cached": true,
+              "credits": "0",
+              "latency_seconds": 0.0021901250001974404,
+              "model": "BAAI/bge-m3",
+              "ok": true,
+              "role": "encode",
+              "usage": []
+            },
+            {
+              "cached": true,
+              "credits": "0",
+              "latency_seconds": 0.00014345900126500055,
+              "model": "Qwen/Qwen3-Reranker-4B",
+              "ok": true,
+              "role": "rerank",
+              "usage": []
+            }
+          ],
+          "credits_debited": "4.000000",
+          "latency_seconds": 0.4334927499949117,
+          "provenance": "live_sie_sdk",
+          "reported_credits_subtotal": "4.000000",
+          "uncached_calls": 1
+        },
+        "normalized_magnitude": 0.98,
+        "ranking": [
+          "single_source_dijkstra",
+          "benchmark_algorithms.WeightedGraphBenchmark.time_weighted_single_source_dijkstra",
+          "single_source_dijkstra_path"
+        ]
+      }
     },
     {
       "gold": "edges_equal",
       "gold_effect": 0.5448049384330753,
       "keyword": {
-        "latency_seconds": 0.0015075420014909469,
+        "latency_seconds": 0.0011582090010051616,
         "ranking": [
           "edges_equal",
           "benchmark_shortest_path.UndirectedGraphAtlasSevenNodesConnected.time_multi_source_dijkstra_over_atlas",
           "gomory_hu_tree"
         ]
       },
-      "pr": 8077
+      "pr": 8077,
+      "sie": {
+        "meter": {
+          "calls": [
+            {
+              "cached": false,
+              "credits": "4.000000",
+              "latency_seconds": 0.509834457996476,
+              "model": "knowledgator/gliclass-instruct-large-v1.0",
+              "ok": true,
+              "role": "classify",
+              "usage": [
+                {
+                  "credits_charged": 4,
+                  "credits_charged_decimal": "4.000000",
+                  "input_tokens": 210,
+                  "rate_book_version": "2026-12-03-production-bootstrap-v70"
+                }
+              ]
+            },
+            {
+              "cached": true,
+              "credits": "0",
+              "latency_seconds": 0.00017591699725016952,
+              "model": "knowledgator/gliner-relex-large-v1.0",
+              "ok": true,
+              "role": "extract",
+              "usage": []
+            },
+            {
+              "cached": true,
+              "credits": "0",
+              "latency_seconds": 0.0002547920012148097,
+              "model": "BAAI/bge-m3",
+              "ok": true,
+              "role": "encode",
+              "usage": []
+            },
+            {
+              "cached": true,
+              "credits": "0",
+              "latency_seconds": 0.0023934170021675527,
+              "model": "BAAI/bge-m3",
+              "ok": true,
+              "role": "encode",
+              "usage": []
+            },
+            {
+              "cached": true,
+              "credits": "0",
+              "latency_seconds": 0.0022898329989402555,
+              "model": "BAAI/bge-m3",
+              "ok": true,
+              "role": "encode",
+              "usage": []
+            },
+            {
+              "cached": true,
+              "credits": "0",
+              "latency_seconds": 0.0025974999953177758,
+              "model": "BAAI/bge-m3",
+              "ok": true,
+              "role": "encode",
+              "usage": []
+            },
+            {
+              "cached": true,
+              "credits": "0",
+              "latency_seconds": 0.00021179099712753668,
+              "model": "Qwen/Qwen3-Reranker-4B",
+              "ok": true,
+              "role": "rerank",
+              "usage": []
+            }
+          ],
+          "credits_debited": "4.000000",
+          "latency_seconds": 0.5177577079884941,
+          "provenance": "live_sie_sdk",
+          "reported_credits_subtotal": "4.000000",
+          "uncached_calls": 1
+        },
+        "normalized_magnitude": 0.5,
+        "ranking": [
+          "edges_equal",
+          "bridges",
+          "benchmark_classes.GraphBenchmark.time_remove_edges_from"
+        ]
+      }
     },
     {
       "gold": "harmonic_centrality",
       "gold_effect": 0.10227272727272729,
       "keyword": {
-        "latency_seconds": 0.0016262909994111396,
+        "latency_seconds": 0.0012428750051185489,
         "ranking": [
           "benchmark_harmonic_centrality.HarmonicCentralityBenchmarks.time_harmonic_centrality_node_subset",
           "harmonic_centrality",
           "benchmark_harmonic_centrality.HarmonicCentralityBenchmarks.time_harmonic_centrality_single_node"
         ]
       },
-      "pr": 8158
+      "pr": 8158,
+      "sie": {
+        "meter": {
+          "calls": [
+            {
+              "cached": false,
+              "credits": "4.000000",
+              "latency_seconds": 0.420896374998847,
+              "model": "knowledgator/gliclass-instruct-large-v1.0",
+              "ok": true,
+              "role": "classify",
+              "usage": [
+                {
+                  "credits_charged": 4,
+                  "credits_charged_decimal": "4.000000",
+                  "input_tokens": 159,
+                  "rate_book_version": "2026-12-03-production-bootstrap-v70"
+                }
+              ]
+            },
+            {
+              "cached": true,
+              "credits": "0",
+              "latency_seconds": 0.0005265840009087697,
+              "model": "knowledgator/gliner-relex-large-v1.0",
+              "ok": true,
+              "role": "extract",
+              "usage": []
+            },
+            {
+              "cached": true,
+              "credits": "0",
+              "latency_seconds": 0.0002637089928612113,
+              "model": "BAAI/bge-m3",
+              "ok": true,
+              "role": "encode",
+              "usage": []
+            },
+            {
+              "cached": true,
+              "credits": "0",
+              "latency_seconds": 0.0022722499998053536,
+              "model": "BAAI/bge-m3",
+              "ok": true,
+              "role": "encode",
+              "usage": []
+            },
+            {
+              "cached": true,
+              "credits": "0",
+              "latency_seconds": 0.0022537500044563785,
+              "model": "BAAI/bge-m3",
+              "ok": true,
+              "role": "encode",
+              "usage": []
+            },
+            {
+              "cached": true,
+              "credits": "0",
+              "latency_seconds": 0.0021377079974627122,
+              "model": "BAAI/bge-m3",
+              "ok": true,
+              "role": "encode",
+              "usage": []
+            },
+            {
+              "cached": true,
+              "credits": "0",
+              "latency_seconds": 0.00018404099682811648,
+              "model": "Qwen/Qwen3-Reranker-4B",
+              "ok": true,
+              "role": "rerank",
+              "usage": []
+            }
+          ],
+          "credits_debited": "4.000000",
+          "latency_seconds": 0.42853441699116956,
+          "provenance": "live_sie_sdk",
+          "reported_credits_subtotal": "4.000000",
+          "uncached_calls": 1
+        },
+        "normalized_magnitude": null,
+        "ranking": [
+          "benchmark_harmonic_centrality.HarmonicCentralityBenchmarks.time_harmonic_centrality_node_subset",
+          "harmonic_centrality",
+          "benchmark_harmonic_centrality.HarmonicCentralityBenchmarks.time_harmonic_centrality_single_node"
+        ]
+      }
     },
     {
       "gold": "shortest_path",
       "gold_effect": 0.12621359223300965,
       "keyword": {
-        "latency_seconds": 0.0015795420003996696,
+        "latency_seconds": 0.0013946670005680062,
         "ranking": [
           "single_source_dijkstra_path",
           "shortest_path",
           "single_source_dijkstra"
         ]
       },
-      "pr": 8206
+      "pr": 8206,
+      "sie": {
+        "meter": {
+          "calls": [
+            {
+              "cached": false,
+              "credits": "5.000000",
+              "latency_seconds": 0.35794733299553627,
+              "model": "knowledgator/gliclass-instruct-large-v1.0",
+              "ok": true,
+              "role": "classify",
+              "usage": [
+                {
+                  "credits_charged": 5,
+                  "credits_charged_decimal": "5.000000",
+                  "input_tokens": 213,
+                  "rate_book_version": "2026-12-03-production-bootstrap-v70"
+                }
+              ]
+            },
+            {
+              "cached": true,
+              "credits": "0",
+              "latency_seconds": 0.00016287500329781324,
+              "model": "knowledgator/gliner-relex-large-v1.0",
+              "ok": true,
+              "role": "extract",
+              "usage": []
+            },
+            {
+              "cached": true,
+              "credits": "0",
+              "latency_seconds": 0.00026987499586539343,
+              "model": "BAAI/bge-m3",
+              "ok": true,
+              "role": "encode",
+              "usage": []
+            },
+            {
+              "cached": true,
+              "credits": "0",
+              "latency_seconds": 0.002300208005181048,
+              "model": "BAAI/bge-m3",
+              "ok": true,
+              "role": "encode",
+              "usage": []
+            },
+            {
+              "cached": true,
+              "credits": "0",
+              "latency_seconds": 0.0022826669955975376,
+              "model": "BAAI/bge-m3",
+              "ok": true,
+              "role": "encode",
+              "usage": []
+            },
+            {
+              "cached": true,
+              "credits": "0",
+              "latency_seconds": 0.0021580829998129047,
+              "model": "BAAI/bge-m3",
+              "ok": true,
+              "role": "encode",
+              "usage": []
+            },
+            {
+              "cached": true,
+              "credits": "0",
+              "latency_seconds": 0.00026862500089919195,
+              "model": "Qwen/Qwen3-Reranker-4B",
+              "ok": true,
+              "role": "rerank",
+              "usage": []
+            }
+          ],
+          "credits_debited": "5.000000",
+          "latency_seconds": 0.36538966599619016,
+          "provenance": "live_sie_sdk",
+          "reported_credits_subtotal": "5.000000",
+          "uncached_calls": 1
+        },
+        "normalized_magnitude": 0.09090909090909094,
+        "ranking": [
+          "benchmark_algorithms.WeightedGraphBenchmark.time_shortest_path",
+          "shortest_path",
+          "single_source_dijkstra"
+        ]
+      }
     },
     {
       "gold": "single_source_dijkstra_path",
       "gold_effect": 0.03499999999999992,
       "keyword": {
-        "latency_seconds": 0.0013921659992774948,
+        "latency_seconds": 0.0013315420001163147,
         "ranking": [
           "single_source_dijkstra_path",
           "shortest_path",
           "single_source_dijkstra"
         ]
       },
-      "pr": 8218
+      "pr": 8218,
+      "sie": {
+        "meter": {
+          "calls": [
+            {
+              "cached": false,
+              "credits": "5.000000",
+              "latency_seconds": 0.5287434999991092,
+              "model": "knowledgator/gliclass-instruct-large-v1.0",
+              "ok": true,
+              "role": "classify",
+              "usage": [
+                {
+                  "credits_charged": 5,
+                  "credits_charged_decimal": "5.000000",
+                  "input_tokens": 216,
+                  "rate_book_version": "2026-12-03-production-bootstrap-v70"
+                }
+              ]
+            },
+            {
+              "cached": false,
+              "credits": "14.000000",
+              "latency_seconds": 0.5360711250032182,
+              "model": "knowledgator/gliner-relex-large-v1.0",
+              "ok": true,
+              "role": "extract",
+              "usage": [
+                {
+                  "credits_charged": 14,
+                  "credits_charged_decimal": "14.000000",
+                  "input_tokens": 617,
+                  "rate_book_version": "2026-12-03-production-bootstrap-v70"
+                }
+              ]
+            },
+            {
+              "cached": false,
+              "credits": "6.000000",
+              "latency_seconds": 0.455221458003507,
+              "model": "BAAI/bge-m3",
+              "ok": true,
+              "role": "encode",
+              "usage": [
+                {
+                  "credits_charged": 6,
+                  "credits_charged_decimal": "6.000000",
+                  "input_tokens": 1351,
+                  "rate_book_version": "2026-12-03-production-bootstrap-v70"
+                }
+              ]
+            },
+            {
+              "cached": true,
+              "credits": "0",
+              "latency_seconds": 0.002257832995383069,
+              "model": "BAAI/bge-m3",
+              "ok": true,
+              "role": "encode",
+              "usage": []
+            },
+            {
+              "cached": true,
+              "credits": "0",
+              "latency_seconds": 0.0022443339985329658,
+              "model": "BAAI/bge-m3",
+              "ok": true,
+              "role": "encode",
+              "usage": []
+            },
+            {
+              "cached": true,
+              "credits": "0",
+              "latency_seconds": 0.0023975000003702007,
+              "model": "BAAI/bge-m3",
+              "ok": true,
+              "role": "encode",
+              "usage": []
+            },
+            {
+              "cached": false,
+              "credits": "66.000000",
+              "latency_seconds": 0.43965516699972795,
+              "model": "Qwen/Qwen3-Reranker-4B",
+              "ok": true,
+              "role": "rerank",
+              "usage": [
+                {
+                  "content_input_tokens": 15422,
+                  "credits_charged": 66,
+                  "credits_charged_decimal": "66.000000",
+                  "input_tokens": 16274,
+                  "pairs": 12,
+                  "rate_book_version": "2026-12-03-production-bootstrap-v70"
+                }
+              ]
+            }
+          ],
+          "credits_debited": "91.000000",
+          "latency_seconds": 1.9665909169998486,
+          "provenance": "live_sie_sdk",
+          "reported_credits_subtotal": "91.000000",
+          "uncached_calls": 4
+        },
+        "normalized_magnitude": null,
+        "ranking": [
+          "benchmark_algorithms.WeightedGraphBenchmark.time_shortest_path",
+          "single_source_dijkstra_path",
+          "single_source_dijkstra"
+        ]
+      }
     },
     {
       "gold": "is_connected",
       "gold_effect": 0.11383199762540819,
       "keyword": {
-        "latency_seconds": 0.0009004579987959005,
+        "latency_seconds": 0.0009057499992195517,
         "ranking": [
           "is_connected",
           "connected_components",
           "single_source_dijkstra"
         ]
       },
-      "pr": 8266
+      "pr": 8266,
+      "sie": {
+        "meter": {
+          "calls": [
+            {
+              "cached": false,
+              "credits": "5.000000",
+              "latency_seconds": 0.34007466599723557,
+              "model": "knowledgator/gliclass-instruct-large-v1.0",
+              "ok": true,
+              "role": "classify",
+              "usage": [
+                {
+                  "credits_charged": 5,
+                  "credits_charged_decimal": "5.000000",
+                  "input_tokens": 231,
+                  "rate_book_version": "2026-12-03-production-bootstrap-v70"
+                }
+              ]
+            },
+            {
+              "cached": false,
+              "credits": "8.000000",
+              "latency_seconds": 0.4640495830026339,
+              "model": "knowledgator/gliner-relex-large-v1.0",
+              "ok": true,
+              "role": "extract",
+              "usage": [
+                {
+                  "credits_charged": 8,
+                  "credits_charged_decimal": "8.000000",
+                  "input_tokens": 326,
+                  "rate_book_version": "2026-12-03-production-bootstrap-v70"
+                }
+              ]
+            },
+            {
+              "cached": false,
+              "credits": "2.000000",
+              "latency_seconds": 0.3503564999991795,
+              "model": "BAAI/bge-m3",
+              "ok": true,
+              "role": "encode",
+              "usage": [
+                {
+                  "credits_charged": 2,
+                  "credits_charged_decimal": "2.000000",
+                  "input_tokens": 410,
+                  "rate_book_version": "2026-12-03-production-bootstrap-v70"
+                }
+              ]
+            },
+            {
+              "cached": true,
+              "credits": "0",
+              "latency_seconds": 0.002240249996248167,
+              "model": "BAAI/bge-m3",
+              "ok": true,
+              "role": "encode",
+              "usage": []
+            },
+            {
+              "cached": true,
+              "credits": "0",
+              "latency_seconds": 0.0022088330006226897,
+              "model": "BAAI/bge-m3",
+              "ok": true,
+              "role": "encode",
+              "usage": []
+            },
+            {
+              "cached": true,
+              "credits": "0",
+              "latency_seconds": 0.002141499993740581,
+              "model": "BAAI/bge-m3",
+              "ok": true,
+              "role": "encode",
+              "usage": []
+            },
+            {
+              "cached": false,
+              "credits": "20.000000",
+              "latency_seconds": 0.8575792920019012,
+              "model": "Qwen/Qwen3-Reranker-4B",
+              "ok": true,
+              "role": "rerank",
+              "usage": [
+                {
+                  "content_input_tokens": 4543,
+                  "credits_charged": 20,
+                  "credits_charged_decimal": "20.000000",
+                  "input_tokens": 5395,
+                  "pairs": 12,
+                  "rate_book_version": "2026-12-03-production-bootstrap-v70"
+                }
+              ]
+            }
+          ],
+          "credits_debited": "35.000000",
+          "latency_seconds": 2.0186506239915616,
+          "provenance": "live_sie_sdk",
+          "reported_credits_subtotal": "35.000000",
+          "uncached_calls": 4
+        },
+        "normalized_magnitude": null,
+        "ranking": [
+          "is_connected",
+          "connected_components",
+          "benchmark_algorithms.ReachabilityBenchmark.time_is_reachable"
+        ]
+      }
     },
     {
       "gold": "all_shortest_paths",
       "gold_effect": 0.44736842105263164,
       "keyword": {
-        "latency_seconds": 0.0021887920011067763,
+        "latency_seconds": 0.001542083999083843,
         "ranking": [
           "all_shortest_paths",
           "single_source_dijkstra_path",
           "single_source_dijkstra"
         ]
       },
-      "pr": 8460
+      "pr": 8460,
+      "sie": {
+        "meter": {
+          "calls": [
+            {
+              "cached": false,
+              "credits": "5.000000",
+              "latency_seconds": 0.5426034170013736,
+              "model": "knowledgator/gliclass-instruct-large-v1.0",
+              "ok": true,
+              "role": "classify",
+              "usage": [
+                {
+                  "credits_charged": 5,
+                  "credits_charged_decimal": "5.000000",
+                  "input_tokens": 246,
+                  "rate_book_version": "2026-12-03-production-bootstrap-v70"
+                }
+              ]
+            },
+            {
+              "cached": true,
+              "credits": "0",
+              "latency_seconds": 0.0001845419974415563,
+              "model": "knowledgator/gliner-relex-large-v1.0",
+              "ok": true,
+              "role": "extract",
+              "usage": []
+            },
+            {
+              "cached": false,
+              "credits": "5.000000",
+              "latency_seconds": 1.1837572090007598,
+              "model": "BAAI/bge-m3",
+              "ok": true,
+              "role": "encode",
+              "usage": [
+                {
+                  "credits_charged": 5,
+                  "credits_charged_decimal": "5.000000",
+                  "input_tokens": 1131,
+                  "rate_book_version": "2026-12-03-production-bootstrap-v70"
+                }
+              ]
+            },
+            {
+              "cached": true,
+              "credits": "0",
+              "latency_seconds": 0.0023325419970205985,
+              "model": "BAAI/bge-m3",
+              "ok": true,
+              "role": "encode",
+              "usage": []
+            },
+            {
+              "cached": true,
+              "credits": "0",
+              "latency_seconds": 0.0023136669988161884,
+              "model": "BAAI/bge-m3",
+              "ok": true,
+              "role": "encode",
+              "usage": []
+            },
+            {
+              "cached": true,
+              "credits": "0",
+              "latency_seconds": 0.0024578329976066016,
+              "model": "BAAI/bge-m3",
+              "ok": true,
+              "role": "encode",
+              "usage": []
+            },
+            {
+              "cached": false,
+              "credits": "55.000000",
+              "latency_seconds": 1.6483366250031395,
+              "model": "Qwen/Qwen3-Reranker-4B",
+              "ok": true,
+              "role": "rerank",
+              "usage": [
+                {
+                  "content_input_tokens": 12758,
+                  "credits_charged": 55,
+                  "credits_charged_decimal": "55.000000",
+                  "input_tokens": 13622,
+                  "pairs": 12,
+                  "rate_book_version": "2026-12-03-production-bootstrap-v70"
+                }
+              ]
+            }
+          ],
+          "credits_debited": "65.000000",
+          "latency_seconds": 3.381985834996158,
+          "provenance": "live_sie_sdk",
+          "reported_credits_subtotal": "65.000000",
+          "uncached_calls": 3
+        },
+        "normalized_magnitude": 0.4,
+        "ranking": [
+          "all_shortest_paths",
+          "benchmark_shortest_path.AllShortestPathsGrid.time_all_shortest_paths",
+          "single_source_dijkstra_path"
+        ]
+      }
     },
     {
       "gold": "gomory_hu_tree",
       "gold_effect": 0.26470588235294124,
       "keyword": {
-        "latency_seconds": 0.002506083001208026,
+        "latency_seconds": 0.001931582999532111,
         "ranking": [
           "gomory_hu_tree",
           "single_source_dijkstra",
           "center"
         ]
       },
-      "pr": 8756
+      "pr": 8756,
+      "sie": {
+        "meter": {
+          "calls": [
+            {
+              "cached": false,
+              "credits": "5.000000",
+              "latency_seconds": 2.0008785000027274,
+              "model": "knowledgator/gliclass-instruct-large-v1.0",
+              "ok": true,
+              "role": "classify",
+              "usage": [
+                {
+                  "credits_charged": 5,
+                  "credits_charged_decimal": "5.000000",
+                  "input_tokens": 237,
+                  "rate_book_version": "2026-12-03-production-bootstrap-v70"
+                }
+              ]
+            },
+            {
+              "cached": false,
+              "credits": "11.000000",
+              "latency_seconds": 1.5749407499970403,
+              "model": "knowledgator/gliner-relex-large-v1.0",
+              "ok": true,
+              "role": "extract",
+              "usage": [
+                {
+                  "credits_charged": 11,
+                  "credits_charged_decimal": "11.000000",
+                  "input_tokens": 463,
+                  "rate_book_version": "2026-12-03-production-bootstrap-v70"
+                }
+              ]
+            },
+            {
+              "cached": false,
+              "credits": "6.000000",
+              "latency_seconds": 1.4348477909952635,
+              "model": "BAAI/bge-m3",
+              "ok": true,
+              "role": "encode",
+              "usage": [
+                {
+                  "credits_charged": 6,
+                  "credits_charged_decimal": "6.000000",
+                  "input_tokens": 1475,
+                  "rate_book_version": "2026-12-03-production-bootstrap-v70"
+                }
+              ]
+            },
+            {
+              "cached": true,
+              "credits": "0",
+              "latency_seconds": 0.002272207995702047,
+              "model": "BAAI/bge-m3",
+              "ok": true,
+              "role": "encode",
+              "usage": []
+            },
+            {
+              "cached": true,
+              "credits": "0",
+              "latency_seconds": 0.0022363750031217933,
+              "model": "BAAI/bge-m3",
+              "ok": true,
+              "role": "encode",
+              "usage": []
+            },
+            {
+              "cached": true,
+              "credits": "0",
+              "latency_seconds": 0.002189375001762528,
+              "model": "BAAI/bge-m3",
+              "ok": true,
+              "role": "encode",
+              "usage": []
+            },
+            {
+              "cached": false,
+              "credits": "67.000000",
+              "latency_seconds": 3.8359587079976336,
+              "model": "Qwen/Qwen3-Reranker-4B",
+              "ok": true,
+              "role": "rerank",
+              "usage": [
+                {
+                  "content_input_tokens": 15664,
+                  "credits_charged": 67,
+                  "credits_charged_decimal": "67.000000",
+                  "input_tokens": 16528,
+                  "pairs": 12,
+                  "rate_book_version": "2026-12-03-production-bootstrap-v70"
+                }
+              ]
+            }
+          ],
+          "credits_debited": "89.000000",
+          "latency_seconds": 8.853323706993251,
+          "provenance": "live_sie_sdk",
+          "reported_credits_subtotal": "89.000000",
+          "uncached_calls": 4
+        },
+        "normalized_magnitude": 0.6774193548387097,
+        "ranking": [
+          "gomory_hu_tree",
+          "bridges",
+          "single_source_dijkstra"
+        ]
+      }
     },
     {
       "gold": "all_shortest_paths",
       "gold_effect": 0.11084905660377375,
       "keyword": {
-        "latency_seconds": 0.0008838329995342065,
+        "latency_seconds": 0.000995499998680316,
         "ranking": [
           "all_shortest_paths",
           "single_source_dijkstra_path",
           "benchmark_shortest_path.AllShortestPathsGrid.time_all_shortest_paths"
         ]
       },
-      "pr": 8844
+      "pr": 8844,
+      "sie": {
+        "meter": {
+          "calls": [
+            {
+              "cached": false,
+              "credits": "6.000000",
+              "latency_seconds": 0.7162002910044976,
+              "model": "knowledgator/gliclass-instruct-large-v1.0",
+              "ok": true,
+              "role": "classify",
+              "usage": [
+                {
+                  "credits_charged": 6,
+                  "credits_charged_decimal": "6.000000",
+                  "input_tokens": 270,
+                  "rate_book_version": "2026-12-03-production-bootstrap-v70"
+                }
+              ]
+            },
+            {
+              "cached": false,
+              "credits": "14.000000",
+              "latency_seconds": 1.470560875000956,
+              "model": "knowledgator/gliner-relex-large-v1.0",
+              "ok": true,
+              "role": "extract",
+              "usage": [
+                {
+                  "credits_charged": 14,
+                  "credits_charged_decimal": "14.000000",
+                  "input_tokens": 631,
+                  "rate_book_version": "2026-12-03-production-bootstrap-v70"
+                }
+              ]
+            },
+            {
+              "cached": false,
+              "credits": "3.000000",
+              "latency_seconds": 0.3944874160006293,
+              "model": "BAAI/bge-m3",
+              "ok": true,
+              "role": "encode",
+              "usage": [
+                {
+                  "credits_charged": 3,
+                  "credits_charged_decimal": "3.000000",
+                  "input_tokens": 666,
+                  "rate_book_version": "2026-12-03-production-bootstrap-v70"
+                }
+              ]
+            },
+            {
+              "cached": true,
+              "credits": "0",
+              "latency_seconds": 0.00422745799733093,
+              "model": "BAAI/bge-m3",
+              "ok": true,
+              "role": "encode",
+              "usage": []
+            },
+            {
+              "cached": true,
+              "credits": "0",
+              "latency_seconds": 0.002928415997303091,
+              "model": "BAAI/bge-m3",
+              "ok": true,
+              "role": "encode",
+              "usage": []
+            },
+            {
+              "cached": true,
+              "credits": "0",
+              "latency_seconds": 0.0032006660039769486,
+              "model": "BAAI/bge-m3",
+              "ok": true,
+              "role": "encode",
+              "usage": []
+            },
+            {
+              "cached": false,
+              "credits": "36.000000",
+              "latency_seconds": 0.7986022910044994,
+              "model": "Qwen/Qwen3-Reranker-4B",
+              "ok": true,
+              "role": "rerank",
+              "usage": [
+                {
+                  "content_input_tokens": 8308,
+                  "credits_charged": 36,
+                  "credits_charged_decimal": "36.000000",
+                  "input_tokens": 9160,
+                  "pairs": 12,
+                  "rate_book_version": "2026-12-03-production-bootstrap-v70"
+                }
+              ]
+            }
+          ],
+          "credits_debited": "59.000000",
+          "latency_seconds": 3.3902074130091933,
+          "provenance": "live_sie_sdk",
+          "reported_credits_subtotal": "59.000000",
+          "uncached_calls": 4
+        },
+        "normalized_magnitude": 0.1,
+        "ranking": [
+          "benchmark_shortest_path.AllShortestPathsGrid.time_all_shortest_paths",
+          "all_shortest_paths",
+          "benchmark_algorithms.WeightedGraphBenchmark.time_shortest_path"
+        ]
+      }
     },
     {
       "gold": "bridges",
       "gold_effect": 0.7215189873417722,
       "keyword": {
-        "latency_seconds": 0.001065042000846006,
+        "latency_seconds": 0.0012976250000065193,
         "ranking": [
           "bridges",
           "edges_equal",
           "center"
         ]
       },
-      "pr": 9002
+      "pr": 9002,
+      "sie": {
+        "meter": {
+          "calls": [
+            {
+              "cached": false,
+              "credits": "5.000000",
+              "latency_seconds": 0.41149412500089966,
+              "model": "knowledgator/gliclass-instruct-large-v1.0",
+              "ok": true,
+              "role": "classify",
+              "usage": [
+                {
+                  "credits_charged": 5,
+                  "credits_charged_decimal": "5.000000",
+                  "input_tokens": 222,
+                  "rate_book_version": "2026-12-03-production-bootstrap-v70"
+                }
+              ]
+            },
+            {
+              "cached": false,
+              "credits": "11.000000",
+              "latency_seconds": 0.5186592919999384,
+              "model": "knowledgator/gliner-relex-large-v1.0",
+              "ok": true,
+              "role": "extract",
+              "usage": [
+                {
+                  "credits_charged": 11,
+                  "credits_charged_decimal": "11.000000",
+                  "input_tokens": 482,
+                  "rate_book_version": "2026-12-03-production-bootstrap-v70"
+                }
+              ]
+            },
+            {
+              "cached": false,
+              "credits": "3.000000",
+              "latency_seconds": 0.45417687500594184,
+              "model": "BAAI/bge-m3",
+              "ok": true,
+              "role": "encode",
+              "usage": [
+                {
+                  "credits_charged": 3,
+                  "credits_charged_decimal": "3.000000",
+                  "input_tokens": 652,
+                  "rate_book_version": "2026-12-03-production-bootstrap-v70"
+                }
+              ]
+            },
+            {
+              "cached": true,
+              "credits": "0",
+              "latency_seconds": 0.0025713750001159497,
+              "model": "BAAI/bge-m3",
+              "ok": true,
+              "role": "encode",
+              "usage": []
+            },
+            {
+              "cached": true,
+              "credits": "0",
+              "latency_seconds": 0.0025281250054831617,
+              "model": "BAAI/bge-m3",
+              "ok": true,
+              "role": "encode",
+              "usage": []
+            },
+            {
+              "cached": true,
+              "credits": "0",
+              "latency_seconds": 0.002435666996461805,
+              "model": "BAAI/bge-m3",
+              "ok": true,
+              "role": "encode",
+              "usage": []
+            },
+            {
+              "cached": false,
+              "credits": "33.000000",
+              "latency_seconds": 0.6848907500025234,
+              "model": "Qwen/Qwen3-Reranker-4B",
+              "ok": true,
+              "role": "rerank",
+              "usage": [
+                {
+                  "content_input_tokens": 7692,
+                  "credits_charged": 33,
+                  "credits_charged_decimal": "33.000000",
+                  "input_tokens": 8556,
+                  "pairs": 12,
+                  "rate_book_version": "2026-12-03-production-bootstrap-v70"
+                }
+              ]
+            }
+          ],
+          "credits_debited": "52.000000",
+          "latency_seconds": 2.0767562090113643,
+          "provenance": "live_sie_sdk",
+          "reported_credits_subtotal": "52.000000",
+          "uncached_calls": 4
+        },
+        "normalized_magnitude": 0.6,
+        "ranking": [
+          "bridges",
+          "edges_equal",
+          "connected_components"
+        ]
+      }
     }
   ],
-  "sie": null
+  "sie": {
+    "credits_debited": "408.000000",
+    "exact_magnitude": 0,
+    "hit_at_1": 0.6923076923076923,
+    "hit_at_3": 1,
+    "mean_latency_seconds": 1.8042969582311343,
+    "provenance": "live_sie_sdk"
+  }
 }

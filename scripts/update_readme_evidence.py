@@ -18,6 +18,10 @@ def main():
         "| Demo case | Author's reduction | Measured reduction (95% CI) | A/B pairs |",
         "| --- | ---: | --- | ---: |",
     ]
+    if summary.get("live_audit_count"):
+        lines[1:1] = [f"**{summary['live_audit_count']} live SIE audits** completed. "
+                      f"**{summary['reviewed_fallback_count']}** used a reviewed workload fallback "
+                      "after SIE missed the registered workload."]
     for pr in summary["heroes"]:
         row = rows[pr]
         decision = row["decision"]
@@ -37,7 +41,8 @@ def main():
                       f"**{bm['hit_at_3']:.1%} hit@3**."])
     if live := ranking.get("sie"):
         lines.append(f"Live SIE achieved **{live['hit_at_1']:.1%} hit@1** and "
-                     f"**{live['hit_at_3']:.1%} hit@3**.")
+                     f"**{live['hit_at_3']:.1%} hit@3**. The comparison scores "
+                     "the original rankings before any reviewed workload fallback.")
     else:
         lines.append("Live SIE routing, spend, and head-to-head benefit are unmeasured. "
                      "The saved timing runs use the reviewed offline runner.")

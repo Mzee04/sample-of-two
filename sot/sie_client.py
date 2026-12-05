@@ -3,11 +3,11 @@
 import os
 from decimal import Decimal
 from pathlib import Path
-from time import monotonic
+from time import monotonic, sleep
 from urllib.parse import urlsplit
 
 import httpx
-from sie_sdk import SIEClient
+from sie_sdk import SIEClient, ServerError
 from sie_sdk.types import Item
 
 from sot.io import digest, read_json, write_json
@@ -59,7 +59,10 @@ class SIE:
         key = os.getenv("SIE_API_KEY")
         if self.base == DEFAULT_URL and not key:
             raise ValueError("live SIE requires SIE_API_KEY in .env or a configured endpoint")
-        http = httpx.Client(transport=httpx.HTTPTransport(retries=2), timeout=25, trust_env=False)
+        http = httpx.Client(
+            base_url=self.base, transport=httpx.HTTPTransport(retries=2),
+            timeout=25, trust_env=False,
+        )
         self.client = SIEClient(base_url=self.base, api_key=key, timeout_s=25, http_client=http)
 
     def model(self, role):
@@ -90,7 +93,15 @@ class SIE:
             if cached:
                 result = read_json(path)
             else:
-                result = serializable(getattr(self.client, method)(model, *arguments, **options))
+                invoke = getattr(self.client, method)
+                for attempt in range(3):
+                    try:
+                        result = serializable(invoke(model, *arguments, **options))
+                        break
+                    except ServerError:
+                        if attempt == 2:
+                            raise
+                        sleep(0.5 * (2 ** attempt))
                 rows = result if isinstance(result, list) else [result]
                 if any(row.get("error") for row in rows):
                     raise RuntimeError(f"SIE {role} returned an item error")
@@ -122,12 +133,12 @@ class SIE:
         return result
 
     def extract(self, text):
-        return self._call("extract", "extract", [Item(text=text)],
+        return self._call("extract", "extract", [Item(text=text[:1800])],
                           {"labels": ["metric", "magnitude", "function", "workload"]})
 
     def classify(self, text):
-        return self._call("classify", "extract", [Item(text=text)],
-                          {"options": {"label_groups": list(LABEL_GROUPS.values())}})
+        return self._call("classify", "extract", [Item(text=" ".join(text.split())[:280])],
+                          {"options": {"label_groups": LABEL_GROUPS}})
 
     def encode(self, items, *, query=False):
         return self._call("encode", "encode", [items],

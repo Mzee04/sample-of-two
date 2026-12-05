@@ -1,0 +1,77 @@
+{
+  "duration_seconds": 180,
+  "height": 1080,
+  "live_trace_pr": 7810,
+  "native_capture": true,
+  "scenes": [
+    {
+      "duration": 25,
+      "speech_seconds": 9.344,
+      "start": 0
+    },
+    {
+      "duration": 15,
+      "speech_seconds": 9.621333333333334,
+      "start": 25
+    },
+    {
+      "duration": 12,
+      "speech_seconds": 6.656,
+      "start": 40
+    },
+    {
+      "duration": 8,
+      "speech_seconds": 4.970666666666666,
+      "start": 52
+    },
+    {
+      "duration": 5,
+      "speech_seconds": 2.8586666666666667,
+      "start": 60
+    },
+    {
+      "duration": 25,
+      "speech_seconds": 10.218666666666667,
+      "start": 65
+    },
+    {
+      "duration": 10,
+      "speech_seconds": 7.957333333333334,
+      "start": 90
+    },
+    {
+      "duration": 20,
+      "speech_seconds": 10.773333333333333,
+      "start": 100
+    },
+    {
+      "duration": 15,
+      "speech_seconds": 8.810666666666666,
+      "start": 120
+    },
+    {
+      "duration": 20,
+      "speech_seconds": 11.584,
+      "start": 135
+    },
+    {
+      "duration": 10,
+      "speech_seconds": 5.632,
+      "start": 155
+    },
+    {
+      "duration": 10,
+      "speech_seconds": 6.72,
+      "start": 165
+    },
+    {
+      "duration": 5,
+      "speech_seconds": 3.498666666666667,
+      "start": 175
+    }
+  ],
+  "sha256": "d4ca308f6e504cde2b1469a00e497d15b4ba1345f8ec17330c96642deb4a9ee6",
+  "speed": 1.0,
+  "voice": "am_onyx",
+  "width": 1920
+}

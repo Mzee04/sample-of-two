@@ -16,10 +16,12 @@ DESCRIPTIONS = {
 }
 
 
-def schemas(names):
+def schemas(names, reviewed_benchmark=None):
     output = []
     for name in names:
         properties = {"benchmark": {"type": "string"}} if name == "checkout_worktrees" else {}
+        if properties and reviewed_benchmark is not None:
+            properties["benchmark"]["enum"] = [reviewed_benchmark]
         output.append({"type": "function", "function": {
             "name": name, "description": DESCRIPTIONS[name],
             "parameters": {"type": "object", "properties": properties,

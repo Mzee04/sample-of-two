@@ -73,7 +73,7 @@ def build(root):
         record = {"case": case, "status": "measured", "decision": decision,
                   "pairs": len(raw["ab"]), "control_pairs": len(raw["aa"]),
                   "stop_reason": raw["stop_reason"], "source": raw["source"], "sie": raw["sie"],
-                  "route": raw.get("routes")}
+                  "route": raw.get("routes"), "routing_status": raw.get("routing_status")}
         if len(raw["ab"]) >= BATCH and decision.get("matching_workload_output"):
             record["two_run"], samples = mini_experiment(
                 [row["seconds"] for row in raw["ab"]], decision, case["claimed_effect"], seed=pr)
@@ -113,7 +113,11 @@ def build(root):
     injection = results / "synthetic_injection.json"
     summary = {
         "cases": output, "heroes": heroes, "case_count": len(output),
-        "measured_count": len(measured), "two_run": two_run,
+        "measured_count": len(measured),
+        "live_audit_count": sum(row["source"] == "live" for row in measured),
+        "reviewed_fallback_count": sum(row.get("routing_status") == "reviewed_fallback"
+                                       for row in measured),
+        "two_run": two_run,
         "pairs": {"used": sum(row["pairs"] for row in measured), "fixed": 100 * len(measured)},
         "routing_eval": read_json(evaluation) if evaluation.is_file() else None,
         "repo_size": read_json(size) if size.is_file() else None,
@@ -138,6 +142,8 @@ def build(root):
 def markdown(summary):
     lines = ["# Sample of Two · evidence", "",
              f"{summary['measured_count']} of {summary['case_count']} mined PR workloads measured.",
+             f"Live SIE audits completed {summary['live_audit_count']}. "
+             f"Reviewed workload fallbacks after an SIE miss {summary['reviewed_fallback_count']}.",
              "", "| PR | Benchmark | Claimed | Measured (95% CI) | Verdict | A/B pairs |",
              "| --- | --- | ---: | --- | --- | ---: |"]
     for row in summary["cases"]:

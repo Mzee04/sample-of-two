@@ -7,7 +7,7 @@ Proof: Saved timings, A/A controls, benchmark output checks, routing evaluation,
 
 A performance claim can sound decisive after two trials. Sample of Two asks whether the same claim holds against the code that actually landed.
 
-[Open the evidence viewer](https://mzee04.github.io/sample-of-two/) · [Generated report](results/summary.md) · [Demo script](docs/DEMO_SCRIPT.md) · [Architecture](docs/ARCHITECTURE.md)
+[Watch the live demo](https://mzee04.github.io/sample-of-two/demo.mp4) · [Open the evidence viewer](https://mzee04.github.io/sample-of-two/) · [Generated report](results/summary.md) · [Demo script](docs/DEMO_SCRIPT.md) · [Architecture](docs/ARCHITECTURE.md)
 
 ## Quick start
 
@@ -27,7 +27,11 @@ cp .env.example .env
 # Set SIE_API_KEY in .env, or configure a reachable SIE server with the required models.
 uv run sot smoke-sie
 uv run sot audit 'networkx/networkx#<n>'
+uv run python -m scripts.collect_live_evidence
 uv run sot eval --live --fresh
+uv run sot sign-log
+uv run sot report
+uv run python -m scripts.update_readme_evidence
 ```
 
 `PLANNER=sie` uses SIE for the planner. For the optional OpenAI planner, set `PLANNER=openai`, `OPENAI_API_KEY`, and `OPENAI_MODEL`. Claim extraction, routing, and guard calls still use SIE. GitHub reads can use the public API quota or `GITHUB_TOKEN`. See [the SIE SDK reference](https://superlinked.com/docs/reference/sdk) for self-hosted and Serverless options. The frozen `requirements.lock` is exported from `uv.lock`.
@@ -36,19 +40,20 @@ uv run sot eval --live --fresh
 
 <!-- generated-evidence:start -->
 The benchmark batch measured **13 of 13** reviewed PR workloads. The pinned NetworkX checkout contains **312,233** tracked text lines.
+**13 live SIE audits** completed. **1** used a reviewed workload fallback after SIE missed the registered workload.
 
 | Demo case | Author's reduction | Measured reduction (95% CI) | A/B pairs |
 | --- | ---: | --- | ---: |
-| [#7810](https://github.com/networkx/networkx/pull/7810) CONFIRMED | +29.3% | +58.9% [+58.5%, +59.6%] | 10 |
-| [#8460](https://github.com/networkx/networkx/pull/8460) OVERSTATED | +44.7% | +34.5% [+33.2%, +36.2%] | 10 |
-| [#7971](https://github.com/networkx/networkx/pull/7971) NOT_DETECTABLE | +4.7% | +0.1% [-2.0%, +1.8%] | 100 |
+| [#7810](https://github.com/networkx/networkx/pull/7810) CONFIRMED | +29.3% | +59.2% [+58.6%, +59.8%] | 10 |
+| [#8460](https://github.com/networkx/networkx/pull/8460) OVERSTATED | +44.7% | +35.1% [+34.8%, +35.6%] | 10 |
+| [#7971](https://github.com/networkx/networkx/pull/7971) NOT_DETECTABLE | +4.7% | -0.9% [-8.1%, +2.5%] | 10 |
 
-Two-pair checks changed the verdict **12.7%** of the time in this batch (conditional 95% CI [+9.8%, +16.4%]).
+Two-pair checks changed the verdict **16.9%** of the time in this batch (conditional 95% CI [+12.5%, +21.4%]).
 
-Adaptive collection used **550 A/B pairs** against a fixed budget of **1300**.
+Adaptive collection used **220 A/B pairs** against a fixed budget of **1300**.
 
 BM25 routing achieved **84.6% hit@1** and **100.0% hit@3**.
-Live SIE routing, spend, and head-to-head benefit are unmeasured. The saved timing runs use the reviewed offline runner.
+Live SIE achieved **69.2% hit@1** and **100.0% hit@3**. The comparison scores the original rankings before any reviewed workload fallback.
 <!-- generated-evidence:end -->
 
 ## Where SIE is used
@@ -64,7 +69,7 @@ The client checks configured model IDs against the endpoint catalog. The model c
 | Inspect PR text and commands | `chat_completions` | Qwen3Guard Gen 4B | [Guard](sot/agent/guard.py) |
 | Plan tool calls | `chat_completions` | Tool-capable Qwen, with a 27B model preferred | [Agent loop](sot/agent/loop.py) |
 
-The planner picks a route, requests another batch, or closes the audit. The deterministic engine checks output fingerprints and computes the statistics. Published workloads have a reviewed claim and a benchmark that exercises the targeted function. Live routing can propose other candidates. Execution requires a registered workload for the current PR.
+The planner requests a reviewed workload, another measurement batch, or the final report. The audit records a fallback when live retrieval misses the registered workload. The deterministic engine checks output fingerprints and computes the statistics. Published workloads have a reviewed claim and a benchmark that exercises the targeted function. Live routing can propose other candidates. Execution requires a registered workload for the current PR.
 
 ## Safety model
 

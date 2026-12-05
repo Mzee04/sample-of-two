@@ -4,6 +4,6 @@ Optimizing Dijkstra's path construction for all targets case — 200 us to 193 u
 
 **NOT_DETECTABLE**. the adjusted interval overlaps the measured A/A noise band.
 
-Measured +0.2% with 95% interval [-1.1%, +1.4%]. Collected 100 A/B pairs and 10 A/A pairs.
+Measured -0.4% with 95% interval [-3.0%, +1.7%]. Collected 10 A/B pairs and 10 A/A pairs.
 
 The author measured time_shortest_path_source. The reproduction uses the all-target public API for this parameter.

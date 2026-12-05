@@ -4,6 +4,6 @@ Optimizing Dijkstra's paths to target (~50x faster for graphs with multiple-hops
 
 **CONFIRMED**. the adjusted interval clears the measured A/A noise floor.
 
-Measured +98.2% with 95% interval [+98.2%, +98.3%]. Collected 10 A/B pairs and 10 A/A pairs.
+Measured +98.3% with 95% interval [+98.2%, +98.3%]. Collected 10 A/B pairs and 10 A/A pairs.
 
 The author reported minimum times. This audit compares medians across independent processes.
