@@ -1,0 +1,1725 @@
+{
+  "aa": [
+    {
+      "load_per_cpu": 0.431298828125,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9",
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9"
+      ],
+      "seconds": [
+        0.0027102089989057276,
+        0.002702457997656893
+      ]
+    },
+    {
+      "load_per_cpu": 0.431298828125,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9",
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9"
+      ],
+      "seconds": [
+        0.0029015000000072177,
+        0.003425000002607703
+      ]
+    },
+    {
+      "load_per_cpu": 0.431298828125,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9",
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9"
+      ],
+      "seconds": [
+        0.0034048749985231552,
+        0.003156541999487672
+      ]
+    },
+    {
+      "load_per_cpu": 0.431298828125,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9",
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9"
+      ],
+      "seconds": [
+        0.0031824590005271602,
+        0.0031431669995072298
+      ]
+    },
+    {
+      "load_per_cpu": 0.431298828125,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9",
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9"
+      ],
+      "seconds": [
+        0.003405709001526702,
+        0.0031038749984872993
+      ]
+    },
+    {
+      "load_per_cpu": 0.431298828125,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9",
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9"
+      ],
+      "seconds": [
+        0.002887375001591863,
+        0.002934666001237929
+      ]
+    },
+    {
+      "load_per_cpu": 0.431298828125,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9",
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9"
+      ],
+      "seconds": [
+        0.0028961249990970828,
+        0.0031136249999690335
+      ]
+    },
+    {
+      "load_per_cpu": 0.484814453125,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9",
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9"
+      ],
+      "seconds": [
+        0.003143499998259358,
+        0.0028989999991608784
+      ]
+    },
+    {
+      "load_per_cpu": 0.484814453125,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9",
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9"
+      ],
+      "seconds": [
+        0.003449750001891516,
+        0.0038647920009680092
+      ]
+    },
+    {
+      "load_per_cpu": 0.484814453125,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9",
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9"
+      ],
+      "seconds": [
+        0.003838333999738097,
+        0.003863083002215717
+      ]
+    }
+  ],
+  "ab": [
+    {
+      "load_per_cpu": 0.484814453125,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9",
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9"
+      ],
+      "seconds": [
+        0.003465958001470426,
+        0.003297125000244705
+      ]
+    },
+    {
+      "load_per_cpu": 0.484814453125,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9",
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9"
+      ],
+      "seconds": [
+        0.003411167002923321,
+        0.002906249999796273
+      ]
+    },
+    {
+      "load_per_cpu": 0.484814453125,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9",
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9"
+      ],
+      "seconds": [
+        0.002593208999314811,
+        0.002599833002022933
+      ]
+    },
+    {
+      "load_per_cpu": 0.484814453125,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9",
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9"
+      ],
+      "seconds": [
+        0.002470584000548115,
+        0.002295458001754014
+      ]
+    },
+    {
+      "load_per_cpu": 0.469970703125,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9",
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9"
+      ],
+      "seconds": [
+        0.002420832999632694,
+        0.0023490419989684597
+      ]
+    },
+    {
+      "load_per_cpu": 0.469970703125,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9",
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9"
+      ],
+      "seconds": [
+        0.0023257499997271225,
+        0.0021843340000486933
+      ]
+    },
+    {
+      "load_per_cpu": 0.469970703125,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9",
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9"
+      ],
+      "seconds": [
+        0.002321874999324791,
+        0.0022551670008397195
+      ]
+    },
+    {
+      "load_per_cpu": 0.469970703125,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9",
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9"
+      ],
+      "seconds": [
+        0.0023352499993052334,
+        0.0021096669988764916
+      ]
+    },
+    {
+      "load_per_cpu": 0.469970703125,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9",
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9"
+      ],
+      "seconds": [
+        0.0023360000013781246,
+        0.0021594999998342246
+      ]
+    },
+    {
+      "load_per_cpu": 0.469970703125,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9",
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9"
+      ],
+      "seconds": [
+        0.0023271250029210933,
+        0.00218762500298908
+      ]
+    },
+    {
+      "load_per_cpu": 0.469970703125,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9",
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9"
+      ],
+      "seconds": [
+        0.0024133330007316545,
+        0.002224457999545848
+      ]
+    },
+    {
+      "load_per_cpu": 0.469970703125,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9",
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9"
+      ],
+      "seconds": [
+        0.00334166699758498,
+        0.0023464999976567924
+      ]
+    },
+    {
+      "load_per_cpu": 0.469970703125,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9",
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9"
+      ],
+      "seconds": [
+        0.002518166998925153,
+        0.002303458997630514
+      ]
+    },
+    {
+      "load_per_cpu": 0.469970703125,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9",
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9"
+      ],
+      "seconds": [
+        0.0024913330016715918,
+        0.0022719160006090533
+      ]
+    },
+    {
+      "load_per_cpu": 0.44833984375,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9",
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9"
+      ],
+      "seconds": [
+        0.0024659999980940484,
+        0.0023153340007411316
+      ]
+    },
+    {
+      "load_per_cpu": 0.44833984375,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9",
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9"
+      ],
+      "seconds": [
+        0.002525999996578321,
+        0.002316541998879984
+      ]
+    },
+    {
+      "load_per_cpu": 0.44833984375,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9",
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9"
+      ],
+      "seconds": [
+        0.002414083999610739,
+        0.0023119159995985683
+      ]
+    },
+    {
+      "load_per_cpu": 0.44833984375,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9",
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9"
+      ],
+      "seconds": [
+        0.002449999999953434,
+        0.002223583000159124
+      ]
+    },
+    {
+      "load_per_cpu": 0.44833984375,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9",
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9"
+      ],
+      "seconds": [
+        0.0025009999990288634,
+        0.0022815830016043037
+      ]
+    },
+    {
+      "load_per_cpu": 0.44833984375,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9",
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9"
+      ],
+      "seconds": [
+        0.002469791998009896,
+        0.002270332999614766
+      ]
+    },
+    {
+      "load_per_cpu": 0.44833984375,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9",
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9"
+      ],
+      "seconds": [
+        0.002416292001726106,
+        0.002316624999366468
+      ]
+    },
+    {
+      "load_per_cpu": 0.44833984375,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9",
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9"
+      ],
+      "seconds": [
+        0.0024182089982787147,
+        0.0022056660018279217
+      ]
+    },
+    {
+      "load_per_cpu": 0.44833984375,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9",
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9"
+      ],
+      "seconds": [
+        0.0024121249989548232,
+        0.002276917002745904
+      ]
+    },
+    {
+      "load_per_cpu": 0.49248046875,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9",
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9"
+      ],
+      "seconds": [
+        0.003024916000867961,
+        0.0021931250012130477
+      ]
+    },
+    {
+      "load_per_cpu": 0.49248046875,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9",
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9"
+      ],
+      "seconds": [
+        0.0029088750015944242,
+        0.003215916000044672
+      ]
+    },
+    {
+      "load_per_cpu": 0.49248046875,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9",
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9"
+      ],
+      "seconds": [
+        0.003496207998978207,
+        0.0032604580010229256
+      ]
+    },
+    {
+      "load_per_cpu": 0.49248046875,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9",
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9"
+      ],
+      "seconds": [
+        0.00294450000001234,
+        0.0027031249992433004
+      ]
+    },
+    {
+      "load_per_cpu": 0.49248046875,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9",
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9"
+      ],
+      "seconds": [
+        0.0027259999988018535,
+        0.0024222920001193415
+      ]
+    },
+    {
+      "load_per_cpu": 0.49248046875,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9",
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9"
+      ],
+      "seconds": [
+        0.0025260410002374556,
+        0.0024312499990628567
+      ]
+    },
+    {
+      "load_per_cpu": 0.49248046875,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9",
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9"
+      ],
+      "seconds": [
+        0.002532124999561347,
+        0.002313375000085216
+      ]
+    },
+    {
+      "load_per_cpu": 0.49248046875,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9",
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9"
+      ],
+      "seconds": [
+        0.002398708002147032,
+        0.002279250002175104
+      ]
+    },
+    {
+      "load_per_cpu": 0.49248046875,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9",
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9"
+      ],
+      "seconds": [
+        0.002309832998435013,
+        0.0022035000001778826
+      ]
+    },
+    {
+      "load_per_cpu": 0.48505859375,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9",
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9"
+      ],
+      "seconds": [
+        0.0024627909988339525,
+        0.0025967080000555143
+      ]
+    },
+    {
+      "load_per_cpu": 0.48505859375,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9",
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9"
+      ],
+      "seconds": [
+        0.0027561659990169574,
+        0.0025883749985951
+      ]
+    },
+    {
+      "load_per_cpu": 0.48505859375,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9",
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9"
+      ],
+      "seconds": [
+        0.0028661249998549465,
+        0.0023782499993103556
+      ]
+    },
+    {
+      "load_per_cpu": 0.48505859375,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9",
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9"
+      ],
+      "seconds": [
+        0.0025884999995469116,
+        0.0023922079999465495
+      ]
+    },
+    {
+      "load_per_cpu": 0.48505859375,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9",
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9"
+      ],
+      "seconds": [
+        0.002568624997365987,
+        0.002416249997622799
+      ]
+    },
+    {
+      "load_per_cpu": 0.48505859375,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9",
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9"
+      ],
+      "seconds": [
+        0.002464375000272412,
+        0.002321042000403395
+      ]
+    },
+    {
+      "load_per_cpu": 0.48505859375,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9",
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9"
+      ],
+      "seconds": [
+        0.0026589590015646536,
+        0.0022777919984946493
+      ]
+    },
+    {
+      "load_per_cpu": 0.48505859375,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9",
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9"
+      ],
+      "seconds": [
+        0.002928833997430047,
+        0.002563207999628503
+      ]
+    },
+    {
+      "load_per_cpu": 0.48505859375,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9",
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9"
+      ],
+      "seconds": [
+        0.0029758749988104682,
+        0.002938624998932937
+      ]
+    },
+    {
+      "load_per_cpu": 0.47021484375,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9",
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9"
+      ],
+      "seconds": [
+        0.002921125000284519,
+        0.0024914580026234034
+      ]
+    },
+    {
+      "load_per_cpu": 0.47021484375,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9",
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9"
+      ],
+      "seconds": [
+        0.0025684169995656703,
+        0.002331333002075553
+      ]
+    },
+    {
+      "load_per_cpu": 0.47021484375,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9",
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9"
+      ],
+      "seconds": [
+        0.002470208000886487,
+        0.002297625000210246
+      ]
+    },
+    {
+      "load_per_cpu": 0.47021484375,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9",
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9"
+      ],
+      "seconds": [
+        0.0024913330016715918,
+        0.0023149589978856966
+      ]
+    },
+    {
+      "load_per_cpu": 0.47021484375,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9",
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9"
+      ],
+      "seconds": [
+        0.0025001249996421393,
+        0.002259458000480663
+      ]
+    },
+    {
+      "load_per_cpu": 0.47021484375,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9",
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9"
+      ],
+      "seconds": [
+        0.0025386669985891785,
+        0.002720832999330014
+      ]
+    },
+    {
+      "load_per_cpu": 0.47021484375,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9",
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9"
+      ],
+      "seconds": [
+        0.0026985839976987336,
+        0.00247908399978769
+      ]
+    },
+    {
+      "load_per_cpu": 0.47021484375,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9",
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9"
+      ],
+      "seconds": [
+        0.0026000840007327497,
+        0.0024622500022815075
+      ]
+    },
+    {
+      "load_per_cpu": 0.47021484375,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9",
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9"
+      ],
+      "seconds": [
+        0.0024765830021351576,
+        0.0023858750028011855
+      ]
+    },
+    {
+      "load_per_cpu": 0.44853515625,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9",
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9"
+      ],
+      "seconds": [
+        0.002575708000222221,
+        0.002449040999636054
+      ]
+    },
+    {
+      "load_per_cpu": 0.44853515625,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9",
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9"
+      ],
+      "seconds": [
+        0.002471084000717383,
+        0.0022925829980522394
+      ]
+    },
+    {
+      "load_per_cpu": 0.44853515625,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9",
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9"
+      ],
+      "seconds": [
+        0.002526832999137696,
+        0.0023260830021172296
+      ]
+    },
+    {
+      "load_per_cpu": 0.44853515625,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9",
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9"
+      ],
+      "seconds": [
+        0.002525083997170441,
+        0.00230925000141724
+      ]
+    },
+    {
+      "load_per_cpu": 0.44853515625,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9",
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9"
+      ],
+      "seconds": [
+        0.0024884999984351452,
+        0.0023544579998997506
+      ]
+    },
+    {
+      "load_per_cpu": 0.44853515625,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9",
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9"
+      ],
+      "seconds": [
+        0.0024821660008456092,
+        0.002291000000695931
+      ]
+    },
+    {
+      "load_per_cpu": 0.44853515625,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9",
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9"
+      ],
+      "seconds": [
+        0.0024829590001900215,
+        0.0022803329993621446
+      ]
+    },
+    {
+      "load_per_cpu": 0.44853515625,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9",
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9"
+      ],
+      "seconds": [
+        0.002586540998890996,
+        0.0023548749995825347
+      ]
+    },
+    {
+      "load_per_cpu": 0.44853515625,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9",
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9"
+      ],
+      "seconds": [
+        0.0024393749990849756,
+        0.002345332999539096
+      ]
+    },
+    {
+      "load_per_cpu": 0.44853515625,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9",
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9"
+      ],
+      "seconds": [
+        0.002393374998064246,
+        0.0022996250008873176
+      ]
+    },
+    {
+      "load_per_cpu": 0.45263671875,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9",
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9"
+      ],
+      "seconds": [
+        0.002493459000106668,
+        0.0021801669972774107
+      ]
+    },
+    {
+      "load_per_cpu": 0.45263671875,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9",
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9"
+      ],
+      "seconds": [
+        0.00247999999919557,
+        0.002273040998261422
+      ]
+    },
+    {
+      "load_per_cpu": 0.45263671875,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9",
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9"
+      ],
+      "seconds": [
+        0.0024917920018197037,
+        0.0023247919998539146
+      ]
+    },
+    {
+      "load_per_cpu": 0.45263671875,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9",
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9"
+      ],
+      "seconds": [
+        0.002520916998037137,
+        0.0023576249986945186
+      ]
+    },
+    {
+      "load_per_cpu": 0.45263671875,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9",
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9"
+      ],
+      "seconds": [
+        0.002508292000129586,
+        0.002294542002346134
+      ]
+    },
+    {
+      "load_per_cpu": 0.45263671875,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9",
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9"
+      ],
+      "seconds": [
+        0.0025158749995171092,
+        0.002342083000257844
+      ]
+    },
+    {
+      "load_per_cpu": 0.45263671875,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9",
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9"
+      ],
+      "seconds": [
+        0.002531666999857407,
+        0.0023017910025373567
+      ]
+    },
+    {
+      "load_per_cpu": 0.45263671875,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9",
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9"
+      ],
+      "seconds": [
+        0.0027466249994176906,
+        0.002341249997698469
+      ]
+    },
+    {
+      "load_per_cpu": 0.45263671875,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9",
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9"
+      ],
+      "seconds": [
+        0.002579708998382557,
+        0.002419832999294158
+      ]
+    },
+    {
+      "load_per_cpu": 0.440380859375,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9",
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9"
+      ],
+      "seconds": [
+        0.002484042001015041,
+        0.002334542001335649
+      ]
+    },
+    {
+      "load_per_cpu": 0.440380859375,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9",
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9"
+      ],
+      "seconds": [
+        0.0028141250004409812,
+        0.002303041001141537
+      ]
+    },
+    {
+      "load_per_cpu": 0.440380859375,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9",
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9"
+      ],
+      "seconds": [
+        0.003533417002472561,
+        0.0041706659976625815
+      ]
+    },
+    {
+      "load_per_cpu": 0.440380859375,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9",
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9"
+      ],
+      "seconds": [
+        0.0028805830006604083,
+        0.0028674169989244547
+      ]
+    },
+    {
+      "load_per_cpu": 0.440380859375,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9",
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9"
+      ],
+      "seconds": [
+        0.002791457998682745,
+        0.0029604160008602776
+      ]
+    },
+    {
+      "load_per_cpu": 0.440380859375,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9",
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9"
+      ],
+      "seconds": [
+        0.0027286250006000046,
+        0.002422500001557637
+      ]
+    },
+    {
+      "load_per_cpu": 0.440380859375,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9",
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9"
+      ],
+      "seconds": [
+        0.0027691249997587875,
+        0.0024727499985601753
+      ]
+    },
+    {
+      "load_per_cpu": 0.440380859375,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9",
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9"
+      ],
+      "seconds": [
+        0.002485791999788489,
+        0.002444124998874031
+      ]
+    },
+    {
+      "load_per_cpu": 0.440380859375,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9",
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9"
+      ],
+      "seconds": [
+        0.002509667003323557,
+        0.002348791000258643
+      ]
+    },
+    {
+      "load_per_cpu": 0.4291015625,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9",
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9"
+      ],
+      "seconds": [
+        0.002497083001799183,
+        0.0022597089991904795
+      ]
+    },
+    {
+      "load_per_cpu": 0.4291015625,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9",
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9"
+      ],
+      "seconds": [
+        0.002490832997864345,
+        0.0023477089998777956
+      ]
+    },
+    {
+      "load_per_cpu": 0.4291015625,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9",
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9"
+      ],
+      "seconds": [
+        0.0023779579969414044,
+        0.0022144999966258183
+      ]
+    },
+    {
+      "load_per_cpu": 0.4291015625,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9",
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9"
+      ],
+      "seconds": [
+        0.0024016659990593325,
+        0.0022563750026165508
+      ]
+    },
+    {
+      "load_per_cpu": 0.4291015625,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9",
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9"
+      ],
+      "seconds": [
+        0.0024549580011807848,
+        0.002228417000878835
+      ]
+    },
+    {
+      "load_per_cpu": 0.4291015625,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9",
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9"
+      ],
+      "seconds": [
+        0.002397832999122329,
+        0.0022048749997338746
+      ]
+    },
+    {
+      "load_per_cpu": 0.4291015625,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9",
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9"
+      ],
+      "seconds": [
+        0.0024161250003089663,
+        0.0022237080011109356
+      ]
+    },
+    {
+      "load_per_cpu": 0.4291015625,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9",
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9"
+      ],
+      "seconds": [
+        0.00237129100059974,
+        0.002337666999665089
+      ]
+    },
+    {
+      "load_per_cpu": 0.4291015625,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9",
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9"
+      ],
+      "seconds": [
+        0.0025211669999407604,
+        0.002344458000152372
+      ]
+    },
+    {
+      "load_per_cpu": 0.4291015625,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9",
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9"
+      ],
+      "seconds": [
+        0.002488582998921629,
+        0.0023404999992635567
+      ]
+    },
+    {
+      "load_per_cpu": 0.41875,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9",
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9"
+      ],
+      "seconds": [
+        0.0024230420021922328,
+        0.0022336249967338517
+      ]
+    },
+    {
+      "load_per_cpu": 0.41875,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9",
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9"
+      ],
+      "seconds": [
+        0.0024483750021317974,
+        0.0023386670000036247
+      ]
+    },
+    {
+      "load_per_cpu": 0.41875,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9",
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9"
+      ],
+      "seconds": [
+        0.0024999999986903276,
+        0.0022642500007350463
+      ]
+    },
+    {
+      "load_per_cpu": 0.41875,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9",
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9"
+      ],
+      "seconds": [
+        0.0024475829995935783,
+        0.002348875001189299
+      ]
+    },
+    {
+      "load_per_cpu": 0.41875,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9",
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9"
+      ],
+      "seconds": [
+        0.0023795829984010197,
+        0.002334083001187537
+      ]
+    },
+    {
+      "load_per_cpu": 0.41875,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9",
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9"
+      ],
+      "seconds": [
+        0.00249216700103716,
+        0.0022938330002943985
+      ]
+    },
+    {
+      "load_per_cpu": 0.41875,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9",
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9"
+      ],
+      "seconds": [
+        0.002447165999910794,
+        0.002342166000744328
+      ]
+    },
+    {
+      "load_per_cpu": 0.41875,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9",
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9"
+      ],
+      "seconds": [
+        0.0024833330026012845,
+        0.002203374999226071
+      ]
+    },
+    {
+      "load_per_cpu": 0.41875,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9",
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9"
+      ],
+      "seconds": [
+        0.0025257089982915204,
+        0.002317874997970648
+      ]
+    },
+    {
+      "load_per_cpu": 0.409228515625,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9",
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9"
+      ],
+      "seconds": [
+        0.0024775419988145586,
+        0.002306124999449821
+      ]
+    },
+    {
+      "load_per_cpu": 0.409228515625,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9",
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9"
+      ],
+      "seconds": [
+        0.002509665999241406,
+        0.0023328749994107056
+      ]
+    },
+    {
+      "load_per_cpu": 0.409228515625,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9",
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9"
+      ],
+      "seconds": [
+        0.002478625003277557,
+        0.0023094589996617287
+      ]
+    }
+  ],
+  "case": {
+    "author_head": "3dbc09f486123444b2a27168afee01dd0dca8c92",
+    "base": "8d58e6c99b01bf4515af752aa9c09644498ac3a2",
+    "benchmark": "all_shortest_paths",
+    "claim_text": "Simplifying _build_paths_from_predecessors - 10% faster \u2014 4.24 ms to 3.77 ms for All shortest paths between opposite corners of an 8\u00d78 grid",
+    "claimed_effect": 0.11084905660377375,
+    "files": [
+      "networkx/algorithms/shortest_paths/generic.py"
+    ],
+    "github_base": "12575798e1dbdeeb2836a20331487688a2988c42",
+    "head": "7f7afab19894391ad679c8633ea504ad4e9b619a",
+    "magnitude": "4.24 ms to 3.77 ms",
+    "merged_at": "2026-08-13T15:51:26Z",
+    "pr": 8844,
+    "proof_excerpt": "[75.00%] \u00b7\u00b7\u00b7 benchmark_shortest_path.AllShortestPathsGrid.time_all_shortest_paths                                                                                                                                  ok",
+    "reproduction": "The published ASV row is for N=8. Both arms consume and verify the returned paths.",
+    "reviewed": true,
+    "snippet": "cases/8844/snippet.py",
+    "title": "Simplifying _build_paths_from_predecessors - 10% faster",
+    "url": "https://github.com/networkx/networkx/pull/8844",
+    "workload": "All shortest paths between opposite corners of an 8\u00d78 grid"
+  },
+  "host": {
+    "cpu": "arm64",
+    "logical_cpus": 10,
+    "max_load_per_cpu": 1.25,
+    "numpy": "2.2.6",
+    "os": "macOS-15.6.1-arm64-arm-64bit",
+    "pinned_cpu": null,
+    "python": "3.12.13",
+    "scipy": "1.15.3"
+  },
+  "max_pairs": 100,
+  "seed": 17,
+  "sie": null,
+  "source": "reviewed_offline",
+  "stop_reason": "pair_budget",
+  "warmups": {
+    "run_aa": {
+      "load_per_cpu": 0.431298828125,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9",
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9"
+      ],
+      "seconds": [
+        0.0025585829971532803,
+        0.0025969999987864867
+      ]
+    },
+    "run_ab": {
+      "load_per_cpu": 0.484814453125,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9",
+        "a898a8776c1b93c5718bf0d1c5f4e90fc60d7bc54c8699bc676cf9f60ce2aec9"
+      ],
+      "seconds": [
+        0.0034194999971077777,
+        0.003219041998818284
+      ]
+    }
+  }
+}

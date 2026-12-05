@@ -1,6 +1,6 @@
 # Sample of Two · evidence
 
-10 of 13 mined PR workloads measured.
+13 of 13 mined PR workloads measured.
 
 | PR | Benchmark | Claimed | Measured (95% CI) | Verdict | A/B pairs |
 | --- | --- | ---: | --- | --- | ---: |
@@ -14,14 +14,14 @@
 | [#8218](https://github.com/networkx/networkx/pull/8218) | `single_source_dijkstra_path` | +3.5% | +0.2% [-1.1%, +1.4%] | NOT_DETECTABLE | 100 |
 | [#8266](https://github.com/networkx/networkx/pull/8266) | `is_connected` | +11.4% | +13.1% [+10.7%, +16.6%] | CONFIRMED | 70 |
 | [#8460](https://github.com/networkx/networkx/pull/8460) | `all_shortest_paths` | +44.7% | +34.5% [+33.2%, +36.2%] | OVERSTATED | 10 |
-| [#8756](https://github.com/networkx/networkx/pull/8756) | `gomory_hu_tree` | +26.5% | — — | Pending | — |
-| [#8844](https://github.com/networkx/networkx/pull/8844) | `all_shortest_paths` | +11.1% | — — | Pending | — |
-| [#9002](https://github.com/networkx/networkx/pull/9002) | `bridges` | +72.2% | — — | Pending | — |
+| [#8756](https://github.com/networkx/networkx/pull/8756) | `gomory_hu_tree` | +26.5% | +37.5% [+36.6%, +39.5%] | CONFIRMED | 10 |
+| [#8844](https://github.com/networkx/networkx/pull/8844) | `all_shortest_paths` | +11.1% | +6.8% [+6.1%, +7.6%] | NOT_DETECTABLE | 100 |
+| [#9002](https://github.com/networkx/networkx/pull/9002) | `bridges` | +72.2% | +64.2% [+63.3%, +65.5%] | OVERSTATED | 10 |
 
 ## Sample of Two
 
-The two-pair point verdict disagreed with the full verdict in 14.1% of the mini-experiments (equal weight per case, conditional bootstrap 95% CI [+10.3%, +18.5%]).
-Adaptive A/B pairs used 430 of 1000 in the fixed budget.
+The two-pair point verdict disagreed with the full verdict in 12.7% of the mini-experiments (equal weight per case, conditional bootstrap 95% CI [+9.8%, +16.4%]).
+Adaptive A/B pairs used 550 of 1300 in the fixed budget.
 
 ## Routing, extraction, and spend
 

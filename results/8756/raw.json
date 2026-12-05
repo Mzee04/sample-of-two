@@ -1,0 +1,377 @@
+{
+  "aa": [
+    {
+      "load_per_cpu": 0.48486328125,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "3c5fb4d0feed87db861d472f32753fe5cf3371eb9b09f4c023c418f6e34dcc61",
+        "3c5fb4d0feed87db861d472f32753fe5cf3371eb9b09f4c023c418f6e34dcc61"
+      ],
+      "seconds": [
+        0.5949627499976486,
+        0.677728874998138
+      ]
+    },
+    {
+      "load_per_cpu": 0.48603515625,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "3c5fb4d0feed87db861d472f32753fe5cf3371eb9b09f4c023c418f6e34dcc61",
+        "3c5fb4d0feed87db861d472f32753fe5cf3371eb9b09f4c023c418f6e34dcc61"
+      ],
+      "seconds": [
+        0.8100773750011285,
+        0.7318537079991074
+      ]
+    },
+    {
+      "load_per_cpu": 0.47109375,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "3c5fb4d0feed87db861d472f32753fe5cf3371eb9b09f4c023c418f6e34dcc61",
+        "3c5fb4d0feed87db861d472f32753fe5cf3371eb9b09f4c023c418f6e34dcc61"
+      ],
+      "seconds": [
+        0.7182241669979703,
+        1.2717814999996335
+      ]
+    },
+    {
+      "load_per_cpu": 0.47109375,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "3c5fb4d0feed87db861d472f32753fe5cf3371eb9b09f4c023c418f6e34dcc61",
+        "3c5fb4d0feed87db861d472f32753fe5cf3371eb9b09f4c023c418f6e34dcc61"
+      ],
+      "seconds": [
+        0.654284167001606,
+        0.8117535000019416
+      ]
+    },
+    {
+      "load_per_cpu": 0.47109375,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "3c5fb4d0feed87db861d472f32753fe5cf3371eb9b09f4c023c418f6e34dcc61",
+        "3c5fb4d0feed87db861d472f32753fe5cf3371eb9b09f4c023c418f6e34dcc61"
+      ],
+      "seconds": [
+        0.6216983750018699,
+        0.6239820000009786
+      ]
+    },
+    {
+      "load_per_cpu": 0.465380859375,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "3c5fb4d0feed87db861d472f32753fe5cf3371eb9b09f4c023c418f6e34dcc61",
+        "3c5fb4d0feed87db861d472f32753fe5cf3371eb9b09f4c023c418f6e34dcc61"
+      ],
+      "seconds": [
+        0.6363465419999557,
+        0.6266928749973886
+      ]
+    },
+    {
+      "load_per_cpu": 0.465380859375,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "3c5fb4d0feed87db861d472f32753fe5cf3371eb9b09f4c023c418f6e34dcc61",
+        "3c5fb4d0feed87db861d472f32753fe5cf3371eb9b09f4c023c418f6e34dcc61"
+      ],
+      "seconds": [
+        0.6020951659993443,
+        0.6611788749978587
+      ]
+    },
+    {
+      "load_per_cpu": 0.444091796875,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "3c5fb4d0feed87db861d472f32753fe5cf3371eb9b09f4c023c418f6e34dcc61",
+        "3c5fb4d0feed87db861d472f32753fe5cf3371eb9b09f4c023c418f6e34dcc61"
+      ],
+      "seconds": [
+        0.44939870800226345,
+        0.47729708300175844
+      ]
+    },
+    {
+      "load_per_cpu": 0.444091796875,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "3c5fb4d0feed87db861d472f32753fe5cf3371eb9b09f4c023c418f6e34dcc61",
+        "3c5fb4d0feed87db861d472f32753fe5cf3371eb9b09f4c023c418f6e34dcc61"
+      ],
+      "seconds": [
+        0.44856679199801874,
+        0.5078892500023358
+      ]
+    },
+    {
+      "load_per_cpu": 0.444091796875,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "3c5fb4d0feed87db861d472f32753fe5cf3371eb9b09f4c023c418f6e34dcc61",
+        "3c5fb4d0feed87db861d472f32753fe5cf3371eb9b09f4c023c418f6e34dcc61"
+      ],
+      "seconds": [
+        0.5168500829968252,
+        0.4673852080013603
+      ]
+    }
+  ],
+  "ab": [
+    {
+      "load_per_cpu": 0.41650390625,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "3c5fb4d0feed87db861d472f32753fe5cf3371eb9b09f4c023c418f6e34dcc61",
+        "3c5fb4d0feed87db861d472f32753fe5cf3371eb9b09f4c023c418f6e34dcc61"
+      ],
+      "seconds": [
+        0.45118612499936717,
+        0.28311445800136426
+      ]
+    },
+    {
+      "load_per_cpu": 0.41650390625,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "3c5fb4d0feed87db861d472f32753fe5cf3371eb9b09f4c023c418f6e34dcc61",
+        "3c5fb4d0feed87db861d472f32753fe5cf3371eb9b09f4c023c418f6e34dcc61"
+      ],
+      "seconds": [
+        0.4478791250003269,
+        0.2774862500009476
+      ]
+    },
+    {
+      "load_per_cpu": 0.41650390625,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "3c5fb4d0feed87db861d472f32753fe5cf3371eb9b09f4c023c418f6e34dcc61",
+        "3c5fb4d0feed87db861d472f32753fe5cf3371eb9b09f4c023c418f6e34dcc61"
+      ],
+      "seconds": [
+        0.44771633300115354,
+        0.2780170000005455
+      ]
+    },
+    {
+      "load_per_cpu": 0.40712890625,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "3c5fb4d0feed87db861d472f32753fe5cf3371eb9b09f4c023c418f6e34dcc61",
+        "3c5fb4d0feed87db861d472f32753fe5cf3371eb9b09f4c023c418f6e34dcc61"
+      ],
+      "seconds": [
+        0.5336940000015602,
+        0.2811777079987223
+      ]
+    },
+    {
+      "load_per_cpu": 0.40712890625,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "3c5fb4d0feed87db861d472f32753fe5cf3371eb9b09f4c023c418f6e34dcc61",
+        "3c5fb4d0feed87db861d472f32753fe5cf3371eb9b09f4c023c418f6e34dcc61"
+      ],
+      "seconds": [
+        0.46673020900198026,
+        0.2904684579989407
+      ]
+    },
+    {
+      "load_per_cpu": 0.40712890625,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "3c5fb4d0feed87db861d472f32753fe5cf3371eb9b09f4c023c418f6e34dcc61",
+        "3c5fb4d0feed87db861d472f32753fe5cf3371eb9b09f4c023c418f6e34dcc61"
+      ],
+      "seconds": [
+        0.4493082079970918,
+        0.279183082999225
+      ]
+    },
+    {
+      "load_per_cpu": 0.40712890625,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "3c5fb4d0feed87db861d472f32753fe5cf3371eb9b09f4c023c418f6e34dcc61",
+        "3c5fb4d0feed87db861d472f32753fe5cf3371eb9b09f4c023c418f6e34dcc61"
+      ],
+      "seconds": [
+        0.4466194999986328,
+        0.278898874999868
+      ]
+    },
+    {
+      "load_per_cpu": 0.39052734375,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "3c5fb4d0feed87db861d472f32753fe5cf3371eb9b09f4c023c418f6e34dcc61",
+        "3c5fb4d0feed87db861d472f32753fe5cf3371eb9b09f4c023c418f6e34dcc61"
+      ],
+      "seconds": [
+        0.44694725000226754,
+        0.28210554199904436
+      ]
+    },
+    {
+      "load_per_cpu": 0.39052734375,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "3c5fb4d0feed87db861d472f32753fe5cf3371eb9b09f4c023c418f6e34dcc61",
+        "3c5fb4d0feed87db861d472f32753fe5cf3371eb9b09f4c023c418f6e34dcc61"
+      ],
+      "seconds": [
+        0.4450704170012614,
+        0.289951500002644
+      ]
+    },
+    {
+      "load_per_cpu": 0.39052734375,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "3c5fb4d0feed87db861d472f32753fe5cf3371eb9b09f4c023c418f6e34dcc61",
+        "3c5fb4d0feed87db861d472f32753fe5cf3371eb9b09f4c023c418f6e34dcc61"
+      ],
+      "seconds": [
+        0.46251233300063177,
+        0.27765974999783793
+      ]
+    }
+  ],
+  "case": {
+    "author_head": "49b5c0c34ebc0703ca503c0e24b64df94ff361b9",
+    "base": "3b4c227fda1c5462e6c04ac1ed7e7b0d8f2eacd4",
+    "benchmark": "gomory_hu_tree",
+    "claim_text": "Speed up the residual flow reset in `edmonds_karp` and simplify the `minimum_cut` partition \u2014 0.476 s to 0.350 s for Gomory\u2013Hu tree on G(n,p), n=300, p=0.05, randomized capacities",
+    "claimed_effect": 0.26470588235294124,
+    "files": [
+      "networkx/algorithms/flow/edmondskarp.py",
+      "networkx/algorithms/flow/maxflow.py",
+      "networkx/algorithms/flow/tests/test_maxflow.py"
+    ],
+    "github_base": "b1f956344071ba1adfad17d56d62a7a78dfd37e6",
+    "head": "f77c3b6852fb2ec3ed6575d0f42cd028c9a9dcb0",
+    "magnitude": "0.476 s to 0.350 s",
+    "merged_at": "2026-07-17T18:53:12Z",
+    "pr": 8756,
+    "proof_excerpt": "Two commits, both about the same hot path: workloads that run many flow computations on one reused residual network: `node_connectivity`, `all_node_cuts`, `k_components`, `gomory_hu_tree`, the connectivity approximations. Companion to #8754, which removed a different kind of waste (building and discarding the flow dict) from the same path; the two compose.",
+    "reproduction": "The published seed and capacity distribution are unspecified. The reproduction uses seed 42 and uniform integer capacities from 1 to 100. Verification checks the tree and cut-equivalent path minima.",
+    "reviewed": true,
+    "snippet": "cases/8756/snippet.py",
+    "title": "Speed up the residual flow reset in `edmonds_karp` and simplify the `minimum_cut` partition",
+    "url": "https://github.com/networkx/networkx/pull/8756",
+    "workload": "Gomory\u2013Hu tree on G(n,p), n=300, p=0.05, randomized capacities"
+  },
+  "host": {
+    "cpu": "arm64",
+    "logical_cpus": 10,
+    "max_load_per_cpu": 1.25,
+    "numpy": "2.2.6",
+    "os": "macOS-15.6.1-arm64-arm-64bit",
+    "pinned_cpu": null,
+    "python": "3.12.13",
+    "scipy": "1.15.3"
+  },
+  "max_pairs": 100,
+  "seed": 17,
+  "sie": null,
+  "source": "reviewed_offline",
+  "stop_reason": "decisive",
+  "warmups": {
+    "run_aa": {
+      "load_per_cpu": 0.48486328125,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "3c5fb4d0feed87db861d472f32753fe5cf3371eb9b09f4c023c418f6e34dcc61",
+        "3c5fb4d0feed87db861d472f32753fe5cf3371eb9b09f4c023c418f6e34dcc61"
+      ],
+      "seconds": [
+        0.48151858300116146,
+        0.5651713330007624
+      ]
+    },
+    "run_ab": {
+      "load_per_cpu": 0.41650390625,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "3c5fb4d0feed87db861d472f32753fe5cf3371eb9b09f4c023c418f6e34dcc61",
+        "3c5fb4d0feed87db861d472f32753fe5cf3371eb9b09f4c023c418f6e34dcc61"
+      ],
+      "seconds": [
+        0.48636749999786844,
+        0.2782335409974621
+      ]
+    }
+  }
+}

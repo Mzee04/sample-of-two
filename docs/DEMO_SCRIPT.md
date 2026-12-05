@@ -7,7 +7,7 @@ Record the browser and terminal at native 1920×1080. Set the browser viewport b
 - **OVERSTATED** [NetworkX #8460](https://github.com/networkx/networkx/pull/8460) measured +34.5% with 95% CI [+33.2%, +36.2%].
 - **NOT_DETECTABLE** [NetworkX #7971](https://github.com/networkx/networkx/pull/7971) measured +0.1% with 95% CI [-2.0%, +1.8%].
   Projected extension is 490 pairs (420 A/B and 70 A/A).
-- Two-pair verdict flips **14.1%**.
+- Two-pair verdict flips **12.7%**.
 - BM25 hit@1 **84.6%**.
 - Live SIE is unmeasured. Use the offline branch of the recording script.
 <!-- generated-cues:end -->

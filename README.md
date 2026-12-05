@@ -35,7 +35,7 @@ uv run sot eval --live --fresh
 ## Measured cases
 
 <!-- generated-evidence:start -->
-The benchmark batch measured **10 of 13** reviewed PR workloads. The pinned NetworkX checkout contains **312,233** tracked text lines.
+The benchmark batch measured **13 of 13** reviewed PR workloads. The pinned NetworkX checkout contains **312,233** tracked text lines.
 
 | Demo case | Author's reduction | Measured reduction (95% CI) | A/B pairs |
 | --- | ---: | --- | ---: |
@@ -43,9 +43,9 @@ The benchmark batch measured **10 of 13** reviewed PR workloads. The pinned Netw
 | [#8460](https://github.com/networkx/networkx/pull/8460) OVERSTATED | +44.7% | +34.5% [+33.2%, +36.2%] | 10 |
 | [#7971](https://github.com/networkx/networkx/pull/7971) NOT_DETECTABLE | +4.7% | +0.1% [-2.0%, +1.8%] | 100 |
 
-Two-pair checks changed the verdict **14.1%** of the time in this batch (conditional 95% CI [+10.3%, +18.5%]).
+Two-pair checks changed the verdict **12.7%** of the time in this batch (conditional 95% CI [+9.8%, +16.4%]).
 
-Adaptive collection used **430 A/B pairs** against a fixed budget of **1000**.
+Adaptive collection used **550 A/B pairs** against a fixed budget of **1300**.
 
 BM25 routing achieved **84.6% hit@1** and **100.0% hit@3**.
 Live SIE routing, spend, and head-to-head benefit are unmeasured. The saved timing runs use the reviewed offline runner.

@@ -159,7 +159,7 @@ async function showAudit() {
   if (d.verdict === "NOT_DETECTABLE") {
     const extra = d.extra_pairs == null ? "The current sample cannot estimate a useful extension." :
       `Estimated additional pairs: ${number(d.extra_pairs)} (${number(d.extra_ab_pairs)} A/B and ${number(d.extra_aa_pairs)} A/A).`;
-    panel.append(element("p", `I'm not sure. ${d.reason}. ${extra}`, "notice"));
+    panel.append(element("p", `I'm not sure. ${d.reason[0].toUpperCase()}${d.reason.slice(1)}. ${extra}`, "notice"));
   }
   const details = element("div", null, "audit-details");
   details.append(detail("Reviewed benchmark", c.benchmark),

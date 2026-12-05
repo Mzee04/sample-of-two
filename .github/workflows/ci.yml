@@ -21,7 +21,7 @@ jobs:
       - run: |
           test "$(sed -n '1s/:.*//p;2s/:.*//p;3s/:.*//p;4s/:.*//p' README.md)" = "$(printf 'Workflow\nInput\nAction\nProof')"
           git check-ignore -q .env
-          rg -Fx 'Superlinked has permission to republish this project as an example.' README.md
+          git grep -Fx -- 'Superlinked has permission to republish this project as an example.' README.md
       - run: |
           if test -f results/action_log.signature.json; then
             uv run --frozen --offline sot verify-log
