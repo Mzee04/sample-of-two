@@ -1,0 +1,377 @@
+{
+  "aa": [
+    {
+      "load_per_cpu": 0.436181640625,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "1028942a4fbc812b1a897f8c55b5211a6335b0fd57644d64b96b88875588f078",
+        "1028942a4fbc812b1a897f8c55b5211a6335b0fd57644d64b96b88875588f078"
+      ],
+      "seconds": [
+        3.281916583000566,
+        3.3395576670009177
+      ]
+    },
+    {
+      "load_per_cpu": 0.41455078125,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "1028942a4fbc812b1a897f8c55b5211a6335b0fd57644d64b96b88875588f078",
+        "1028942a4fbc812b1a897f8c55b5211a6335b0fd57644d64b96b88875588f078"
+      ],
+      "seconds": [
+        3.323027832997468,
+        3.3359030419997
+      ]
+    },
+    {
+      "load_per_cpu": 0.55751953125,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "1028942a4fbc812b1a897f8c55b5211a6335b0fd57644d64b96b88875588f078",
+        "1028942a4fbc812b1a897f8c55b5211a6335b0fd57644d64b96b88875588f078"
+      ],
+      "seconds": [
+        3.3476980419982283,
+        3.379758958999446
+      ]
+    },
+    {
+      "load_per_cpu": 0.552880859375,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "1028942a4fbc812b1a897f8c55b5211a6335b0fd57644d64b96b88875588f078",
+        "1028942a4fbc812b1a897f8c55b5211a6335b0fd57644d64b96b88875588f078"
+      ],
+      "seconds": [
+        3.2856252920028055,
+        3.3140302500032703
+      ]
+    },
+    {
+      "load_per_cpu": 0.514599609375,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "1028942a4fbc812b1a897f8c55b5211a6335b0fd57644d64b96b88875588f078",
+        "1028942a4fbc812b1a897f8c55b5211a6335b0fd57644d64b96b88875588f078"
+      ],
+      "seconds": [
+        3.3313892090009176,
+        3.4319972909979697
+      ]
+    },
+    {
+      "load_per_cpu": 0.497412109375,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "1028942a4fbc812b1a897f8c55b5211a6335b0fd57644d64b96b88875588f078",
+        "1028942a4fbc812b1a897f8c55b5211a6335b0fd57644d64b96b88875588f078"
+      ],
+      "seconds": [
+        3.3207104579996667,
+        3.3486093749997963
+      ]
+    },
+    {
+      "load_per_cpu": 0.51572265625,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "1028942a4fbc812b1a897f8c55b5211a6335b0fd57644d64b96b88875588f078",
+        "1028942a4fbc812b1a897f8c55b5211a6335b0fd57644d64b96b88875588f078"
+      ],
+      "seconds": [
+        3.4127650420014106,
+        3.3057054159980908
+      ]
+    },
+    {
+      "load_per_cpu": 0.482421875,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "1028942a4fbc812b1a897f8c55b5211a6335b0fd57644d64b96b88875588f078",
+        "1028942a4fbc812b1a897f8c55b5211a6335b0fd57644d64b96b88875588f078"
+      ],
+      "seconds": [
+        3.4604946250001376,
+        3.3679439580009785
+      ]
+    },
+    {
+      "load_per_cpu": 0.469677734375,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "1028942a4fbc812b1a897f8c55b5211a6335b0fd57644d64b96b88875588f078",
+        "1028942a4fbc812b1a897f8c55b5211a6335b0fd57644d64b96b88875588f078"
+      ],
+      "seconds": [
+        3.369410584000434,
+        3.317477124997822
+      ]
+    },
+    {
+      "load_per_cpu": 0.4560546875,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "1028942a4fbc812b1a897f8c55b5211a6335b0fd57644d64b96b88875588f078",
+        "1028942a4fbc812b1a897f8c55b5211a6335b0fd57644d64b96b88875588f078"
+      ],
+      "seconds": [
+        3.29372020899973,
+        3.3557051669995417
+      ]
+    }
+  ],
+  "ab": [
+    {
+      "load_per_cpu": 0.4240234375,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "1028942a4fbc812b1a897f8c55b5211a6335b0fd57644d64b96b88875588f078",
+        "1028942a4fbc812b1a897f8c55b5211a6335b0fd57644d64b96b88875588f078"
+      ],
+      "seconds": [
+        3.417091999999684,
+        0.004513208001299063
+      ]
+    },
+    {
+      "load_per_cpu": 0.4240234375,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "1028942a4fbc812b1a897f8c55b5211a6335b0fd57644d64b96b88875588f078",
+        "1028942a4fbc812b1a897f8c55b5211a6335b0fd57644d64b96b88875588f078"
+      ],
+      "seconds": [
+        3.420251792002091,
+        0.004544916999293491
+      ]
+    },
+    {
+      "load_per_cpu": 0.4060546875,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "1028942a4fbc812b1a897f8c55b5211a6335b0fd57644d64b96b88875588f078",
+        "1028942a4fbc812b1a897f8c55b5211a6335b0fd57644d64b96b88875588f078"
+      ],
+      "seconds": [
+        3.3411260419998143,
+        0.0044702499981212895
+      ]
+    },
+    {
+      "load_per_cpu": 0.38955078125,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "1028942a4fbc812b1a897f8c55b5211a6335b0fd57644d64b96b88875588f078",
+        "1028942a4fbc812b1a897f8c55b5211a6335b0fd57644d64b96b88875588f078"
+      ],
+      "seconds": [
+        3.4247570829975302,
+        0.0043737089981732424
+      ]
+    },
+    {
+      "load_per_cpu": 0.366357421875,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "1028942a4fbc812b1a897f8c55b5211a6335b0fd57644d64b96b88875588f078",
+        "1028942a4fbc812b1a897f8c55b5211a6335b0fd57644d64b96b88875588f078"
+      ],
+      "seconds": [
+        3.3844541660000687,
+        0.004433083999174414
+      ]
+    },
+    {
+      "load_per_cpu": 0.366357421875,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "1028942a4fbc812b1a897f8c55b5211a6335b0fd57644d64b96b88875588f078",
+        "1028942a4fbc812b1a897f8c55b5211a6335b0fd57644d64b96b88875588f078"
+      ],
+      "seconds": [
+        3.466257832998963,
+        0.004357375000836328
+      ]
+    },
+    {
+      "load_per_cpu": 0.36103515625,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "1028942a4fbc812b1a897f8c55b5211a6335b0fd57644d64b96b88875588f078",
+        "1028942a4fbc812b1a897f8c55b5211a6335b0fd57644d64b96b88875588f078"
+      ],
+      "seconds": [
+        3.365667416997894,
+        0.004469207997317426
+      ]
+    },
+    {
+      "load_per_cpu": 0.356103515625,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "1028942a4fbc812b1a897f8c55b5211a6335b0fd57644d64b96b88875588f078",
+        "1028942a4fbc812b1a897f8c55b5211a6335b0fd57644d64b96b88875588f078"
+      ],
+      "seconds": [
+        3.3907774159997643,
+        0.004784084001585143
+      ]
+    },
+    {
+      "load_per_cpu": 0.3755859375,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "1028942a4fbc812b1a897f8c55b5211a6335b0fd57644d64b96b88875588f078",
+        "1028942a4fbc812b1a897f8c55b5211a6335b0fd57644d64b96b88875588f078"
+      ],
+      "seconds": [
+        3.684343375000026,
+        0.004351499999756925
+      ]
+    },
+    {
+      "load_per_cpu": 0.385546875,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "1028942a4fbc812b1a897f8c55b5211a6335b0fd57644d64b96b88875588f078",
+        "1028942a4fbc812b1a897f8c55b5211a6335b0fd57644d64b96b88875588f078"
+      ],
+      "seconds": [
+        3.3729224170019734,
+        0.004442292000021553
+      ]
+    }
+  ],
+  "case": {
+    "author_head": "3f408457c3ef31cfe171c665818d369ba9780b93",
+    "base": "9d96e778b5c2fb3781ab4a4069ab36fbb17ba467",
+    "benchmark": "center",
+    "claim_text": "Improve Performance of Tree Isomorphism and Center Calculation  \u2014 7.418421 s to 0.007979 s for Center of a 5,000-node path",
+    "claimed_effect": 0.9989244341888928,
+    "files": [
+      "networkx/algorithms/distance_measures.py",
+      "networkx/algorithms/isomorphism/tree_isomorphism.py",
+      "networkx/algorithms/tests/test_distance_measures.py"
+    ],
+    "github_base": "37fd64ced70b896d92eb4940f2d6a78bfc3ad328",
+    "head": "a986762f2a1919126df2174644232c92c58be2be",
+    "magnitude": "7.418421 s to 0.007979 s",
+    "merged_at": "2025-04-15T03:47:10Z",
+    "pr": 7946,
+    "proof_excerpt": "When working with https://github.com/networkx/networkx/pull/7945 I tried running tree_isomorphism for big (over 1000 nodes) path graphs and realized method was pretty slow even though docs claimed time complexity of ``O(n*log(n))``. After diving deep I realized center calculation was not leveraging the fact input graph was a tree, where we can use specialized algorithm with better time complexity.",
+    "reproduction": "The published workload includes graph construction. Both arms time it.",
+    "reviewed": true,
+    "snippet": "cases/7946/snippet.py",
+    "title": "Improve Performance of Tree Isomorphism and Center Calculation ",
+    "url": "https://github.com/networkx/networkx/pull/7946",
+    "workload": "Center of a 5,000-node path"
+  },
+  "host": {
+    "cpu": "arm64",
+    "logical_cpus": 10,
+    "max_load_per_cpu": 1.25,
+    "numpy": "2.2.6",
+    "os": "macOS-15.6.1-arm64-arm-64bit",
+    "pinned_cpu": null,
+    "python": "3.12.13",
+    "scipy": "1.15.3"
+  },
+  "max_pairs": 100,
+  "seed": 17,
+  "sie": null,
+  "source": "reviewed_offline",
+  "stop_reason": "decisive",
+  "warmups": {
+    "run_aa": {
+      "load_per_cpu": 0.43935546875,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "1028942a4fbc812b1a897f8c55b5211a6335b0fd57644d64b96b88875588f078",
+        "1028942a4fbc812b1a897f8c55b5211a6335b0fd57644d64b96b88875588f078"
+      ],
+      "seconds": [
+        3.308151542001724,
+        3.4830915840029775
+      ]
+    },
+    "run_ab": {
+      "load_per_cpu": 0.4435546875,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "1028942a4fbc812b1a897f8c55b5211a6335b0fd57644d64b96b88875588f078",
+        "1028942a4fbc812b1a897f8c55b5211a6335b0fd57644d64b96b88875588f078"
+      ],
+      "seconds": [
+        3.4132253330026288,
+        0.0044432499998947605
+      ]
+    }
+  }
+}

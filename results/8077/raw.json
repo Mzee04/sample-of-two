@@ -1,0 +1,376 @@
+{
+  "aa": [
+    {
+      "load_per_cpu": 0.45869140625,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b",
+        "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b"
+      ],
+      "seconds": [
+        0.49440987500202027,
+        0.7119043329985288
+      ]
+    },
+    {
+      "load_per_cpu": 0.45869140625,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b",
+        "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b"
+      ],
+      "seconds": [
+        0.5187706250035262,
+        0.5213762499988661
+      ]
+    },
+    {
+      "load_per_cpu": 0.45869140625,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b",
+        "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b"
+      ],
+      "seconds": [
+        0.5238647080004739,
+        0.5021146670005692
+      ]
+    },
+    {
+      "load_per_cpu": 0.437939453125,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b",
+        "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b"
+      ],
+      "seconds": [
+        0.473829750000732,
+        0.4843189999992319
+      ]
+    },
+    {
+      "load_per_cpu": 0.437939453125,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b",
+        "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b"
+      ],
+      "seconds": [
+        0.555854709000414,
+        0.5331845000000612
+      ]
+    },
+    {
+      "load_per_cpu": 0.41083984375,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b",
+        "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b"
+      ],
+      "seconds": [
+        0.48154270899976837,
+        0.4934279160006554
+      ]
+    },
+    {
+      "load_per_cpu": 0.41083984375,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b",
+        "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b"
+      ],
+      "seconds": [
+        0.4890808339987416,
+        0.47712562500237254
+      ]
+    },
+    {
+      "load_per_cpu": 0.41083984375,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b",
+        "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b"
+      ],
+      "seconds": [
+        0.5252116250012477,
+        0.4853413329983596
+      ]
+    },
+    {
+      "load_per_cpu": 0.4099609375,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b",
+        "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b"
+      ],
+      "seconds": [
+        0.48611437500221655,
+        0.4782464580021042
+      ]
+    },
+    {
+      "load_per_cpu": 0.4099609375,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b",
+        "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b"
+      ],
+      "seconds": [
+        0.5012648750016524,
+        0.48754845800067415
+      ]
+    }
+  ],
+  "ab": [
+    {
+      "load_per_cpu": 0.409130859375,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b",
+        "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b"
+      ],
+      "seconds": [
+        0.47843720800301526,
+        1.3921091249976598
+      ]
+    },
+    {
+      "load_per_cpu": 0.400390625,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b",
+        "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b"
+      ],
+      "seconds": [
+        0.47577741599889123,
+        1.402808916001959
+      ]
+    },
+    {
+      "load_per_cpu": 0.400390625,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b",
+        "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b"
+      ],
+      "seconds": [
+        0.48087149999992107,
+        1.3777531249979802
+      ]
+    },
+    {
+      "load_per_cpu": 0.488427734375,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b",
+        "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b"
+      ],
+      "seconds": [
+        0.49482733300101245,
+        1.4786287089991674
+      ]
+    },
+    {
+      "load_per_cpu": 0.488427734375,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b",
+        "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b"
+      ],
+      "seconds": [
+        0.4810907080027391,
+        1.4190699579994543
+      ]
+    },
+    {
+      "load_per_cpu": 0.489306640625,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b",
+        "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b"
+      ],
+      "seconds": [
+        0.4766907090015593,
+        1.398473125002056
+      ]
+    },
+    {
+      "load_per_cpu": 0.48212890625,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b",
+        "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b"
+      ],
+      "seconds": [
+        0.47851612500016927,
+        1.3758066250011325
+      ]
+    },
+    {
+      "load_per_cpu": 0.48212890625,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b",
+        "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b"
+      ],
+      "seconds": [
+        0.4795320000011998,
+        1.3806543749997218
+      ]
+    },
+    {
+      "load_per_cpu": 0.459521484375,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b",
+        "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b"
+      ],
+      "seconds": [
+        0.48148487499929615,
+        1.3861464170004183
+      ]
+    },
+    {
+      "load_per_cpu": 0.459521484375,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b",
+        "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b"
+      ],
+      "seconds": [
+        0.47360604099958437,
+        1.3687599999975646
+      ]
+    }
+  ],
+  "case": {
+    "author_head": "15480eab86c1b533b49c2eac82cab81d632a56f6",
+    "base": "860948df5b1f3d6f0c22d88c2b2b668c319dc3eb",
+    "benchmark": "edges_equal",
+    "claim_text": "Performance improvement and tests for `edges_equal` \u2014 1.8564390659332275 s to 0.8450418949127197 s for Compare edges in two complete graphs with 1,000 nodes each",
+    "claimed_effect": 0.5448049384330753,
+    "files": [
+      "networkx/utils/misc.py",
+      "networkx/utils/tests/test_misc.py"
+    ],
+    "github_base": "9f8e7e298828ced14200e6bdabcd6d02f5965cec",
+    "head": "8aefda8cd0f85cfcd369fad0c946d72c79a6d2ca",
+    "magnitude": "1.8564390659332275 s to 0.8450418949127197 s",
+    "merged_at": "2025-07-09T14:28:20Z",
+    "pr": 8077,
+    "proof_excerpt": null,
+    "reproduction": "The author averaged the best runs. This audit uses medians.",
+    "reviewed": true,
+    "snippet": "cases/8077/snippet.py",
+    "title": "Performance improvement and tests for `edges_equal`",
+    "url": "https://github.com/networkx/networkx/pull/8077",
+    "workload": "Compare edges in two complete graphs with 1,000 nodes each"
+  },
+  "host": {
+    "cpu": "arm64",
+    "logical_cpus": 10,
+    "max_load_per_cpu": 1.25,
+    "numpy": "2.2.6",
+    "os": "macOS-15.6.1-arm64-arm-64bit",
+    "pinned_cpu": null,
+    "python": "3.12.13",
+    "scipy": "1.15.3"
+  },
+  "max_pairs": 100,
+  "seed": 17,
+  "sie": null,
+  "source": "reviewed_offline",
+  "stop_reason": "decisive",
+  "warmups": {
+    "run_aa": {
+      "load_per_cpu": 0.385498046875,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b",
+        "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b"
+      ],
+      "seconds": [
+        0.4970413750015723,
+        0.5602010000002338
+      ]
+    },
+    "run_ab": {
+      "load_per_cpu": 0.409130859375,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b",
+        "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b"
+      ],
+      "seconds": [
+        0.48292412500086357,
+        1.407139916998858
+      ]
+    }
+  }
+}

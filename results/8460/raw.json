@@ -1,0 +1,376 @@
+{
+  "aa": [
+    {
+      "load_per_cpu": 0.52958984375,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "2cdf88bb34daab3454563b1c815262a92107bc8cd755fb3007130b9c10d3fa2d",
+        "2cdf88bb34daab3454563b1c815262a92107bc8cd755fb3007130b9c10d3fa2d"
+      ],
+      "seconds": [
+        0.06315312500009895,
+        0.06680445799793233
+      ]
+    },
+    {
+      "load_per_cpu": 0.52958984375,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "2cdf88bb34daab3454563b1c815262a92107bc8cd755fb3007130b9c10d3fa2d",
+        "2cdf88bb34daab3454563b1c815262a92107bc8cd755fb3007130b9c10d3fa2d"
+      ],
+      "seconds": [
+        0.06734579199837754,
+        0.06644504099676851
+      ]
+    },
+    {
+      "load_per_cpu": 0.52958984375,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "2cdf88bb34daab3454563b1c815262a92107bc8cd755fb3007130b9c10d3fa2d",
+        "2cdf88bb34daab3454563b1c815262a92107bc8cd755fb3007130b9c10d3fa2d"
+      ],
+      "seconds": [
+        0.06730204099949333,
+        0.0677291249994596
+      ]
+    },
+    {
+      "load_per_cpu": 0.52958984375,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "2cdf88bb34daab3454563b1c815262a92107bc8cd755fb3007130b9c10d3fa2d",
+        "2cdf88bb34daab3454563b1c815262a92107bc8cd755fb3007130b9c10d3fa2d"
+      ],
+      "seconds": [
+        0.0678318339996622,
+        0.06288466600017273
+      ]
+    },
+    {
+      "load_per_cpu": 0.52958984375,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "2cdf88bb34daab3454563b1c815262a92107bc8cd755fb3007130b9c10d3fa2d",
+        "2cdf88bb34daab3454563b1c815262a92107bc8cd755fb3007130b9c10d3fa2d"
+      ],
+      "seconds": [
+        0.062400750000961125,
+        0.06734208300258615
+      ]
+    },
+    {
+      "load_per_cpu": 0.527197265625,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "2cdf88bb34daab3454563b1c815262a92107bc8cd755fb3007130b9c10d3fa2d",
+        "2cdf88bb34daab3454563b1c815262a92107bc8cd755fb3007130b9c10d3fa2d"
+      ],
+      "seconds": [
+        0.0742281670027296,
+        0.0685970409977017
+      ]
+    },
+    {
+      "load_per_cpu": 0.527197265625,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "2cdf88bb34daab3454563b1c815262a92107bc8cd755fb3007130b9c10d3fa2d",
+        "2cdf88bb34daab3454563b1c815262a92107bc8cd755fb3007130b9c10d3fa2d"
+      ],
+      "seconds": [
+        0.08182591700096964,
+        0.08674212500045542
+      ]
+    },
+    {
+      "load_per_cpu": 0.527197265625,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "2cdf88bb34daab3454563b1c815262a92107bc8cd755fb3007130b9c10d3fa2d",
+        "2cdf88bb34daab3454563b1c815262a92107bc8cd755fb3007130b9c10d3fa2d"
+      ],
+      "seconds": [
+        0.07086566699945251,
+        0.08291841599930194
+      ]
+    },
+    {
+      "load_per_cpu": 0.527197265625,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "2cdf88bb34daab3454563b1c815262a92107bc8cd755fb3007130b9c10d3fa2d",
+        "2cdf88bb34daab3454563b1c815262a92107bc8cd755fb3007130b9c10d3fa2d"
+      ],
+      "seconds": [
+        0.06219183299981523,
+        0.05891962500027148
+      ]
+    },
+    {
+      "load_per_cpu": 0.527197265625,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "2cdf88bb34daab3454563b1c815262a92107bc8cd755fb3007130b9c10d3fa2d",
+        "2cdf88bb34daab3454563b1c815262a92107bc8cd755fb3007130b9c10d3fa2d"
+      ],
+      "seconds": [
+        0.057448999999905936,
+        0.05726945900096325
+      ]
+    }
+  ],
+  "ab": [
+    {
+      "load_per_cpu": 0.527197265625,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "2cdf88bb34daab3454563b1c815262a92107bc8cd755fb3007130b9c10d3fa2d",
+        "2cdf88bb34daab3454563b1c815262a92107bc8cd755fb3007130b9c10d3fa2d"
+      ],
+      "seconds": [
+        0.05378433300211327,
+        0.03519508299723384
+      ]
+    },
+    {
+      "load_per_cpu": 0.5009765625,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "2cdf88bb34daab3454563b1c815262a92107bc8cd755fb3007130b9c10d3fa2d",
+        "2cdf88bb34daab3454563b1c815262a92107bc8cd755fb3007130b9c10d3fa2d"
+      ],
+      "seconds": [
+        0.05340208299821825,
+        0.03386725000018487
+      ]
+    },
+    {
+      "load_per_cpu": 0.5009765625,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "2cdf88bb34daab3454563b1c815262a92107bc8cd755fb3007130b9c10d3fa2d",
+        "2cdf88bb34daab3454563b1c815262a92107bc8cd755fb3007130b9c10d3fa2d"
+      ],
+      "seconds": [
+        0.050864584001828916,
+        0.03417454200098291
+      ]
+    },
+    {
+      "load_per_cpu": 0.5009765625,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "2cdf88bb34daab3454563b1c815262a92107bc8cd755fb3007130b9c10d3fa2d",
+        "2cdf88bb34daab3454563b1c815262a92107bc8cd755fb3007130b9c10d3fa2d"
+      ],
+      "seconds": [
+        0.05129725000006147,
+        0.03421337500185473
+      ]
+    },
+    {
+      "load_per_cpu": 0.5009765625,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "2cdf88bb34daab3454563b1c815262a92107bc8cd755fb3007130b9c10d3fa2d",
+        "2cdf88bb34daab3454563b1c815262a92107bc8cd755fb3007130b9c10d3fa2d"
+      ],
+      "seconds": [
+        0.05083300000114832,
+        0.033900209000421455
+      ]
+    },
+    {
+      "load_per_cpu": 0.5009765625,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "2cdf88bb34daab3454563b1c815262a92107bc8cd755fb3007130b9c10d3fa2d",
+        "2cdf88bb34daab3454563b1c815262a92107bc8cd755fb3007130b9c10d3fa2d"
+      ],
+      "seconds": [
+        0.05136783399939304,
+        0.03344029200161458
+      ]
+    },
+    {
+      "load_per_cpu": 0.5009765625,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "2cdf88bb34daab3454563b1c815262a92107bc8cd755fb3007130b9c10d3fa2d",
+        "2cdf88bb34daab3454563b1c815262a92107bc8cd755fb3007130b9c10d3fa2d"
+      ],
+      "seconds": [
+        0.05102483299924643,
+        0.03348425000149291
+      ]
+    },
+    {
+      "load_per_cpu": 0.5009765625,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "2cdf88bb34daab3454563b1c815262a92107bc8cd755fb3007130b9c10d3fa2d",
+        "2cdf88bb34daab3454563b1c815262a92107bc8cd755fb3007130b9c10d3fa2d"
+      ],
+      "seconds": [
+        0.053608458998496644,
+        0.03415600000153063
+      ]
+    },
+    {
+      "load_per_cpu": 0.5009765625,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "2cdf88bb34daab3454563b1c815262a92107bc8cd755fb3007130b9c10d3fa2d",
+        "2cdf88bb34daab3454563b1c815262a92107bc8cd755fb3007130b9c10d3fa2d"
+      ],
+      "seconds": [
+        0.05325495799843338,
+        0.03456191699660849
+      ]
+    },
+    {
+      "load_per_cpu": 0.5009765625,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "2cdf88bb34daab3454563b1c815262a92107bc8cd755fb3007130b9c10d3fa2d",
+        "2cdf88bb34daab3454563b1c815262a92107bc8cd755fb3007130b9c10d3fa2d"
+      ],
+      "seconds": [
+        0.05294879199936986,
+        0.03502591699725599
+      ]
+    }
+  ],
+  "case": {
+    "author_head": "8f4dbdeec09190aa8bd2c8fefe509af8211e8113",
+    "base": "951201eebb7d2fde94f70aff168d36a702599c90",
+    "benchmark": "all_shortest_paths",
+    "claim_text": "Optimize `_build_paths_from_predecessors` stack logic for 30-40% speedup \u2014 0.190 s to 0.105 s for All shortest paths between opposite corners of a 10\u00d710 grid",
+    "claimed_effect": 0.44736842105263164,
+    "files": [
+      "benchmarks/benchmarks/benchmark_shortest_path.py",
+      "networkx/algorithms/shortest_paths/generic.py"
+    ],
+    "github_base": "e577796707472e66dfdf8d8e6e633d347e856da7",
+    "head": "c1c468d521d6e5baccc0cc2b2a2b015a5d8ff02b",
+    "magnitude": "0.190 s to 0.105 s",
+    "merged_at": "2026-04-15T03:30:18Z",
+    "pr": 8460,
+    "proof_excerpt": null,
+    "reproduction": "The published table counts paths without retaining them. Verification checks the exact count.",
+    "reviewed": true,
+    "snippet": "cases/8460/snippet.py",
+    "title": "Optimize `_build_paths_from_predecessors` stack logic for 30-40% speedup",
+    "url": "https://github.com/networkx/networkx/pull/8460",
+    "workload": "All shortest paths between opposite corners of a 10\u00d710 grid"
+  },
+  "host": {
+    "cpu": "arm64",
+    "logical_cpus": 10,
+    "max_load_per_cpu": 1.25,
+    "numpy": "2.2.6",
+    "os": "macOS-15.6.1-arm64-arm-64bit",
+    "pinned_cpu": null,
+    "python": "3.12.13",
+    "scipy": "1.15.3"
+  },
+  "max_pairs": 100,
+  "seed": 17,
+  "sie": null,
+  "source": "reviewed_offline",
+  "stop_reason": "decisive",
+  "warmups": {
+    "run_aa": {
+      "load_per_cpu": 0.52958984375,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "2cdf88bb34daab3454563b1c815262a92107bc8cd755fb3007130b9c10d3fa2d",
+        "2cdf88bb34daab3454563b1c815262a92107bc8cd755fb3007130b9c10d3fa2d"
+      ],
+      "seconds": [
+        0.053786833999765804,
+        0.05844483300097636
+      ]
+    },
+    "run_ab": {
+      "load_per_cpu": 0.527197265625,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "2cdf88bb34daab3454563b1c815262a92107bc8cd755fb3007130b9c10d3fa2d",
+        "2cdf88bb34daab3454563b1c815262a92107bc8cd755fb3007130b9c10d3fa2d"
+      ],
+      "seconds": [
+        0.05285454100157949,
+        0.034975916998519097
+      ]
+    }
+  }
+}

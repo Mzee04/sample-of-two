@@ -53,8 +53,6 @@ class LiveAudit:
         self.attempted_routes = set()
         self.cleanup = ExitStack()
         self.sie_start = len(sie.calls)
-        self.wall_deadline = None
-        self.explanation = None
         self.tools = Tools(runner.policy, log, {
             name: getattr(self, name) for name in (
                 "get_pr", "extract_claim", "route_claim", "checkout_worktrees", "run_aa",
@@ -88,8 +86,11 @@ class LiveAudit:
         if self.pr["pr_guard"]["blocked"]:
             text = self.case["claim_text"]
         self.claim = extract(text, self.sie)
+        if self.claim["metric"] == "non_performance":
+            raise BenchmarkError("SIE classification found no performance claim to audit")
         return {"extracted_effect": self.claim["effect"],
-                "classification_present": bool(self.claim["classification"].get("classifications")),
+                "classification_present": bool(self.claim["classification"].get("classifications")
+                                               or self.claim["classification"].get("data")),
                 "human_reviewed_magnitude_used_for_verdict": self.case["magnitude"]}
 
     def route_claim(self):
@@ -108,7 +109,6 @@ class LiveAudit:
         paths = self.cleanup.enter_context(self.runner.checkout(self.case["base"], self.case["head"]))
         self.session = self.runner.session(paths, self.case["pr"], benchmark,
                                            self.max_pairs, self.budget)
-        self.wall_deadline = self.session.deadline
         return {"benchmark": benchmark, "base": self.case["base"], "head": self.case["head"]}
 
     def run_aa(self):
@@ -164,7 +164,7 @@ class LiveAudit:
         session = self.session
         if not session.warmups and not session.reason:
             return ["run_aa"]
-        if not session.reason and monotonic() >= self.wall_deadline:
+        if not session.reason and monotonic() >= session.deadline:
             session.reason = "wall_budget"
         if self.decision:
             if self.decision["verdict"] == "NOT_DETECTABLE" and not session.reason:

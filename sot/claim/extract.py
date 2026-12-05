@@ -55,6 +55,18 @@ def extract(text, sie=None):
         magnitude = min(matches, key=lambda match: match.start())[0] if matches else None
         return asdict(Claim(text, "elapsed_time", magnitude, normalize(magnitude or ""),
                             sorted(set(APIS.findall(text))), None, None))
+    classification = sie.classify(text)
+    ranked = classification.get("classifications") or []
+    grouped = classification.get("data") or {}
+    categories = {"performance claim", "no performance claim"}
+    categories_seen = [item for item in ranked if item.get("label") in categories]
+    decision = grouped.get("performance") if isinstance(grouped, dict) else None
+    if not decision and categories_seen:
+        decision = max(categories_seen, key=lambda item: item.get("score", 0)).get("label")
+    if isinstance(decision, dict):
+        decision = decision.get("label")
+    if decision == "no performance claim":
+        return asdict(Claim(text, "non_performance", None, None, [], None, classification))
     result = sie.extract(text)
     groups = {}
     for entity in result.get("entities", []):
@@ -64,5 +76,5 @@ def extract(text, sie=None):
     return asdict(Claim(
         text, next(iter(groups.get("metric", [])), "unknown"), magnitude,
         normalize(magnitude or ""), groups.get("function", []),
-        " ".join(groups.get("workload", [])) or None, sie.classify(text),
+        " ".join(groups.get("workload", [])) or None, classification,
     ))

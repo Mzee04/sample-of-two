@@ -1,0 +1,377 @@
+{
+  "aa": [
+    {
+      "load_per_cpu": 0.445361328125,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "45aa411599bdefc7edd97bfd737621158e05ddc181895f3d745c3a1094554fe5",
+        "45aa411599bdefc7edd97bfd737621158e05ddc181895f3d745c3a1094554fe5"
+      ],
+      "seconds": [
+        0.07849433400042471,
+        0.08164533400122309
+      ]
+    },
+    {
+      "load_per_cpu": 0.445361328125,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "45aa411599bdefc7edd97bfd737621158e05ddc181895f3d745c3a1094554fe5",
+        "45aa411599bdefc7edd97bfd737621158e05ddc181895f3d745c3a1094554fe5"
+      ],
+      "seconds": [
+        0.07905954200032284,
+        0.07884387499871082
+      ]
+    },
+    {
+      "load_per_cpu": 0.44169921875,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "45aa411599bdefc7edd97bfd737621158e05ddc181895f3d745c3a1094554fe5",
+        "45aa411599bdefc7edd97bfd737621158e05ddc181895f3d745c3a1094554fe5"
+      ],
+      "seconds": [
+        0.08038400000077672,
+        0.07958491599856643
+      ]
+    },
+    {
+      "load_per_cpu": 0.44169921875,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "45aa411599bdefc7edd97bfd737621158e05ddc181895f3d745c3a1094554fe5",
+        "45aa411599bdefc7edd97bfd737621158e05ddc181895f3d745c3a1094554fe5"
+      ],
+      "seconds": [
+        0.07857999999760068,
+        0.0795836249999411
+      ]
+    },
+    {
+      "load_per_cpu": 0.44169921875,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "45aa411599bdefc7edd97bfd737621158e05ddc181895f3d745c3a1094554fe5",
+        "45aa411599bdefc7edd97bfd737621158e05ddc181895f3d745c3a1094554fe5"
+      ],
+      "seconds": [
+        0.0775752499976079,
+        0.08147275000010268
+      ]
+    },
+    {
+      "load_per_cpu": 0.44169921875,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "45aa411599bdefc7edd97bfd737621158e05ddc181895f3d745c3a1094554fe5",
+        "45aa411599bdefc7edd97bfd737621158e05ddc181895f3d745c3a1094554fe5"
+      ],
+      "seconds": [
+        0.07863754100253573,
+        0.08152154099661857
+      ]
+    },
+    {
+      "load_per_cpu": 0.462353515625,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "45aa411599bdefc7edd97bfd737621158e05ddc181895f3d745c3a1094554fe5",
+        "45aa411599bdefc7edd97bfd737621158e05ddc181895f3d745c3a1094554fe5"
+      ],
+      "seconds": [
+        0.07832883300216054,
+        0.07904908300042734
+      ]
+    },
+    {
+      "load_per_cpu": 0.462353515625,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "45aa411599bdefc7edd97bfd737621158e05ddc181895f3d745c3a1094554fe5",
+        "45aa411599bdefc7edd97bfd737621158e05ddc181895f3d745c3a1094554fe5"
+      ],
+      "seconds": [
+        0.07999466699766344,
+        0.08196387499992852
+      ]
+    },
+    {
+      "load_per_cpu": 0.462353515625,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "45aa411599bdefc7edd97bfd737621158e05ddc181895f3d745c3a1094554fe5",
+        "45aa411599bdefc7edd97bfd737621158e05ddc181895f3d745c3a1094554fe5"
+      ],
+      "seconds": [
+        0.07968433399946662,
+        0.08009212500110152
+      ]
+    },
+    {
+      "load_per_cpu": 0.462353515625,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "45aa411599bdefc7edd97bfd737621158e05ddc181895f3d745c3a1094554fe5",
+        "45aa411599bdefc7edd97bfd737621158e05ddc181895f3d745c3a1094554fe5"
+      ],
+      "seconds": [
+        0.0784085410014086,
+        0.07813337500192574
+      ]
+    }
+  ],
+  "ab": [
+    {
+      "load_per_cpu": 0.46533203125,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "45aa411599bdefc7edd97bfd737621158e05ddc181895f3d745c3a1094554fe5",
+        "45aa411599bdefc7edd97bfd737621158e05ddc181895f3d745c3a1094554fe5"
+      ],
+      "seconds": [
+        0.07807649999813293,
+        0.032262667002214584
+      ]
+    },
+    {
+      "load_per_cpu": 0.46533203125,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "45aa411599bdefc7edd97bfd737621158e05ddc181895f3d745c3a1094554fe5",
+        "45aa411599bdefc7edd97bfd737621158e05ddc181895f3d745c3a1094554fe5"
+      ],
+      "seconds": [
+        0.07884774999911315,
+        0.03427579200069886
+      ]
+    },
+    {
+      "load_per_cpu": 0.46533203125,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "45aa411599bdefc7edd97bfd737621158e05ddc181895f3d745c3a1094554fe5",
+        "45aa411599bdefc7edd97bfd737621158e05ddc181895f3d745c3a1094554fe5"
+      ],
+      "seconds": [
+        0.08160004200180992,
+        0.03188387499903911
+      ]
+    },
+    {
+      "load_per_cpu": 0.46806640625,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "45aa411599bdefc7edd97bfd737621158e05ddc181895f3d745c3a1094554fe5",
+        "45aa411599bdefc7edd97bfd737621158e05ddc181895f3d745c3a1094554fe5"
+      ],
+      "seconds": [
+        0.0789294170026551,
+        0.032672459001332754
+      ]
+    },
+    {
+      "load_per_cpu": 0.46806640625,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "45aa411599bdefc7edd97bfd737621158e05ddc181895f3d745c3a1094554fe5",
+        "45aa411599bdefc7edd97bfd737621158e05ddc181895f3d745c3a1094554fe5"
+      ],
+      "seconds": [
+        0.07943170900034602,
+        0.03190499999982421
+      ]
+    },
+    {
+      "load_per_cpu": 0.46806640625,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "45aa411599bdefc7edd97bfd737621158e05ddc181895f3d745c3a1094554fe5",
+        "45aa411599bdefc7edd97bfd737621158e05ddc181895f3d745c3a1094554fe5"
+      ],
+      "seconds": [
+        0.07890566599962767,
+        0.03235304099871428
+      ]
+    },
+    {
+      "load_per_cpu": 0.46806640625,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "45aa411599bdefc7edd97bfd737621158e05ddc181895f3d745c3a1094554fe5",
+        "45aa411599bdefc7edd97bfd737621158e05ddc181895f3d745c3a1094554fe5"
+      ],
+      "seconds": [
+        0.07907074999820907,
+        0.03264620900154114
+      ]
+    },
+    {
+      "load_per_cpu": 0.44658203125,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "45aa411599bdefc7edd97bfd737621158e05ddc181895f3d745c3a1094554fe5",
+        "45aa411599bdefc7edd97bfd737621158e05ddc181895f3d745c3a1094554fe5"
+      ],
+      "seconds": [
+        0.07885641599932569,
+        0.0327681249982561
+      ]
+    },
+    {
+      "load_per_cpu": 0.44658203125,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "45aa411599bdefc7edd97bfd737621158e05ddc181895f3d745c3a1094554fe5",
+        "45aa411599bdefc7edd97bfd737621158e05ddc181895f3d745c3a1094554fe5"
+      ],
+      "seconds": [
+        0.07963899999958812,
+        0.03267495799809694
+      ]
+    },
+    {
+      "load_per_cpu": 0.44658203125,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "45aa411599bdefc7edd97bfd737621158e05ddc181895f3d745c3a1094554fe5",
+        "45aa411599bdefc7edd97bfd737621158e05ddc181895f3d745c3a1094554fe5"
+      ],
+      "seconds": [
+        0.07974366700000246,
+        0.03225899999961257
+      ]
+    }
+  ],
+  "case": {
+    "author_head": "086b69c979b581a727952eabdc29d0ba30442edd",
+    "base": "37fd64ced70b896d92eb4940f2d6a78bfc3ad328",
+    "benchmark": "square_clustering",
+    "claim_text": "Faster `square_clustering` \u2014 307 ms to 217 ms for Erd\u0151s\u2013R\u00e9nyi graph, 5,000 nodes, p=0.001",
+    "claimed_effect": 0.2931596091205212,
+    "files": [
+      "networkx/algorithms/bipartite/cluster.py",
+      "networkx/algorithms/cluster.py",
+      "networkx/algorithms/tests/test_cluster.py"
+    ],
+    "github_base": "0e948ee1efc1f912e068e93a90d22d00e75d53d1",
+    "head": "7c0a998775cc093bc4f2bfe75df35fa1b6939a8e",
+    "magnitude": "307 ms to 217 ms",
+    "merged_at": "2025-04-14T03:29:58Z",
+    "pr": 7810,
+    "proof_excerpt": "In [3]: %timeit nx.algorithms.cluster.square_clustering_prev(G)",
+    "reproduction": "The author gave no random seed. The reproduction pins seed 42.",
+    "reviewed": true,
+    "snippet": "cases/7810/snippet.py",
+    "title": "Faster `square_clustering`",
+    "url": "https://github.com/networkx/networkx/pull/7810",
+    "workload": "Erd\u0151s\u2013R\u00e9nyi graph, 5,000 nodes, p=0.001"
+  },
+  "host": {
+    "cpu": "arm64",
+    "logical_cpus": 10,
+    "max_load_per_cpu": 1.25,
+    "numpy": "2.2.6",
+    "os": "macOS-15.6.1-arm64-arm-64bit",
+    "pinned_cpu": null,
+    "python": "3.12.13",
+    "scipy": "1.15.3"
+  },
+  "max_pairs": 100,
+  "seed": 17,
+  "sie": null,
+  "source": "reviewed_offline",
+  "stop_reason": "decisive",
+  "warmups": {
+    "run_aa": {
+      "load_per_cpu": 0.445361328125,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "45aa411599bdefc7edd97bfd737621158e05ddc181895f3d745c3a1094554fe5",
+        "45aa411599bdefc7edd97bfd737621158e05ddc181895f3d745c3a1094554fe5"
+      ],
+      "seconds": [
+        0.08029495800292352,
+        0.07899787499991362
+      ]
+    },
+    "run_ab": {
+      "load_per_cpu": 0.46533203125,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "45aa411599bdefc7edd97bfd737621158e05ddc181895f3d745c3a1094554fe5",
+        "45aa411599bdefc7edd97bfd737621158e05ddc181895f3d745c3a1094554fe5"
+      ],
+      "seconds": [
+        0.07907758400324383,
+        0.032595249998848885
+      ]
+    }
+  }
+}

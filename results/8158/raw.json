@@ -1,0 +1,375 @@
+{
+  "aa": [
+    {
+      "load_per_cpu": 0.459521484375,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "760d16e4878aed0890b01dd662df4d27e29bc5e82c943c7c6f61e86adcd59310",
+        "760d16e4878aed0890b01dd662df4d27e29bc5e82c943c7c6f61e86adcd59310"
+      ],
+      "seconds": [
+        0.00127891699958127,
+        0.0013007500019739382
+      ]
+    },
+    {
+      "load_per_cpu": 0.438720703125,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "760d16e4878aed0890b01dd662df4d27e29bc5e82c943c7c6f61e86adcd59310",
+        "760d16e4878aed0890b01dd662df4d27e29bc5e82c943c7c6f61e86adcd59310"
+      ],
+      "seconds": [
+        0.001290083000640152,
+        0.0012833749970013741
+      ]
+    },
+    {
+      "load_per_cpu": 0.438720703125,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "760d16e4878aed0890b01dd662df4d27e29bc5e82c943c7c6f61e86adcd59310",
+        "760d16e4878aed0890b01dd662df4d27e29bc5e82c943c7c6f61e86adcd59310"
+      ],
+      "seconds": [
+        0.0012620409979717806,
+        0.001286083999730181
+      ]
+    },
+    {
+      "load_per_cpu": 0.438720703125,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "760d16e4878aed0890b01dd662df4d27e29bc5e82c943c7c6f61e86adcd59310",
+        "760d16e4878aed0890b01dd662df4d27e29bc5e82c943c7c6f61e86adcd59310"
+      ],
+      "seconds": [
+        0.0012853750013164245,
+        0.0012805839978682343
+      ]
+    },
+    {
+      "load_per_cpu": 0.438720703125,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "760d16e4878aed0890b01dd662df4d27e29bc5e82c943c7c6f61e86adcd59310",
+        "760d16e4878aed0890b01dd662df4d27e29bc5e82c943c7c6f61e86adcd59310"
+      ],
+      "seconds": [
+        0.0012723340005322825,
+        0.00128870800108416
+      ]
+    },
+    {
+      "load_per_cpu": 0.438720703125,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "760d16e4878aed0890b01dd662df4d27e29bc5e82c943c7c6f61e86adcd59310",
+        "760d16e4878aed0890b01dd662df4d27e29bc5e82c943c7c6f61e86adcd59310"
+      ],
+      "seconds": [
+        0.001290583997615613,
+        0.0012772500012943055
+      ]
+    },
+    {
+      "load_per_cpu": 0.438720703125,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "760d16e4878aed0890b01dd662df4d27e29bc5e82c943c7c6f61e86adcd59310",
+        "760d16e4878aed0890b01dd662df4d27e29bc5e82c943c7c6f61e86adcd59310"
+      ],
+      "seconds": [
+        0.0012827079990529455,
+        0.0012639999986276962
+      ]
+    },
+    {
+      "load_per_cpu": 0.438720703125,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "760d16e4878aed0890b01dd662df4d27e29bc5e82c943c7c6f61e86adcd59310",
+        "760d16e4878aed0890b01dd662df4d27e29bc5e82c943c7c6f61e86adcd59310"
+      ],
+      "seconds": [
+        0.0013066659994365182,
+        0.0012638750013138633
+      ]
+    },
+    {
+      "load_per_cpu": 0.438720703125,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "760d16e4878aed0890b01dd662df4d27e29bc5e82c943c7c6f61e86adcd59310",
+        "760d16e4878aed0890b01dd662df4d27e29bc5e82c943c7c6f61e86adcd59310"
+      ],
+      "seconds": [
+        0.001277999999729218,
+        0.001280584001506213
+      ]
+    },
+    {
+      "load_per_cpu": 0.438720703125,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "760d16e4878aed0890b01dd662df4d27e29bc5e82c943c7c6f61e86adcd59310",
+        "760d16e4878aed0890b01dd662df4d27e29bc5e82c943c7c6f61e86adcd59310"
+      ],
+      "seconds": [
+        0.001271290999284247,
+        0.0012742500002786983
+      ]
+    }
+  ],
+  "ab": [
+    {
+      "load_per_cpu": 0.438720703125,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "760d16e4878aed0890b01dd662df4d27e29bc5e82c943c7c6f61e86adcd59310",
+        "760d16e4878aed0890b01dd662df4d27e29bc5e82c943c7c6f61e86adcd59310"
+      ],
+      "seconds": [
+        0.0013308330017025582,
+        0.0012004169984720647
+      ]
+    },
+    {
+      "load_per_cpu": 0.563720703125,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "760d16e4878aed0890b01dd662df4d27e29bc5e82c943c7c6f61e86adcd59310",
+        "760d16e4878aed0890b01dd662df4d27e29bc5e82c943c7c6f61e86adcd59310"
+      ],
+      "seconds": [
+        0.0012829590014007408,
+        0.0011956660018768162
+      ]
+    },
+    {
+      "load_per_cpu": 0.563720703125,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "760d16e4878aed0890b01dd662df4d27e29bc5e82c943c7c6f61e86adcd59310",
+        "760d16e4878aed0890b01dd662df4d27e29bc5e82c943c7c6f61e86adcd59310"
+      ],
+      "seconds": [
+        0.001294542002142407,
+        0.0011916660005226731
+      ]
+    },
+    {
+      "load_per_cpu": 0.563720703125,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "760d16e4878aed0890b01dd662df4d27e29bc5e82c943c7c6f61e86adcd59310",
+        "760d16e4878aed0890b01dd662df4d27e29bc5e82c943c7c6f61e86adcd59310"
+      ],
+      "seconds": [
+        0.0012892500017187558,
+        0.001198499998281477
+      ]
+    },
+    {
+      "load_per_cpu": 0.563720703125,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "760d16e4878aed0890b01dd662df4d27e29bc5e82c943c7c6f61e86adcd59310",
+        "760d16e4878aed0890b01dd662df4d27e29bc5e82c943c7c6f61e86adcd59310"
+      ],
+      "seconds": [
+        0.0012795420007023495,
+        0.001194833999761613
+      ]
+    },
+    {
+      "load_per_cpu": 0.563720703125,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "760d16e4878aed0890b01dd662df4d27e29bc5e82c943c7c6f61e86adcd59310",
+        "760d16e4878aed0890b01dd662df4d27e29bc5e82c943c7c6f61e86adcd59310"
+      ],
+      "seconds": [
+        0.001286917002289556,
+        0.0012169580004410818
+      ]
+    },
+    {
+      "load_per_cpu": 0.563720703125,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "760d16e4878aed0890b01dd662df4d27e29bc5e82c943c7c6f61e86adcd59310",
+        "760d16e4878aed0890b01dd662df4d27e29bc5e82c943c7c6f61e86adcd59310"
+      ],
+      "seconds": [
+        0.0012881250004284084,
+        0.001190792001580121
+      ]
+    },
+    {
+      "load_per_cpu": 0.563720703125,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "760d16e4878aed0890b01dd662df4d27e29bc5e82c943c7c6f61e86adcd59310",
+        "760d16e4878aed0890b01dd662df4d27e29bc5e82c943c7c6f61e86adcd59310"
+      ],
+      "seconds": [
+        0.0013113329987390898,
+        0.001186375000543194
+      ]
+    },
+    {
+      "load_per_cpu": 0.563720703125,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "760d16e4878aed0890b01dd662df4d27e29bc5e82c943c7c6f61e86adcd59310",
+        "760d16e4878aed0890b01dd662df4d27e29bc5e82c943c7c6f61e86adcd59310"
+      ],
+      "seconds": [
+        0.0012922499990963843,
+        0.001207875000545755
+      ]
+    },
+    {
+      "load_per_cpu": 0.563720703125,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "760d16e4878aed0890b01dd662df4d27e29bc5e82c943c7c6f61e86adcd59310",
+        "760d16e4878aed0890b01dd662df4d27e29bc5e82c943c7c6f61e86adcd59310"
+      ],
+      "seconds": [
+        0.0012735840027744416,
+        0.0011968750004598405
+      ]
+    }
+  ],
+  "case": {
+    "author_head": "6a13c40015774b0501385f0c6f373ee4cfc88e37",
+    "base": "690451c4bb799ea3e19af8d759628bcb0acbd9e8",
+    "benchmark": "harmonic_centrality",
+    "claim_text": "Optimise harmonic centrality \u2014 1.76 ms to 1.58 ms for Harmonic centrality on a 100-node wheel",
+    "claimed_effect": 0.10227272727272729,
+    "files": [
+      "networkx/algorithms/centrality/harmonic.py"
+    ],
+    "github_base": "690451c4bb799ea3e19af8d759628bcb0acbd9e8",
+    "head": "adfde01e4c9cae730e8e0611bb76083a5e9d5b08",
+    "magnitude": "1.76 ms to 1.58 ms",
+    "merged_at": "2025-07-21T11:12:35Z",
+    "pr": 8158,
+    "proof_excerpt": "| -        | 1.76\u00b10.06ms                | 1.58\u00b10.01ms             |    0.89 | benchmark_harmonic_centrality.HarmonicCentralityBenchmarks.time_harmonic_centrality('wheel_graph(100)') [Akshita-MacBook-Pro.local/virtualenv-py3.12-numpy-pandas-scipy] |",
+    "reproduction": "The row names an ASV benchmark. The reproduction times its public API.",
+    "reviewed": true,
+    "snippet": "cases/8158/snippet.py",
+    "title": "Optimise harmonic centrality",
+    "url": "https://github.com/networkx/networkx/pull/8158",
+    "workload": "Harmonic centrality on a 100-node wheel"
+  },
+  "host": {
+    "cpu": "arm64",
+    "logical_cpus": 10,
+    "max_load_per_cpu": 1.25,
+    "numpy": "2.2.6",
+    "os": "macOS-15.6.1-arm64-arm-64bit",
+    "pinned_cpu": null,
+    "python": "3.12.13",
+    "scipy": "1.15.3"
+  },
+  "max_pairs": 100,
+  "seed": 17,
+  "sie": null,
+  "source": "reviewed_offline",
+  "stop_reason": "decisive",
+  "warmups": {
+    "run_aa": {
+      "load_per_cpu": 0.459521484375,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "760d16e4878aed0890b01dd662df4d27e29bc5e82c943c7c6f61e86adcd59310",
+        "760d16e4878aed0890b01dd662df4d27e29bc5e82c943c7c6f61e86adcd59310"
+      ],
+      "seconds": [
+        0.0012800420008716173,
+        0.0013069590022496413
+      ]
+    },
+    "run_ab": {
+      "load_per_cpu": 0.438720703125,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "760d16e4878aed0890b01dd662df4d27e29bc5e82c943c7c6f61e86adcd59310",
+        "760d16e4878aed0890b01dd662df4d27e29bc5e82c943c7c6f61e86adcd59310"
+      ],
+      "seconds": [
+        0.001325542001723079,
+        0.0011954590008826926
+      ]
+    }
+  }
+}

@@ -1,0 +1,375 @@
+{
+  "aa": [
+    {
+      "load_per_cpu": 0.4306640625,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "658f9c43be9a9618d232ea0d5e8c356f0bf7609b6fa54f665198a3a6269dddb1",
+        "658f9c43be9a9618d232ea0d5e8c356f0bf7609b6fa54f665198a3a6269dddb1"
+      ],
+      "seconds": [
+        0.2209842500014929,
+        0.2276180420012679
+      ]
+    },
+    {
+      "load_per_cpu": 0.420166015625,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "658f9c43be9a9618d232ea0d5e8c356f0bf7609b6fa54f665198a3a6269dddb1",
+        "658f9c43be9a9618d232ea0d5e8c356f0bf7609b6fa54f665198a3a6269dddb1"
+      ],
+      "seconds": [
+        0.2195720829986385,
+        0.24401970799954142
+      ]
+    },
+    {
+      "load_per_cpu": 0.420166015625,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "658f9c43be9a9618d232ea0d5e8c356f0bf7609b6fa54f665198a3a6269dddb1",
+        "658f9c43be9a9618d232ea0d5e8c356f0bf7609b6fa54f665198a3a6269dddb1"
+      ],
+      "seconds": [
+        0.22287970799879986,
+        0.2260634590020345
+      ]
+    },
+    {
+      "load_per_cpu": 0.420166015625,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "658f9c43be9a9618d232ea0d5e8c356f0bf7609b6fa54f665198a3a6269dddb1",
+        "658f9c43be9a9618d232ea0d5e8c356f0bf7609b6fa54f665198a3a6269dddb1"
+      ],
+      "seconds": [
+        0.21111533300063456,
+        0.2286904169995978
+      ]
+    },
+    {
+      "load_per_cpu": 0.420166015625,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "658f9c43be9a9618d232ea0d5e8c356f0bf7609b6fa54f665198a3a6269dddb1",
+        "658f9c43be9a9618d232ea0d5e8c356f0bf7609b6fa54f665198a3a6269dddb1"
+      ],
+      "seconds": [
+        0.21685995799998636,
+        0.37232324999786215
+      ]
+    },
+    {
+      "load_per_cpu": 0.420166015625,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "658f9c43be9a9618d232ea0d5e8c356f0bf7609b6fa54f665198a3a6269dddb1",
+        "658f9c43be9a9618d232ea0d5e8c356f0bf7609b6fa54f665198a3a6269dddb1"
+      ],
+      "seconds": [
+        0.22436774999732734,
+        0.21162229100082186
+      ]
+    },
+    {
+      "load_per_cpu": 0.418505859375,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "658f9c43be9a9618d232ea0d5e8c356f0bf7609b6fa54f665198a3a6269dddb1",
+        "658f9c43be9a9618d232ea0d5e8c356f0bf7609b6fa54f665198a3a6269dddb1"
+      ],
+      "seconds": [
+        0.21055024999805028,
+        0.21786745799909113
+      ]
+    },
+    {
+      "load_per_cpu": 0.418505859375,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "658f9c43be9a9618d232ea0d5e8c356f0bf7609b6fa54f665198a3a6269dddb1",
+        "658f9c43be9a9618d232ea0d5e8c356f0bf7609b6fa54f665198a3a6269dddb1"
+      ],
+      "seconds": [
+        0.23925529199914308,
+        0.21950712499892688
+      ]
+    },
+    {
+      "load_per_cpu": 0.418505859375,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "658f9c43be9a9618d232ea0d5e8c356f0bf7609b6fa54f665198a3a6269dddb1",
+        "658f9c43be9a9618d232ea0d5e8c356f0bf7609b6fa54f665198a3a6269dddb1"
+      ],
+      "seconds": [
+        0.21327583300080732,
+        0.2106301669991808
+      ]
+    },
+    {
+      "load_per_cpu": 0.418505859375,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "658f9c43be9a9618d232ea0d5e8c356f0bf7609b6fa54f665198a3a6269dddb1",
+        "658f9c43be9a9618d232ea0d5e8c356f0bf7609b6fa54f665198a3a6269dddb1"
+      ],
+      "seconds": [
+        0.21664425000199117,
+        0.21749954099868773
+      ]
+    }
+  ],
+  "ab": [
+    {
+      "load_per_cpu": 0.418505859375,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "658f9c43be9a9618d232ea0d5e8c356f0bf7609b6fa54f665198a3a6269dddb1",
+        "658f9c43be9a9618d232ea0d5e8c356f0bf7609b6fa54f665198a3a6269dddb1"
+      ],
+      "seconds": [
+        0.20130929200240644,
+        0.003627750000305241
+      ]
+    },
+    {
+      "load_per_cpu": 0.39296875,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "658f9c43be9a9618d232ea0d5e8c356f0bf7609b6fa54f665198a3a6269dddb1",
+        "658f9c43be9a9618d232ea0d5e8c356f0bf7609b6fa54f665198a3a6269dddb1"
+      ],
+      "seconds": [
+        0.21010124999884283,
+        0.003529417001118418
+      ]
+    },
+    {
+      "load_per_cpu": 0.39296875,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "658f9c43be9a9618d232ea0d5e8c356f0bf7609b6fa54f665198a3a6269dddb1",
+        "658f9c43be9a9618d232ea0d5e8c356f0bf7609b6fa54f665198a3a6269dddb1"
+      ],
+      "seconds": [
+        0.19663795800079242,
+        0.0035444169989204966
+      ]
+    },
+    {
+      "load_per_cpu": 0.39296875,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "658f9c43be9a9618d232ea0d5e8c356f0bf7609b6fa54f665198a3a6269dddb1",
+        "658f9c43be9a9618d232ea0d5e8c356f0bf7609b6fa54f665198a3a6269dddb1"
+      ],
+      "seconds": [
+        0.19970379200094612,
+        0.003457042002992239
+      ]
+    },
+    {
+      "load_per_cpu": 0.39296875,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "658f9c43be9a9618d232ea0d5e8c356f0bf7609b6fa54f665198a3a6269dddb1",
+        "658f9c43be9a9618d232ea0d5e8c356f0bf7609b6fa54f665198a3a6269dddb1"
+      ],
+      "seconds": [
+        0.20846316700044554,
+        0.003741791999345878
+      ]
+    },
+    {
+      "load_per_cpu": 0.39296875,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "658f9c43be9a9618d232ea0d5e8c356f0bf7609b6fa54f665198a3a6269dddb1",
+        "658f9c43be9a9618d232ea0d5e8c356f0bf7609b6fa54f665198a3a6269dddb1"
+      ],
+      "seconds": [
+        0.21807087500201305,
+        0.0036310420000518207
+      ]
+    },
+    {
+      "load_per_cpu": 0.39296875,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "658f9c43be9a9618d232ea0d5e8c356f0bf7609b6fa54f665198a3a6269dddb1",
+        "658f9c43be9a9618d232ea0d5e8c356f0bf7609b6fa54f665198a3a6269dddb1"
+      ],
+      "seconds": [
+        0.19577820799895562,
+        0.0034836660015571397
+      ]
+    },
+    {
+      "load_per_cpu": 0.39296875,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "658f9c43be9a9618d232ea0d5e8c356f0bf7609b6fa54f665198a3a6269dddb1",
+        "658f9c43be9a9618d232ea0d5e8c356f0bf7609b6fa54f665198a3a6269dddb1"
+      ],
+      "seconds": [
+        0.20259620900105801,
+        0.003606541002227459
+      ]
+    },
+    {
+      "load_per_cpu": 0.385498046875,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "658f9c43be9a9618d232ea0d5e8c356f0bf7609b6fa54f665198a3a6269dddb1",
+        "658f9c43be9a9618d232ea0d5e8c356f0bf7609b6fa54f665198a3a6269dddb1"
+      ],
+      "seconds": [
+        0.20518204199834145,
+        0.003588791998481611
+      ]
+    },
+    {
+      "load_per_cpu": 0.385498046875,
+      "order": [
+        1,
+        0
+      ],
+      "proofs": [
+        "658f9c43be9a9618d232ea0d5e8c356f0bf7609b6fa54f665198a3a6269dddb1",
+        "658f9c43be9a9618d232ea0d5e8c356f0bf7609b6fa54f665198a3a6269dddb1"
+      ],
+      "seconds": [
+        0.19729374999951688,
+        0.0035735419987759087
+      ]
+    }
+  ],
+  "case": {
+    "author_head": "fc66f42fea44d75854e54a9b1d6ca52e42f7521d",
+    "base": "8c4a5f88a5a6f02b8d78de961728255f5c67e4a1",
+    "benchmark": "single_source_dijkstra",
+    "claim_text": "Optimizing Dijkstra's paths to target (~50x faster for graphs with multiple-hops shortest path) \u2014 0.408241 s to 0.014789 s for Single target at the far end of a 10,000-node path",
+    "claimed_effect": 0.9637738492704064,
+    "files": [
+      "networkx/algorithms/shortest_paths/weighted.py"
+    ],
+    "github_base": "679191810fc962e282b606622c90355f2e6f58ad",
+    "head": "544c3248c54339b405ef2742462a45747d14b4a4",
+    "magnitude": "0.408241 s to 0.014789 s",
+    "merged_at": "2025-07-24T12:13:01Z",
+    "pr": 8023,
+    "proof_excerpt": "return min(timeit.timeit(lambda: nx.single_source_dijkstra(G, 0, target=len(G)-1), number=1) for _ in range(REPEATS))",
+    "reproduction": "The author reported minimum times. This audit compares medians across independent processes.",
+    "reviewed": true,
+    "snippet": "cases/8023/snippet.py",
+    "title": "Optimizing Dijkstra's paths to target (~50x faster for graphs with multiple-hops shortest path)",
+    "url": "https://github.com/networkx/networkx/pull/8023",
+    "workload": "Single target at the far end of a 10,000-node path"
+  },
+  "host": {
+    "cpu": "arm64",
+    "logical_cpus": 10,
+    "max_load_per_cpu": 1.25,
+    "numpy": "2.2.6",
+    "os": "macOS-15.6.1-arm64-arm-64bit",
+    "pinned_cpu": null,
+    "python": "3.12.13",
+    "scipy": "1.15.3"
+  },
+  "max_pairs": 100,
+  "seed": 17,
+  "sie": null,
+  "source": "reviewed_offline",
+  "stop_reason": "decisive",
+  "warmups": {
+    "run_aa": {
+      "load_per_cpu": 0.4306640625,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "658f9c43be9a9618d232ea0d5e8c356f0bf7609b6fa54f665198a3a6269dddb1",
+        "658f9c43be9a9618d232ea0d5e8c356f0bf7609b6fa54f665198a3a6269dddb1"
+      ],
+      "seconds": [
+        0.24141091699857498,
+        0.2147675000014715
+      ]
+    },
+    "run_ab": {
+      "load_per_cpu": 0.418505859375,
+      "order": [
+        0,
+        1
+      ],
+      "proofs": [
+        "658f9c43be9a9618d232ea0d5e8c356f0bf7609b6fa54f665198a3a6269dddb1",
+        "658f9c43be9a9618d232ea0d5e8c356f0bf7609b6fa54f665198a3a6269dddb1"
+      ],
+      "seconds": [
+        0.22239308399730362,
+        0.004109040997718694
+      ]
+    }
+  }
+}
