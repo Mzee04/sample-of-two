@@ -49,10 +49,18 @@ function overview() {
     state.summary;
   $("#overview").replaceChildren(
     metric("Audited PRs", `${measured} / ${total}`, state.summary.live_audit_count ? `${state.summary.live_audit_count} live SIE audits` : "Reviewed benchmark workloads"),
-    metric("Two-pair verdict flips", fmt(two?.flip_rate), two ? `95% CI ${interval(two.flip_ci95)}` : "Pending measurement"),
+    metric("Two-pair verdict flips", fmt(two?.flip_rate), two
+      ? `Equal-weight average over ${two.case_count} PRs · Conditional 95% CI ${interval(two.flip_ci95)}`
+      : "Pending measurement"),
     metric("Adaptive A/B pairs", `${number(pairs.used)} / ${number(pairs.fixed)}`, "Used vs. fixed budget"),
     metric("Strict SIE Hit@1", routing?.sie ? fmt(routing.sie.hit_at_1) : "Unmeasured", `BM25 ${fmt(routing?.keyword?.hit_at_1)}`),
   );
+  if (two?.cases_with_flips?.length) {
+    const flipped = two.cases_with_flips;
+    const cases = new Intl.ListFormat("en").format(flipped.map((pr) => `#${pr}`));
+    $("#flip-note").textContent = `${cases} drove the flip rate. ${two.case_count - flipped.length} of ${two.case_count} cases had zero flips.`;
+    $("#flip-note").hidden = false;
+  }
 }
 
 function showList() {
@@ -145,8 +153,13 @@ async function showAudit() {
   if (!d) return;
   const values = element("div", null, "audit-numbers");
   values.append(metric("Author claim", fmt(c.claimed_effect), c.magnitude),
-    metric("Measured reduction", fmt(d.effect)), metric("95% interval", interval(d.ci95)));
-  panel.append(values);
+    metric("Measured reduction", fmt(d.effect)),
+    metric("Nominal 95% interval", interval(d.ci95)),
+    metric("Adjusted decision interval", interval(d.decision_ci)));
+  const precision = d.precision_met == null ? "unavailable" : d.precision_met ? "met" : "missed";
+  panel.append(values, element("p",
+    `Verdicts use the decision interval, adjusted for sequential looks. Five-point precision target: ${precision}.`,
+    "interval-note"));
   const chart = element("div", null, "chart");
   const controls = element("div", null, "chart-controls");
   const heading = element("div", null, "chart-top");
@@ -245,8 +258,20 @@ function showRouting() {
       ["SIE", fmt(evaluation.sie?.hit_at_1), fmt(evaluation.sie?.hit_at_3),
         evaluation.sie?.credits_debited ?? "Unmeasured"],
     ]));
+  const diagnostic = state.summary.magnitude_diagnostic;
+  if (diagnostic) {
+    const scores = element("div", null, "routing-numbers");
+    const points = (value) => value == null ? "—" : `${(100 * value).toFixed(1)} pp`;
+    const extracted = `Across ${diagnostic.extracted} extracted values`;
+    scores.append(metric("Missing", `${diagnostic.missing} / ${diagnostic.case_count}`),
+      metric("Within 5 percentage points", `${diagnostic.within_five_points} / ${diagnostic.case_count}`),
+      metric("Mean absolute error", points(diagnostic.mean_absolute_error), extracted),
+      metric("Median absolute error", points(diagnostic.median_absolute_error), extracted));
+    panel.append(element("h3", "SIE magnitude extraction"), scores);
+    if (notes?.magnitude) panel.append(element("p", notes.magnitude));
+  }
   if (evaluation.sie && notes) {
-    for (const paragraph of [...notes.framing, notes.cache, notes.magnitude]) {
+    for (const paragraph of [...notes.framing, notes.cache]) {
       panel.append(element("p", paragraph));
     }
   }

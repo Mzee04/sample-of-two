@@ -3,7 +3,7 @@
 from pathlib import Path
 
 from sot.io import atomic_bytes, read_json
-from sot.report.render import interval, percent
+from sot.report.render import interval, magnitude_markdown, percent
 
 
 def main():
@@ -31,8 +31,16 @@ def main():
                      f"{interval(decision['ci95'])} | {row['pairs']} |")
     two = summary["two_run"]
     if two:
-        lines.extend(["", f"Two-pair checks changed the verdict **{two['flip_rate']:.1%}** of the "
-                      f"time in this batch (conditional 95% CI {interval(two['flip_ci95'])})."])
+        flipped = two["cases_with_flips"]
+        cases = ", ".join(f"#{pr}" for pr in flipped[:-1]) + f" and #{flipped[-1]}" if len(
+            flipped) > 1 else ", ".join(f"#{pr}" for pr in flipped)
+        total = two["case_count"]
+        lines.extend(["", f"The two-pair verdict flip rate was **{two['flip_rate']:.1%}**, "
+                      f"an equal-weight average over {total} PRs "
+                      f"(conditional 95% CI {interval(two['flip_ci95'])})."])
+        if flipped:
+            lines.append(f"{cases} drove the flip rate. {total - len(flipped)} of {total} "
+                         "cases had zero flips.")
     pairs = summary["pairs"]
     lines.extend(["", f"Adaptive collection used **{pairs['used']} A/B pairs** against a fixed "
                   f"budget of **{pairs['fixed']}**."])
@@ -59,6 +67,8 @@ def main():
                         f"| [#{pr}]({rows[pr]['case']['url']}) | {' and '.join(methods)} | "
                         f"{review['detail']} [Source]({review['source']}) |"
                     )
+        if diagnostic := summary.get("magnitude_diagnostic"):
+            routing.extend(["", magnitude_markdown(diagnostic, routing_notes["magnitude"])])
         routing.extend(["", "[Open the routing comparison]"
                         "(https://mzee04.github.io/sample-of-two/#routing)."])
     else:

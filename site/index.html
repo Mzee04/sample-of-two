@@ -6,8 +6,8 @@
   <meta name="description" content="An open evidence viewer for performance claims in merged NetworkX pull requests.">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
   <title>Sample of Two · Benchmark evidence</title>
-  <link rel="stylesheet" href="style.css?v=routing-review">
-  <script src="app.js?v=routing-review" defer></script>
+  <link rel="stylesheet" href="style.css?v=verdict-evidence">
+  <script src="app.js?v=verdict-evidence" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to evidence</a>
@@ -18,7 +18,10 @@
       <button class="nav" type="button" data-panel="routing" aria-pressed="false">Routing</button>
       <button class="nav" type="button" data-panel="actions" aria-pressed="false">Action log</button>
     </nav>
-    <a class="source" href="https://github.com/Mzee04/sample-of-two">GitHub <span aria-hidden="true">↗</span></a>
+    <div class="header-links">
+      <a class="source" href="demo.mp4">Watch demo</a>
+      <a class="source" href="https://github.com/Mzee04/sample-of-two">GitHub <span aria-hidden="true">↗</span></a>
+    </div>
   </header>
   <main id="main">
     <div class="heading">
@@ -28,6 +31,7 @@
     </div>
     <div id="load-status" class="loading" role="status">Loading evidence…</div>
     <section id="overview" class="overview" aria-label="Measurement summary" hidden></section>
+    <p id="flip-note" class="interval-note" hidden></p>
     <div id="cases-panel" class="layout" hidden>
       <aside class="index" aria-label="Pull request audits">
         <div class="index-head"><h2>Pull requests</h2><span id="case-count"></span></div>

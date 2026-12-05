@@ -30,4 +30,4 @@ Adaptive A/B pairs used 220 of 1300 in the fixed budget.
 - SIE strict Hit@1 69.2%, Hit@3 100.0%.
 - Evaluation credits debited 408.000000.
 
-Magnitude extraction had zero exact matches. The diagnostic required near-exact equality with the reviewed elapsed-time reduction, so rounded values or a different timing pair in the same PR could fail it. The audit verdicts use the reviewed claim values.
+SIE magnitude extraction was missing in 4/13 cases and within 5 percentage points of the reviewed value in 6/13. Across 9 extracted values, the mean absolute error was 18.2 percentage points and the median was 4.5 points. Magnitude extraction is a diagnostic only. Verdicts use human-reviewed claim values. The extractor takes the first parseable magnitude from the PR text truncated to 1,800 characters.

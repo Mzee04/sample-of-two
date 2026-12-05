@@ -48,7 +48,8 @@ The benchmark batch measured **13 of 13** reviewed PR workloads. The pinned Netw
 | [#8460](https://github.com/networkx/networkx/pull/8460) OVERSTATED | +44.7% | +35.1% [+34.8%, +35.6%] | 10 |
 | [#7971](https://github.com/networkx/networkx/pull/7971) NOT_DETECTABLE | +4.7% | -0.9% [-8.1%, +2.5%] | 10 |
 
-Two-pair checks changed the verdict **9.2%** of the time in this batch (conditional 95% CI [+4.8%, +13.7%]).
+The two-pair verdict flip rate was **9.2%**, an equal-weight average over 13 PRs (conditional 95% CI [+4.8%, +13.7%]).
+#7971, #8218 and #8844 drove the flip rate. 10 of 13 cases had zero flips.
 
 Adaptive collection used **220 A/B pairs** against a fixed budget of **1300**.
 <!-- generated-evidence:end -->
@@ -70,6 +71,8 @@ The post hoc column records verified ASV calls to the same function. Inputs and 
 | [#8158](https://github.com/networkx/networkx/pull/8158) | SIE and BM25 | Calls `nx.harmonic_centrality` with a four-node `nbunch`. The reviewed benchmark scores all nodes. [Source](https://github.com/networkx/networkx/blob/b09a78d3536eb08b0874abe621c22eb7771a5c7c/benchmarks/benchmarks/benchmark_harmonic_centrality.py#L33-L34) |
 | [#8206](https://github.com/networkx/networkx/pull/8206) | SIE | Calls `nx.shortest_path` from the first to the last node with `weight="weight"`. [Source](https://github.com/networkx/networkx/blob/b09a78d3536eb08b0874abe621c22eb7771a5c7c/benchmarks/benchmarks/benchmark_algorithms.py#L242-L258) |
 | [#8844](https://github.com/networkx/networkx/pull/8844) | SIE | Consumes `nx.all_shortest_paths` between opposite corners of a square grid, including the reviewed 8×8 input. [Source](https://github.com/networkx/networkx/blob/b09a78d3536eb08b0874abe621c22eb7771a5c7c/benchmarks/benchmarks/benchmark_shortest_path.py#L58-L69) |
+
+SIE magnitude extraction was missing in 4/13 cases and within 5 percentage points of the reviewed value in 6/13. Across 9 extracted values, the mean absolute error was 18.2 percentage points and the median was 4.5 points. Magnitude extraction is a diagnostic only. Verdicts use human-reviewed claim values. The extractor takes the first parseable magnitude from the PR text truncated to 1,800 characters.
 
 [Open the routing comparison](https://mzee04.github.io/sample-of-two/#routing).
 <!-- generated-routing:end -->
@@ -107,7 +110,7 @@ To post a reviewed draft, use `sot propose-comment`, inspect the resulting file,
 
 ## Limits
 
-- Results apply to the stated workload, revisions, local hardware, and pinned dependencies. The case metadata records adaptations such as missing author seeds and timing-method differences. Curated PRs are a convenience sample.
+- Results apply to the stated workload, revisions, local hardware, and pinned dependencies. The case metadata records adaptations such as missing author seeds and timing-method differences. All 13 PRs were curated and reviewed during development. There is no held-out set.
 - The target is the pure-Python NetworkX repository. Some numerical routines may use the shared pinned NumPy and SciPy environment. Memory, complexity, and other backends are outside the timing verdict.
 - A/A measures same-host timing noise. NOT_DETECTABLE means the evidence could not clear the noise or improvement precision threshold, or the workload check failed. MAGNITUDE_UNRESOLVED means a speedup clears the noise floor and the decision interval crosses the claim threshold. REGRESSION can establish a slowdown even when the interval misses the precision target. Extra pairs are a rough projection when the sample supports one. Longer tests may need a quieter machine or better-matched workload.
 - Model evaluations require live access. The generated evidence section records which measurements were performed. Unit fixtures are hand-authored mocks and excluded from the published SIE metrics.

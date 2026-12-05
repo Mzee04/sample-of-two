@@ -1,7 +1,7 @@
 """Render public evidence from raw measurements, with no provider calls."""
 
 from pathlib import Path
-from statistics import mean
+from statistics import mean, median
 
 import numpy as np
 
@@ -54,6 +54,41 @@ def decision_for(raw):
     except BenchmarkError as error:
         return {"verdict": "NOT_DETECTABLE", "reason": str(error), "precision_met": None,
                 "matching_workload_output": None, "extra_pairs": None}
+
+
+def magnitude_diagnostic(evaluation):
+    if not evaluation or not evaluation.get("sie"):
+        return None
+    rows = evaluation["rows"]
+    errors = [
+        abs(row["sie"]["normalized_magnitude"] - row["gold_effect"])
+        for row in rows if row["sie"]["normalized_magnitude"] is not None
+    ]
+    return {
+        "case_count": len(rows),
+        "extracted": len(errors),
+        "missing": len(rows) - len(errors),
+        "within_five_points": sum(error <= 0.05 for error in errors),
+        "mean_absolute_error": mean(errors) if errors else None,
+        "median_absolute_error": median(errors) if errors else None,
+    }
+
+
+def magnitude_markdown(diagnostic, note):
+    total = diagnostic["case_count"]
+    within = diagnostic["within_five_points"]
+    text = (
+        f"SIE magnitude extraction was missing in {diagnostic['missing']}/{total} cases and "
+        f"within 5 percentage points of the reviewed value in {within}/{total}."
+    )
+    if diagnostic["extracted"]:
+        mean_error = diagnostic["mean_absolute_error"] * 100
+        median_error = diagnostic["median_absolute_error"] * 100
+        text += (
+            f" Across {diagnostic['extracted']} extracted values, the mean absolute error was "
+            f"{mean_error:.1f} percentage points and the median was {median_error:.1f} points."
+        )
+    return text + (" " + note if note else "")
 
 
 def build(root):
@@ -134,8 +169,11 @@ def build(root):
         agreement = np.mean([row["two_run"]["agreement"] for row in measured if "two_run" in row])
         two_run = {"agreement": float(agreement), "flip_rate": 1 - float(agreement),
                    "flip_ci95": np.quantile(1 - np.mean(resampled, axis=0), [0.025, 0.975]).tolist(),
-                   "case_count": len(resampled)}
-    evaluation = results / "routing_eval.json"
+                   "case_count": len(resampled),
+                   "cases_with_flips": [row["case"]["pr"] for row in measured
+                                        if row.get("two_run", {}).get("flip_rate", 0) > 0]}
+    evaluation_path = results / "routing_eval.json"
+    evaluation = read_json(evaluation_path) if evaluation_path.is_file() else None
     size = results / "repo_size.json"
     injection = results / "synthetic_injection.json"
     summary = {
@@ -146,7 +184,8 @@ def build(root):
                                        for row in measured),
         "two_run": two_run,
         "pairs": {"used": sum(row["pairs"] for row in measured), "fixed": 100 * len(measured)},
-        "routing_eval": read_json(evaluation) if evaluation.is_file() else None,
+        "routing_eval": evaluation,
+        "magnitude_diagnostic": magnitude_diagnostic(evaluation),
         "repo_size": read_json(size) if size.is_file() else None,
         "injection": read_json(injection) if injection.is_file() else None,
     }
@@ -202,8 +241,8 @@ def markdown(summary, routing_notes=None):
             lines.append(f"- {label} evaluation pending.")
     if ranking.get("sie"):
         lines.append(f"- Evaluation credits debited {ranking['sie'].get('credits_debited') or 'unreported'}.")
-        if routing_notes:
-            lines.extend(["", routing_notes["magnitude"]])
+        if diagnostic := summary.get("magnitude_diagnostic"):
+            lines.extend(["", magnitude_markdown(diagnostic, (routing_notes or {}).get("magnitude"))])
     else:
         lines.append("- Live SIE spend and latency are unmeasured.")
     return "\n".join(lines) + "\n"

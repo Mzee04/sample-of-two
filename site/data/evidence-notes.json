@@ -7,7 +7,7 @@
       "SIE contributes the full chain of extraction, classification, retrieval, reranking, guard, and planning, and its live guard flagged and helped block the unsafe injection."
     ],
     "cache": "Per-call cached flags mark responses replayed from earlier live SIE calls, with live_sie_sdk provenance and 408 credits debited for uncached calls in this evaluation.",
-    "magnitude": "Magnitude extraction had zero exact matches. The diagnostic required near-exact equality with the reviewed elapsed-time reduction, so rounded values or a different timing pair in the same PR could fail it. The audit verdicts use the reviewed claim values.",
+    "magnitude": "Magnitude extraction is a diagnostic only. Verdicts use human-reviewed claim values. The extractor takes the first parseable magnitude from the PR text truncated to 1,800 characters.",
     "equivalence_scope": "The post hoc column records verified ASV calls to the same function. Inputs and arguments can differ. The strict scores use the original rankings.",
     "asv": {
       "8158": {
