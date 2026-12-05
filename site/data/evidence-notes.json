@@ -1,0 +1,36 @@
+{
+  "routing": {
+    "framing": [
+      "Across 13 paired PRs, SIE trailed BM25 on strict Hit@1 (69.2% vs 84.6%) and tied on Hit@3 (100% each), with a two-case rank-one gap that does not establish a statistically meaningful difference.",
+      "The strict gold label is the literal function name, which gives BM25 an advantage when the PR text contains that identifier.",
+      "In #8158, #8206, and #8844, SIE ranked an ASV benchmark that calls the gold function first and the literal name second, and BM25 produced the same first two results for #8158.",
+      "SIE contributes the full chain of extraction, classification, retrieval, reranking, guard, and planning, and its live guard flagged and helped block the unsafe injection."
+    ],
+    "cache": "Per-call cached flags mark responses replayed from earlier live SIE calls, with live_sie_sdk provenance and 408 credits debited for uncached calls in this evaluation.",
+    "magnitude": "Magnitude extraction had zero exact matches. The diagnostic required near-exact equality with the reviewed elapsed-time reduction, so rounded values or a different timing pair in the same PR could fail it. The audit verdicts use the reviewed claim values.",
+    "equivalence_scope": "The post hoc column records verified ASV calls to the same function. Inputs and arguments can differ. The strict scores use the original rankings.",
+    "asv": {
+      "8158": {
+        "candidate": "benchmark_harmonic_centrality.HarmonicCentralityBenchmarks.time_harmonic_centrality_node_subset",
+        "source": "https://github.com/networkx/networkx/blob/b09a78d3536eb08b0874abe621c22eb7771a5c7c/benchmarks/benchmarks/benchmark_harmonic_centrality.py#L33-L34",
+        "detail": "Calls `nx.harmonic_centrality` with a four-node `nbunch`. The reviewed benchmark scores all nodes."
+      },
+      "8206": {
+        "candidate": "benchmark_algorithms.WeightedGraphBenchmark.time_shortest_path",
+        "source": "https://github.com/networkx/networkx/blob/b09a78d3536eb08b0874abe621c22eb7771a5c7c/benchmarks/benchmarks/benchmark_algorithms.py#L242-L258",
+        "detail": "Calls `nx.shortest_path` from the first to the last node with `weight=\"weight\"`."
+      },
+      "8844": {
+        "candidate": "benchmark_shortest_path.AllShortestPathsGrid.time_all_shortest_paths",
+        "source": "https://github.com/networkx/networkx/blob/b09a78d3536eb08b0874abe621c22eb7771a5c7c/benchmarks/benchmarks/benchmark_shortest_path.py#L58-L69",
+        "detail": "Consumes `nx.all_shortest_paths` between opposite corners of a square grid, including the reviewed 8×8 input."
+      }
+    }
+  },
+  "cases": {
+    "8077": [
+      "A measured reduction of −234.8% indicates a slowdown on this workload. The entire interval is on the slowdown side. Its 6.5 percentage-point half-width exceeded the audit’s preset 5-point limit, which produced the NOT_DETECTABLE verdict.",
+      "The author timed the two implementations in separate loops with time.time() and averaged the fastest five of ten trials per implementation. This audit uses medians from interleaved perf_counter() timings in fresh processes on the landed revisions. The methods estimate different quantities."
+    ]
+  }
+}

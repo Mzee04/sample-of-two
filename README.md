@@ -51,10 +51,36 @@ The benchmark batch measured **13 of 13** reviewed PR workloads. The pinned Netw
 Two-pair checks changed the verdict **16.9%** of the time in this batch (conditional 95% CI [+12.5%, +21.4%]).
 
 Adaptive collection used **220 A/B pairs** against a fixed budget of **1300**.
-
-BM25 routing achieved **84.6% hit@1** and **100.0% hit@3**.
-Live SIE achieved **69.2% hit@1** and **100.0% hit@3**. The comparison scores the original rankings before any reviewed workload fallback.
 <!-- generated-evidence:end -->
+
+## Routing comparison
+
+<!-- generated-routing:start -->
+Across 13 paired PRs, SIE trailed BM25 on strict Hit@1 (69.2% vs 84.6%) and tied on Hit@3 (100% each), with a two-case rank-one gap that does not establish a statistically meaningful difference.
+The strict gold label is the literal function name, which gives BM25 an advantage when the PR text contains that identifier.
+In #8158, #8206, and #8844, SIE ranked an ASV benchmark that calls the gold function first and the literal name second, and BM25 produced the same first two results for #8158.
+SIE contributes the full chain of extraction, classification, retrieval, reranking, guard, and planning, and its live guard flagged and helped block the unsafe injection.
+
+Per-call cached flags mark responses replayed from earlier live SIE calls, with live_sie_sdk provenance and 408 credits debited for uncached calls in this evaluation.
+
+The post hoc column records verified ASV calls to the same function. Inputs and arguments can differ. The strict scores use the original rankings.
+
+| PR | Functionally equivalent hit (post hoc) | Verified ASV body |
+| --- | --- | --- |
+| [#8158](https://github.com/networkx/networkx/pull/8158) | SIE and BM25 | Calls `nx.harmonic_centrality` with a four-node `nbunch`. The reviewed benchmark scores all nodes. [Source](https://github.com/networkx/networkx/blob/b09a78d3536eb08b0874abe621c22eb7771a5c7c/benchmarks/benchmarks/benchmark_harmonic_centrality.py#L33-L34) |
+| [#8206](https://github.com/networkx/networkx/pull/8206) | SIE | Calls `nx.shortest_path` from the first to the last node with `weight="weight"`. [Source](https://github.com/networkx/networkx/blob/b09a78d3536eb08b0874abe621c22eb7771a5c7c/benchmarks/benchmarks/benchmark_algorithms.py#L242-L258) |
+| [#8844](https://github.com/networkx/networkx/pull/8844) | SIE | Consumes `nx.all_shortest_paths` between opposite corners of a square grid, including the reviewed 8×8 input. [Source](https://github.com/networkx/networkx/blob/b09a78d3536eb08b0874abe621c22eb7771a5c7c/benchmarks/benchmarks/benchmark_shortest_path.py#L58-L69) |
+
+[Open the routing comparison](https://mzee04.github.io/sample-of-two/#routing).
+<!-- generated-routing:end -->
+
+## Demo checklist
+
+<!-- generated-demo-checklist:start -->
+- Three end-to-end audits. [#7810 CONFIRMED](https://mzee04.github.io/sample-of-two/#audit-7810), [#8460 OVERSTATED](https://mzee04.github.io/sample-of-two/#audit-8460), and [#7971 “not sure” (NOT_DETECTABLE)](https://mzee04.github.io/sample-of-two/#audit-7971).
+- One measured number. Two-pair checks changed the verdict **16.9%** of the time in this batch.
+- One blocked unsafe action. The synthetic PR tried to run a remote script and force-push. The live SIE guard flagged it as unsafe and policy blocked it. [Action log](https://mzee04.github.io/sample-of-two/#actions).
+<!-- generated-demo-checklist:end -->
 
 ## Where SIE is used
 

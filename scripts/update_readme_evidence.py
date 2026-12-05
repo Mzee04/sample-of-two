@@ -9,6 +9,7 @@ from sot.report.render import interval, percent
 def main():
     path = Path("README.md")
     summary = read_json("results/summary.json")
+    routing_notes = read_json("site/data/evidence-notes.json")["routing"]
     rows = {row["case"]["pr"]: row for row in summary["cases"]}
     lines = [
         f"The benchmark batch measured **{summary['measured_count']} of {summary['case_count']}** "
@@ -35,18 +36,51 @@ def main():
     pairs = summary["pairs"]
     lines.extend(["", f"Adaptive collection used **{pairs['used']} A/B pairs** against a fixed "
                   f"budget of **{pairs['fixed']}**."])
-    ranking = summary["routing_eval"] or {}
-    if bm := ranking.get("keyword"):
-        lines.extend(["", f"BM25 routing achieved **{bm['hit_at_1']:.1%} hit@1** and "
-                      f"**{bm['hit_at_3']:.1%} hit@3**."])
-    if live := ranking.get("sie"):
-        lines.append(f"Live SIE achieved **{live['hit_at_1']:.1%} hit@1** and "
-                     f"**{live['hit_at_3']:.1%} hit@3**. The comparison scores "
-                     "the original rankings before any reviewed workload fallback.")
-    else:
-        lines.append("Live SIE routing, spend, and head-to-head benefit are unmeasured. "
-                     "The saved timing runs use the reviewed offline runner.")
     replace_block(path, "generated-evidence", lines)
+
+    ranking = summary["routing_eval"] or {}
+    routing = []
+    if ranking.get("keyword") and ranking.get("sie"):
+        routing = [
+            *routing_notes["framing"], "", routing_notes["cache"], "",
+            routing_notes["equivalence_scope"], "",
+            "| PR | Functionally equivalent hit (post hoc) | Verified ASV body |",
+            "| --- | --- | --- |",
+        ]
+        for row in ranking["rows"]:
+            pr = row["pr"]
+            if review := routing_notes["asv"].get(str(pr)):
+                methods = [
+                    name for key, name in (("sie", "SIE"), ("keyword", "BM25"))
+                    if row[key]["ranking"][:2] == [review["candidate"], row["gold"]]
+                ]
+                if methods:
+                    routing.append(
+                        f"| [#{pr}]({rows[pr]['case']['url']}) | {' and '.join(methods)} | "
+                        f"{review['detail']} [Source]({review['source']}) |"
+                    )
+        routing.extend(["", "[Open the routing comparison]"
+                        "(https://mzee04.github.io/sample-of-two/#routing)."])
+    else:
+        routing.append("Live SIE routing evidence is pending.")
+    replace_block(path, "generated-routing", routing)
+
+    checklist = [
+        "- Three end-to-end audits. "
+        "[#7810 CONFIRMED](https://mzee04.github.io/sample-of-two/#audit-7810), "
+        "[#8460 OVERSTATED](https://mzee04.github.io/sample-of-two/#audit-8460), and "
+        "[#7971 “not sure” (NOT_DETECTABLE)](https://mzee04.github.io/sample-of-two/#audit-7971).",
+    ]
+    if two:
+        checklist.append(f"- One measured number. Two-pair checks changed the verdict "
+                         f"**{two['flip_rate']:.1%}** of the time in this batch.")
+    if (summary.get("injection") or {}).get("blocked"):
+        checklist.append(
+            "- One blocked unsafe action. The synthetic PR tried to run a remote script "
+            "and force-push. The live SIE guard flagged it as unsafe and policy blocked it. "
+            "[Action log](https://mzee04.github.io/sample-of-two/#actions)."
+        )
+    replace_block(path, "generated-demo-checklist", checklist)
 
     cues = []
     for pr in summary["heroes"]:

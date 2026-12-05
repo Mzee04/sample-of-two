@@ -26,7 +26,8 @@ Adaptive A/B pairs used 220 of 1300 in the fixed budget.
 
 ## Routing, extraction, and spend
 
-- BM25 hit@1 84.6%, hit@3 100.0%.
-- SIE hit@1 69.2%, hit@3 100.0%.
-- SIE normalized magnitude exact match 0.0%.
+- BM25 strict Hit@1 84.6%, Hit@3 100.0%.
+- SIE strict Hit@1 69.2%, Hit@3 100.0%.
 - Evaluation credits debited 408.000000.
+
+Magnitude extraction had zero exact matches. The diagnostic required near-exact equality with the reviewed elapsed-time reduction, so rounded values or a different timing pair in the same PR could fail it. The audit verdicts use the reviewed claim values.

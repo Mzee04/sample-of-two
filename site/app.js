@@ -1,6 +1,6 @@
 "use strict";
 
-const state = {summary: null, id: null, panel: "cases", chart: "ab", logScale: true};
+const state = {summary: null, notes: {}, id: null, panel: "cases", chart: "ab", logScale: true};
 const $ = (selector) => document.querySelector(selector);
 const fmt = (value, digits = 1) => value == null ? "—" : `${(value * 100).toFixed(digits)}%`;
 const number = (value) => value == null ? "—" : value.toLocaleString("en-US");
@@ -51,7 +51,7 @@ function overview() {
     metric("Audited PRs", `${measured} / ${total}`, state.summary.live_audit_count ? `${state.summary.live_audit_count} live SIE audits` : "Reviewed benchmark workloads"),
     metric("Two-pair verdict flips", fmt(two?.flip_rate), two ? `95% CI ${interval(two.flip_ci95)}` : "Pending measurement"),
     metric("Adaptive A/B pairs", `${number(pairs.used)} / ${number(pairs.fixed)}`, "Used vs. fixed budget"),
-    metric("SIE routing hit@1", routing?.sie ? fmt(routing.sie.hit_at_1) : "Unmeasured", `BM25 ${fmt(routing?.keyword?.hit_at_1)}`),
+    metric("Strict SIE Hit@1", routing?.sie ? fmt(routing.sie.hit_at_1) : "Unmeasured", `BM25 ${fmt(routing?.keyword?.hit_at_1)}`),
   );
 }
 
@@ -161,6 +161,10 @@ async function showAudit() {
       `Estimated additional pairs: ${number(d.extra_pairs)} (${number(d.extra_ab_pairs)} A/B and ${number(d.extra_aa_pairs)} A/A).`;
     panel.append(element("p", `I'm not sure. ${d.reason[0].toUpperCase()}${d.reason.slice(1)}. ${extra}`, "notice"));
   }
+  const caseNotes = state.notes.cases?.[c.pr] ?? [];
+  for (const paragraph of caseNotes) {
+    panel.append(element("p", paragraph, "audit-desc"));
+  }
   const details = element("div", null, "audit-details");
   details.append(detail("Reviewed benchmark", c.benchmark),
     detail("Sampling", `${selected.pairs} A/B pairs · ${selected.control_pairs} A/A pairs`),
@@ -168,9 +172,9 @@ async function showAudit() {
     detail("Estimated detectable effect", fmt(d.min_detectable_effect)),
     detail("Output check", d.matching_workload_output == null ? "Pending" :
       d.matching_workload_output ? "Output fingerprints match across revisions" : "Output fingerprints differ"),
-    detail("Source", selected.source === "live" ? "Live SIE audit" : "Reviewed local benchmark"),
-    detail("Reproduction", c.reproduction),
-    detail("Raw timings", link("Download paired samples", `data/${c.pr}.json`)));
+    detail("Source", selected.source === "live" ? "Live SIE audit" : "Reviewed local benchmark"));
+  if (!caseNotes.length) details.append(detail("Reproduction", c.reproduction));
+  details.append(detail("Raw timings", link("Download paired samples", `data/${c.pr}.json`)));
   if (selected.route?.length) {
     details.append(detail("SIE top-ranked workload", selected.route[0].id));
   }
@@ -209,7 +213,11 @@ function grid(headers, rows) {
   const body = element("tbody");
   rows.forEach((values) => {
     const row = element("tr");
-    values.forEach((value) => row.append(element("td", value)));
+    values.forEach((value) => {
+      const cell = element("td");
+      cell.append(value);
+      row.append(cell);
+    });
     body.append(row);
   });
   table.append(head, body);
@@ -219,23 +227,41 @@ function grid(headers, rows) {
 
 function showRouting() {
   const evaluation = state.summary.routing_eval || {};
+  const notes = state.notes.routing;
   const panel = $("#routing-panel");
   panel.replaceChildren(element("h2", "Benchmark routing"),
-    element("p", "Each ranking is checked against the function exercised by the reviewed workload."),
-    grid(["Method", "Hit@1", "Hit@3", "Magnitude match", "Credits debited"], [
-      ["BM25", fmt(evaluation.keyword?.hit_at_1), fmt(evaluation.keyword?.hit_at_3), "—", "—"],
+    grid(["Method", "Strict Hit@1", "Hit@3", "Credits debited"], [
+      ["BM25", fmt(evaluation.keyword?.hit_at_1), fmt(evaluation.keyword?.hit_at_3), "—"],
       ["SIE", fmt(evaluation.sie?.hit_at_1), fmt(evaluation.sie?.hit_at_3),
-        fmt(evaluation.sie?.exact_magnitude), evaluation.sie?.credits_debited ?? "Unmeasured"],
+        evaluation.sie?.credits_debited ?? "Unmeasured"],
     ]));
+  if (evaluation.sie && notes) {
+    for (const paragraph of [...notes.framing, notes.cache, notes.magnitude]) {
+      panel.append(element("p", paragraph));
+    }
+  }
   if (!evaluation.sie) panel.append(element("p", "Live SIE routing evidence is pending.", "notice"));
   if (evaluation.sie && state.summary.reviewed_fallback_count) {
     const count = state.summary.reviewed_fallback_count;
     const noun = count === 1 ? "audit" : "audits";
     panel.append(element("p", `${count} live ${noun} used a reviewed fallback when SIE missed the registered workload. The comparison scores the original rankings.`));
   }
-  if (evaluation.rows?.length) panel.append(grid(["PR", "Gold workload", "BM25 first", "SIE first"],
-    evaluation.rows.map((row) => [`#${row.pr}`, row.gold, row.keyword?.ranking?.[0] ?? "—",
-      row.sie?.ranking?.[0] ?? "—"])));
+  if (evaluation.rows?.length) {
+    if (notes) panel.append(element("p", notes.equivalence_scope));
+    panel.append(grid(["PR", "Gold workload", "BM25 first", "SIE first",
+      "Functionally equivalent hit (post hoc)"],
+    evaluation.rows.map((row) => {
+      const review = notes?.asv?.[row.pr];
+      const methods = [["SIE", row.sie], ["BM25", row.keyword]]
+        .filter(([, method]) => review && method?.ranking[0] === review.candidate
+          && method.ranking[1] === row.gold)
+        .map(([name]) => name);
+      const equivalent = methods.length ? link(methods.join(" and "), review.source) : "—";
+      if (methods.length) equivalent.title = review.detail.replaceAll("`", "");
+      return [`#${row.pr}`, row.gold, row.keyword?.ranking?.[0] ?? "—",
+        row.sie?.ranking?.[0] ?? "—", equivalent];
+    })));
+  }
 }
 
 async function showActions() {
@@ -290,7 +316,9 @@ function render() {
 
 async function start() {
   try {
-    state.summary = await json("data/summary.json");
+    [state.summary, state.notes] = await Promise.all([
+      json("data/summary.json"), json("data/evidence-notes.json").catch(() => ({})),
+    ]);
   } catch (error) {
     $("#load-status").textContent = "Could not load the evidence. Reload to try again.";
     return;

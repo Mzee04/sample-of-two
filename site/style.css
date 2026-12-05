@@ -110,6 +110,7 @@ h2, h3, h4 { margin: 0; }
 table { width: 100%; border-collapse: collapse; text-align: left; font-size: .87rem; }
 th { color: var(--dim); font-weight: 600; }
 td, th { padding: 10px 9px; border-bottom: 1px solid var(--line); white-space: nowrap; }
+#routing-panel td, #routing-panel th { white-space: normal; overflow-wrap: anywhere; }
 .key { font: .78rem var(--mono); overflow-wrap: anywhere; white-space: normal; }
 .payload { white-space: pre-wrap; overflow-wrap: anywhere; font: .85rem/1.5 var(--mono); background: var(--bg); padding: 13px; border-radius: 6px; }
 .loading { color: var(--dim); padding: 16px 0; }

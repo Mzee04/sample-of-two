@@ -58,6 +58,8 @@ def decision_for(raw):
 def build(root):
     root = Path(root)
     results, site = root / "results", root / "site"
+    notes_path = site / "data/evidence-notes.json"
+    notes = read_json(notes_path) if notes_path.is_file() else {}
     cases = read_json(root / "cases/index.json")
     output, resampled = [], []
     for case in cases:
@@ -84,14 +86,20 @@ def build(root):
             "ab": ab, "aa": aa, "host": raw["host"], "warmups": raw["warmups"],
             "proofs": sorted({proof for row in raw["ab"] for proof in row["proofs"]}),
         })
-        atomic_bytes(results / f"{pr}/report.md", (
+        case_report = (
             f"# NetworkX #{pr}\n\n{case['claim_text']}\n\n"
             f"**{decision['verdict']}**. {decision['reason']}.\n\n"
             f"Measured {percent(decision.get('effect'))} with 95% interval "
             f"{interval(decision.get('ci95'))}. "
             f"Collected {len(ab)} A/B pairs and {len(aa)} A/A pairs.\n\n"
-            f"{case['reproduction']}\n"
-        ).encode())
+        )
+        if context := notes.get("cases", {}).get(str(pr)):
+            case_report += "## Interpreting this audit\n\n"
+            case_report += "\n\n".join(context)
+            case_report += f"\n\n[Author's mini-benchmark]({case['url']})\n"
+        else:
+            case_report += f"{case['reproduction']}\n"
+        atomic_bytes(results / f"{pr}/report.md", case_report.encode())
         output.append(record)
     measured = [record for record in output if record["status"] == "measured"]
     eligible = [row for row in measured if row["decision"].get("matching_workload_output")]
@@ -135,11 +143,11 @@ def build(root):
         covered = AuditLog(log).verify_signature(checkpoint) if signed else None
         write_json(site / "data/actions.json", {"entries": records, "signature": signed,
                                                 "signed_entries": covered})
-    atomic_bytes(results / "summary.md", markdown(summary).encode())
+    atomic_bytes(results / "summary.md", markdown(summary, notes.get("routing", {})).encode())
     return summary
 
 
-def markdown(summary):
+def markdown(summary, routing_notes=None):
     lines = ["# Sample of Two · evidence", "",
              f"{summary['measured_count']} of {summary['case_count']} mined PR workloads measured.",
              f"Live SIE audits completed {summary['live_audit_count']}. "
@@ -168,12 +176,15 @@ def markdown(summary):
     for name, label in (("keyword", "BM25"), ("sie", "SIE")):
         value = ranking.get(name)
         if value:
-            lines.append(f"- {label} hit@1 {value['hit_at_1']:.1%}, hit@3 {value['hit_at_3']:.1%}.")
+            lines.append(
+                f"- {label} strict Hit@1 {value['hit_at_1']:.1%}, Hit@3 {value['hit_at_3']:.1%}."
+            )
         else:
             lines.append(f"- {label} evaluation pending.")
     if ranking.get("sie"):
-        lines.append(f"- SIE normalized magnitude exact match {ranking['sie']['exact_magnitude']:.1%}.")
         lines.append(f"- Evaluation credits debited {ranking['sie'].get('credits_debited') or 'unreported'}.")
+        if routing_notes:
+            lines.extend(["", routing_notes["magnitude"]])
     else:
         lines.append("- Live SIE spend and latency are unmeasured.")
     return "\n".join(lines) + "\n"
