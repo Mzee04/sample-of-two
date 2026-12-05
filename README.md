@@ -76,6 +76,8 @@ The post hoc column records verified ASV calls to the same function. Inputs and 
 
 ## Demo checklist
 
+Track 2 evidence from the live demo.
+
 <!-- generated-demo-checklist:start -->
 - Three end-to-end audits. [#7810 CONFIRMED](https://mzee04.github.io/sample-of-two/#audit-7810), [#8460 OVERSTATED](https://mzee04.github.io/sample-of-two/#audit-8460), and [#7971 “not sure” (NOT_DETECTABLE)](https://mzee04.github.io/sample-of-two/#audit-7971).
 - One measured number. Two-pair checks changed the verdict **16.9%** of the time in this batch.
