@@ -2,6 +2,7 @@
   "duration_seconds": 180,
   "height": 1080,
   "live_trace_pr": 7810,
+  "live_trace_reused": true,
   "native_capture": true,
   "scenes": [
     {
@@ -56,7 +57,7 @@
     },
     {
       "duration": 10,
-      "speech_seconds": 5.632,
+      "speech_seconds": 5.269333333333333,
       "start": 155
     },
     {
@@ -70,8 +71,9 @@
       "start": 175
     }
   ],
-  "sha256": "d4ca308f6e504cde2b1469a00e497d15b4ba1345f8ec17330c96642deb4a9ee6",
+  "sha256": "96c84d66fac507859bdfe5a020ca4a47befc2ea6b5f3f72110612a0d67e0aee6",
   "speed": 1.0,
+  "viewer_commit": "c59938b10e4239f2ff9b5db5623771c7c366a0d4",
   "voice": "am_onyx",
   "width": 1920
 }
