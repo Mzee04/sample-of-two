@@ -29,7 +29,6 @@
   },
   "cases": {
     "8077": [
-      "A measured reduction of −234.8% indicates a slowdown on this workload. The entire interval is on the slowdown side. Its 6.5 percentage-point half-width exceeded the audit’s preset 5-point limit, which produced the NOT_DETECTABLE verdict.",
       "The author timed the two implementations in separate loops with time.time() and averaged the fastest five of ten trials per implementation. This audit uses medians from interleaved perf_counter() timings in fresh processes on the landed revisions. The methods estimate different quantities."
     ]
   }

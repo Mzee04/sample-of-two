@@ -22,11 +22,12 @@ from sot.sie_client import SIE
 app = typer.Typer(no_args_is_help=True, pretty_exceptions_enable=False)
 
 
-def context():
+def context(*, load_credentials=True):
     root = Path.cwd().resolve()
     if not (root / "policy.yaml").is_file():
         raise typer.BadParameter("run from the Sample of Two repository root")
-    load_dotenv(root / ".env", override=False)
+    if load_credentials:
+        load_dotenv(root / ".env", override=False)
     policy = Policy(root)
     log = AuditLog(policy.within("results", root / "results/action_log.jsonl"))
     return root, policy, log
@@ -57,7 +58,7 @@ def live_sie(root, *, fresh=False):
 @app.command()
 def audit(pr: str, offline: bool = False, max_pairs: int = 100, seconds: float = 480):
     """Audit a registered merged PR, or replay its saved raw evidence."""
-    root, policy, log = context()
+    root, policy, log = context(load_credentials=not offline)
     number = number_for(pr)
     if offline:
         path = root / f"results/{number}/raw.json"
@@ -88,13 +89,15 @@ def audit(pr: str, offline: bool = False, max_pairs: int = 100, seconds: float =
         else:
             typer.echo(f"I'm not sure. Estimated additional pairs: {extra} "
                        f"({decision['extra_ab_pairs']} A/B and {decision['extra_aa_pairs']} A/A).")
+    if (precision_met := decision.get("precision_met")) is not None:
+        typer.echo(f"5-point precision target: {'met' if precision_met else 'missed'}")
     print_json(decision)
 
 
 @app.command()
 def report():
     """Rebuild offline reports and all data for GitHub Pages."""
-    root, _, _ = context()
+    root, _, _ = context(load_credentials=False)
     summary = build(root)
     typer.echo(f"Rendered {summary['measured_count']} audits to results/ and site/.")
 
@@ -224,7 +227,7 @@ def sign_log():
 @app.command("verify-log")
 def verify_log(expected_public_key: str | None = None):
     """Verify the hash chain and existing signed checkpoint."""
-    root, _, log = context()
+    root, _, log = context(load_credentials=False)
     entries = log.read()
     checkpoint = root / "results/action_log.signature.json"
     if not entries:

@@ -11,6 +11,7 @@ RESAMPLES = 10_000
 BATCH = 10
 TARGET_HALF_WIDTH = 0.05
 MIN_CLAIM_TOLERANCE = 0.03
+INCONCLUSIVE_VERDICTS = frozenset({"NOT_DETECTABLE", "MAGNITUDE_UNRESOLVED"})
 
 
 @dataclass(frozen=True)
@@ -21,6 +22,7 @@ class Decision:
     ci95: list
     decision_ci: list
     half_width: float
+    precision_met: bool
     aa_noise_floor: float
     min_detectable_effect: float
     extra_pairs: int | None
@@ -60,9 +62,12 @@ def distinguish(lower, upper, claimed, noise):
         return "REGRESSION"
     if lower <= noise:
         return "NOT_DETECTABLE"
-    if upper < claimed - MIN_CLAIM_TOLERANCE:
+    claim_threshold = claimed - MIN_CLAIM_TOLERANCE
+    if upper < claim_threshold:
         return "OVERSTATED"
-    return "CONFIRMED"
+    if lower >= claim_threshold:
+        return "CONFIRMED"
+    return "MAGNITUDE_UNRESOLVED"
 
 
 def analyze(pairs, aa, claimed, *, max_pairs=100, seed=17, diagnostics=True, noisy=False):
@@ -75,6 +80,7 @@ def analyze(pairs, aa, claimed, *, max_pairs=100, seed=17, diagnostics=True, noi
     decision_ci = np.quantile(distribution, [alpha / 2, 1 - alpha / 2])
     noise = float(np.quantile(np.abs(bootstrap(control, seed=seed + 1)), 0.95))
     half_width = float((ci[1] - ci[0]) / 2)
+    precision_met = half_width <= TARGET_HALF_WIDTH
     effect = float(reduction(values))
     verdict = distinguish(*decision_ci, claimed, noise)
     reason = "the adjusted interval clears the measured A/A noise floor"
@@ -82,8 +88,12 @@ def analyze(pairs, aa, claimed, *, max_pairs=100, seed=17, diagnostics=True, noi
         verdict, reason = "NOT_DETECTABLE", "host load exceeded the measurement threshold"
     elif len(values) < BATCH:
         verdict, reason = "NOT_DETECTABLE", "fewer than ten complete pairs"
-    elif half_width > TARGET_HALF_WIDTH:
+    elif verdict == "REGRESSION" and not precision_met:
+        reason = "slowdown detected, but the precision target (5-point half-width) was not met"
+    elif verdict in {"CONFIRMED", "OVERSTATED", "MAGNITUDE_UNRESOLVED"} and not precision_met:
         verdict, reason = "NOT_DETECTABLE", "the 95% interval is too wide"
+    elif verdict == "MAGNITUDE_UNRESOLVED":
+        reason = "speedup detected, but the decision interval does not establish the claimed size"
     elif verdict == "NOT_DETECTABLE":
         reason = "the adjusted interval overlaps the measured A/A noise band"
     radius = max(effect - decision_ci[0], decision_ci[1] - effect)
@@ -106,7 +116,7 @@ def analyze(pairs, aa, claimed, *, max_pairs=100, seed=17, diagnostics=True, noi
     test = mannwhitneyu(values[:, 0], values[:, 1], alternative="two-sided") if diagnostics else None
     return asdict(Decision(
         verdict, effect, 1 / (1 - effect), ci.tolist(), decision_ci.tolist(),
-        half_width, noise, float(noise + radius), extra, extra_ab, extra_aa,
+        half_width, precision_met, noise, float(noise + radius), extra, extra_ab, extra_aa,
         float(test.pvalue) if test else 1.0,
         float(2 * test.statistic / len(values) ** 2 - 1) if test else 0.0,
         reason,
@@ -121,7 +131,12 @@ def mini_experiment(pairs, decision, claimed, *, seed=419, draws=4000):
     effects = reduction(values[all_draws])
     noise = decision["aa_noise_floor"]
     classifications = np.array([distinguish(x, x, claimed, noise) for x in effects])
-    agreement = classifications == decision["verdict"]
+    # A point has no interval to cross the claim threshold. Compare a full
+    # MAGNITUDE_UNRESOLVED verdict against the optimistic confirmed point verdict.
+    full_verdict = decision["verdict"]
+    if full_verdict == "MAGNITUDE_UNRESOLVED":
+        full_verdict = "CONFIRMED"
+    agreement = classifications == full_verdict
     probability = float(agreement.mean())
     # Resample complete pairs and repeat the two-draw comparison. Hold the
     # full-sample verdict and noise floor fixed to measure conditional sensitivity.
@@ -134,7 +149,7 @@ def mini_experiment(pairs, decision, claimed, *, seed=419, draws=4000):
         mini[sampled < -noise] = "REGRESSION"
         mini[(sampled > noise) & (sampled < claimed - MIN_CLAIM_TOLERANCE)] = "OVERSTATED"
         mini[(sampled > noise) & (sampled >= claimed - MIN_CLAIM_TOLERANCE)] = "CONFIRMED"
-        agreements.extend((mini == decision["verdict"]).mean(axis=1))
+        agreements.extend((mini == full_verdict).mean(axis=1))
     bootstrap_agreement = np.asarray(agreements)
     return {
         "agreement": probability,

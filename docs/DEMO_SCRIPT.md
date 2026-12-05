@@ -9,7 +9,7 @@ Capture the viewer and the live SIE tool trace at native 1920×1080. Export at t
 - **OVERSTATED** [NetworkX #8460](https://github.com/networkx/networkx/pull/8460) measured +35.1% with 95% CI [+34.8%, +35.6%].
 - **NOT_DETECTABLE** [NetworkX #7971](https://github.com/networkx/networkx/pull/7971) measured -0.9% with 95% CI [-8.1%, +2.5%].
   Projected extension is 1170 pairs (410 A/B and 760 A/A).
-- Two-pair verdict flips **16.9%**.
+- Two-pair verdict flips **9.2%**.
 - BM25 hit@1 **84.6%**.
 - Live SIE hit@1 **69.2%**.
 <!-- generated-cues:end -->

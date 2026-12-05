@@ -45,6 +45,7 @@
         "mann_whitney_p": 0.000182671791,
         "matching_workload_output": true,
         "min_detectable_effect": 0.099707068386,
+        "precision_met": true,
         "rank_biserial": 1.0,
         "reason": "the adjusted interval clears the measured A/A noise floor",
         "speed_ratio": 2.44822983176,
@@ -868,6 +869,7 @@
         "mann_whitney_p": 0.000182671791,
         "matching_workload_output": true,
         "min_detectable_effect": 0.026042882707,
+        "precision_met": true,
         "rank_biserial": 1.0,
         "reason": "the adjusted interval clears the measured A/A noise floor",
         "speed_ratio": 798.7310216089,
@@ -1684,8 +1686,9 @@
         "mann_whitney_p": 0.185711280445,
         "matching_workload_output": true,
         "min_detectable_effect": 0.282293792058,
+        "precision_met": false,
         "rank_biserial": -0.36,
-        "reason": "the 95% interval is too wide",
+        "reason": "the adjusted interval overlaps the measured A/A noise band",
         "speed_ratio": 0.990940403322,
         "verdict": "NOT_DETECTABLE"
       },
@@ -2499,6 +2502,7 @@
         "mann_whitney_p": 0.000182671791,
         "matching_workload_output": true,
         "min_detectable_effect": 0.049100192085,
+        "precision_met": true,
         "rank_biserial": 1.0,
         "reason": "the adjusted interval clears the measured A/A noise floor",
         "speed_ratio": 57.674681784841,
@@ -3276,17 +3280,18 @@
           -2.198433869208
         ],
         "effect": -2.348316159536,
-        "extra_aa_pairs": 0,
-        "extra_ab_pairs": 800,
-        "extra_pairs": 800,
+        "extra_aa_pairs": null,
+        "extra_ab_pairs": null,
+        "extra_pairs": null,
         "half_width": 0.065130061916,
         "mann_whitney_p": 0.0,
         "matching_workload_output": true,
         "min_detectable_effect": 0.222228861958,
+        "precision_met": false,
         "rank_biserial": -1.0,
-        "reason": "the 95% interval is too wide",
+        "reason": "slowdown detected, but the precision target (5-point half-width) was not met",
         "speed_ratio": 0.298657579617,
-        "verdict": "NOT_DETECTABLE"
+        "verdict": "REGRESSION"
       },
       "pairs": 100,
       "route": [
@@ -5973,12 +5978,12 @@
       "status": "measured",
       "stop_reason": "pair_budget",
       "two_run": {
-        "agreement": 0.0,
+        "agreement": 1.0,
         "agreement_ci95": [
-          0.0,
-          0.0
+          1.0,
+          1.0
         ],
-        "flip_rate": 1.0,
+        "flip_rate": 0.0,
         "mini_experiments": 4950
       }
     },
@@ -6024,6 +6029,7 @@
         "mann_whitney_p": 0.000182671791,
         "matching_workload_output": true,
         "min_detectable_effect": 0.131579656888,
+        "precision_met": true,
         "rank_biserial": 1.0,
         "reason": "the adjusted interval overlaps the measured A/A noise band",
         "speed_ratio": 1.087871980868,
@@ -6839,6 +6845,7 @@
         "mann_whitney_p": 0.000182671791,
         "matching_workload_output": true,
         "min_detectable_effect": 0.130909878361,
+        "precision_met": true,
         "rank_biserial": 1.0,
         "reason": "the adjusted interval clears the measured A/A noise floor",
         "speed_ratio": 1.155816624267,
@@ -7654,6 +7661,7 @@
         "mann_whitney_p": 0.677584957952,
         "matching_workload_output": true,
         "min_detectable_effect": 0.051093060132,
+        "precision_met": true,
         "rank_biserial": -0.12,
         "reason": "the adjusted interval overlaps the measured A/A noise band",
         "speed_ratio": 0.996015646401,
@@ -8469,6 +8477,7 @@
         "mann_whitney_p": 0.000182671791,
         "matching_workload_output": true,
         "min_detectable_effect": 0.066826086886,
+        "precision_met": true,
         "rank_biserial": 1.0,
         "reason": "the adjusted interval clears the measured A/A noise floor",
         "speed_ratio": 1.139588975757,
@@ -9285,6 +9294,7 @@
         "mann_whitney_p": 0.000182671791,
         "matching_workload_output": true,
         "min_detectable_effect": 0.014949254166,
+        "precision_met": true,
         "rank_biserial": 1.0,
         "reason": "the adjusted interval clears the measured A/A noise floor",
         "speed_ratio": 1.540015634342,
@@ -10078,6 +10088,7 @@
         "mann_whitney_p": 0.000182671791,
         "matching_workload_output": true,
         "min_detectable_effect": 0.041196768053,
+        "precision_met": true,
         "rank_biserial": 1.0,
         "reason": "the adjusted interval clears the measured A/A noise floor",
         "speed_ratio": 1.606611044098,
@@ -10893,10 +10904,11 @@
         "mann_whitney_p": 0.000182671791,
         "matching_workload_output": true,
         "min_detectable_effect": 0.041068694575,
+        "precision_met": true,
         "rank_biserial": 1.0,
-        "reason": "the adjusted interval clears the measured A/A noise floor",
+        "reason": "speedup detected, but the decision interval does not establish the claimed size",
         "speed_ratio": 1.087284676833,
-        "verdict": "CONFIRMED"
+        "verdict": "MAGNITUDE_UNRESOLVED"
       },
       "pairs": 10,
       "route": [
@@ -11709,6 +11721,7 @@
         "mann_whitney_p": 0.000182671791,
         "matching_workload_output": true,
         "min_detectable_effect": 0.039139386605,
+        "precision_met": true,
         "rank_biserial": 1.0,
         "reason": "the adjusted interval clears the measured A/A noise floor",
         "speed_ratio": 2.868241985676,
@@ -13938,12 +13951,12 @@
     }
   },
   "two_run": {
-    "agreement": 0.830769230769,
+    "agreement": 0.907692307692,
     "case_count": 13,
     "flip_ci95": [
-      0.124786324786,
-      0.213717948718
+      0.047863247863,
+      0.136794871795
     ],
-    "flip_rate": 0.169230769231
+    "flip_rate": 0.092307692308
   }
 }

@@ -7,6 +7,7 @@ from sot.agent.audit_log import AuditLog
 from sot.agent.guard import Guard
 from sot.agent.policy import Policy
 from sot.bench.runner import Runner, decide_raw
+from sot.bench.stats import INCONCLUSIVE_VERDICTS
 from sot.io import read_json, write_json
 
 
@@ -37,7 +38,7 @@ def main():
                 session.run_ab()
                 if len(session.ab) >= 10 and len(session.aa) >= 2:
                     decision = decide_raw(session.raw(), case["claimed_effect"])
-                    if decision["verdict"] != "NOT_DETECTABLE":
+                    if decision["verdict"] not in INCONCLUSIVE_VERDICTS:
                         session.reason = "decisive"
             if not session.reason:
                 session.reason = "pair_budget"

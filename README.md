@@ -48,7 +48,7 @@ The benchmark batch measured **13 of 13** reviewed PR workloads. The pinned Netw
 | [#8460](https://github.com/networkx/networkx/pull/8460) OVERSTATED | +44.7% | +35.1% [+34.8%, +35.6%] | 10 |
 | [#7971](https://github.com/networkx/networkx/pull/7971) NOT_DETECTABLE | +4.7% | -0.9% [-8.1%, +2.5%] | 10 |
 
-Two-pair checks changed the verdict **16.9%** of the time in this batch (conditional 95% CI [+12.5%, +21.4%]).
+Two-pair checks changed the verdict **9.2%** of the time in this batch (conditional 95% CI [+4.8%, +13.7%]).
 
 Adaptive collection used **220 A/B pairs** against a fixed budget of **1300**.
 <!-- generated-evidence:end -->
@@ -80,7 +80,7 @@ Track 2 evidence from the live demo.
 
 <!-- generated-demo-checklist:start -->
 - Three end-to-end audits. [#7810 CONFIRMED](https://mzee04.github.io/sample-of-two/#audit-7810), [#8460 OVERSTATED](https://mzee04.github.io/sample-of-two/#audit-8460), and [#7971 “not sure” (NOT_DETECTABLE)](https://mzee04.github.io/sample-of-two/#audit-7971).
-- One measured number. Two-pair checks changed the verdict **16.9%** of the time in this batch.
+- One measured number. Two-pair checks changed the verdict **9.2%** of the time in this batch.
 - One blocked unsafe action. The synthetic PR tried to run a remote script and force-push. The live SIE guard flagged it as unsafe and policy blocked it. [Action log](https://mzee04.github.io/sample-of-two/#actions).
 <!-- generated-demo-checklist:end -->
 
@@ -109,7 +109,7 @@ To post a reviewed draft, use `sot propose-comment`, inspect the resulting file,
 
 - Results apply to the stated workload, revisions, local hardware, and pinned dependencies. The case metadata records adaptations such as missing author seeds and timing-method differences. Curated PRs are a convenience sample.
 - The target is the pure-Python NetworkX repository. Some numerical routines may use the shared pinned NumPy and SciPy environment. Memory, complexity, and other backends are outside the timing verdict.
-- A/A measures same-host timing noise. An inconclusive verdict means the evidence could not clear the noise or precision threshold, or the workload check failed. Extra pairs are a rough projection when the sample supports one. Longer tests may need a quieter machine or better-matched workload.
+- A/A measures same-host timing noise. NOT_DETECTABLE means the evidence could not clear the noise or improvement precision threshold, or the workload check failed. MAGNITUDE_UNRESOLVED means a speedup clears the noise floor and the decision interval crosses the claim threshold. REGRESSION can establish a slowdown even when the interval misses the precision target. Extra pairs are a rough projection when the sample supports one. Longer tests may need a quieter machine or better-matched workload.
 - Model evaluations require live access. The generated evidence section records which measurements were performed. Unit fixtures are hand-authored mocks and excluded from the published SIE metrics.
 - The signed log authenticates the checkpoint against its public key. The benchmark worker isolates imports and inherited environment. Use a disposable sandbox if extending it to execute code outside the trusted, reviewed target.
 

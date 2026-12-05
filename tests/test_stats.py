@@ -1,7 +1,7 @@
 import numpy as np
 import pytest
 
-from sot.bench.stats import analyze, bootstrap, mini_experiment
+from sot.bench.stats import analyze, bootstrap, distinguish, mini_experiment
 
 
 def samples(effect, size=40, sigma=0.015, seed=5):
@@ -19,6 +19,38 @@ def test_verdicts(effect, claim, verdict):
     result = analyze(samples(effect), samples(0, seed=10), claim)
     assert result["verdict"] == verdict
     assert abs(result["effect"] - effect) < 0.016
+
+
+def test_claim_threshold():
+    assert distinguish(0.12, 0.17, 0.15, 0.02) == "CONFIRMED"
+    assert distinguish(0.08, 0.12, 0.15, 0.02) == "MAGNITUDE_UNRESOLVED"
+    assert distinguish(0.08, 0.11, 0.15, 0.02) == "OVERSTATED"
+
+
+def test_precision_cap_applies_to_improvements():
+    aa = samples(0, seed=10)
+    ab = [[1.0, value] for value in (1.5, 2.0) * 5]
+    regression = analyze(ab, aa, 0.2)
+    assert regression["verdict"] == "REGRESSION"
+    assert regression["precision_met"] is False
+    assert "slowdown detected" in regression["reason"]
+    assert "5-point half-width" in regression["reason"]
+    improvement = analyze([[1.0, 0.7 * row[1] - 0.7] for row in ab], aa, 0.2)
+    assert improvement["verdict"] == "NOT_DETECTABLE"
+    assert improvement["precision_met"] is False
+
+
+def test_unresolved_magnitude_compares_with_confirmed_point_verdict():
+    ab = [[1.0, value] for value in (0.82, 0.91) * 5]
+    decision = analyze(ab, samples(0, seed=10), 0.16)
+    assert decision["verdict"] == "MAGNITUDE_UNRESOLVED"
+    assert decision["precision_met"] is True
+    outcome, draws = mini_experiment(ab, decision, 0.16, draws=100)
+    confirmed, confirmed_draws = mini_experiment(ab, decision | {"verdict": "CONFIRMED"},
+                                                 0.16, draws=100)
+    assert 0 < outcome["agreement"] < 1
+    assert outcome == confirmed
+    np.testing.assert_array_equal(draws, confirmed_draws)
 
 
 def test_null_calibration():

@@ -51,7 +51,7 @@ def decision_for(raw):
     try:
         return report_precision(decide_raw(raw, raw["case"]["claimed_effect"]))
     except BenchmarkError as error:
-        return {"verdict": "NOT_DETECTABLE", "reason": str(error),
+        return {"verdict": "NOT_DETECTABLE", "reason": str(error), "precision_met": None,
                 "matching_workload_output": None, "extra_pairs": None}
 
 

@@ -161,6 +161,9 @@ async function showAudit() {
       `Estimated additional pairs: ${number(d.extra_pairs)} (${number(d.extra_ab_pairs)} A/B and ${number(d.extra_aa_pairs)} A/A).`;
     panel.append(element("p", `I'm not sure. ${d.reason[0].toUpperCase()}${d.reason.slice(1)}. ${extra}`, "notice"));
   }
+  if (d.verdict === "MAGNITUDE_UNRESOLVED" || (d.verdict === "REGRESSION" && !d.precision_met)) {
+    panel.append(element("p", d.reason[0].toUpperCase() + d.reason.slice(1) + ".", "notice"));
+  }
   const caseNotes = state.notes.cases?.[c.pr] ?? [];
   for (const paragraph of caseNotes) {
     panel.append(element("p", paragraph, "audit-desc"));

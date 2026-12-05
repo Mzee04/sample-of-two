@@ -2,7 +2,7 @@
 
 Speed up `connected_components` and `weakly_connected_components` — 0.000149 s to 0.000142 s for Connected complete graph with 100 nodes
 
-**NOT_DETECTABLE**. the 95% interval is too wide.
+**NOT_DETECTABLE**. the adjusted interval overlaps the measured A/A noise band.
 
 Measured -0.9% with 95% interval [-8.1%, +2.5%]. Collected 10 A/B pairs and 10 A/A pairs.
 

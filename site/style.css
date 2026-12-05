@@ -76,6 +76,7 @@ h2, h3, h4 { margin: 0; }
 .overstated { color: var(--amber); }
 .not_detectable { color: var(--blue); }
 .regression { color: var(--red); }
+.magnitude_unresolved { color: #d5b9fa; }
 .pending { color: var(--dim); }
 .audit { padding: clamp(18px, 3.6vw, 33px); min-height: 450px; }
 .audit h2 { margin: 12px 0; font-size: clamp(1.33rem, 3.3vw, 2.35rem); line-height: 1.08; letter-spacing: -.045em; }

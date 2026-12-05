@@ -36,18 +36,19 @@ The effect is elapsed-time reduction, `1 - median(head) / median(base)`. Positiv
 
 The bootstrap samples complete A/B pairs with replacement and computes the effect for each sample. The published percentile interval uses at least 10,000 resamples at the nominal 95% level. The decision interval uses Bonferroni-adjusted bootstrap percentiles across the permitted sequential looks. Approximate bootstrap coverage still depends on the workload and sample size. Mann–Whitney U and rank-biserial effect are descriptive diagnostics. The U test ignores pairing and has no role in verdicts.
 
-The A/A noise floor is the 95th percentile of absolute bootstrap reductions in the A/A pairs. A result needs a complete initial batch, matching outputs, acceptable host load, and a nominal interval half-width at most five percentage points. At each batch:
+The A/A noise floor is the 95th percentile of absolute bootstrap reductions in the A/A pairs. A result needs a complete initial batch, matching outputs, acceptable host load, before making a verdict. Improvement verdicts also require a nominal interval half-width of at most five percentage points. Each measured decision records whether it met that precision target. At each batch:
 
 | Verdict | Rule |
 | --- | --- |
-| REGRESSION | The adjusted upper bound is below the negative noise floor. |
-| NOT_DETECTABLE | The adjusted interval overlaps the noise band, the nominal interval remains too wide at the stopping point, the host is noisy, or verification fails. |
+| REGRESSION | The adjusted upper bound is below the negative noise floor, even when the nominal interval misses the precision target. |
+| NOT_DETECTABLE | The adjusted interval overlaps the noise band, an improvement candidate misses the precision target, the host is noisy, or verification fails. |
 | OVERSTATED | The adjusted interval clears the positive noise floor and its upper bound is below the advertised reduction by more than three percentage points. |
-| CONFIRMED | The adjusted interval clears the positive noise floor and reaches or exceeds the advertised reduction within the claim tolerance. |
+| MAGNITUDE_UNRESOLVED | The adjusted interval clears the positive noise floor and straddles the advertised reduction minus the three-point tolerance. |
+| CONFIRMED | The adjusted lower bound clears the positive noise floor and is at or above the advertised reduction minus the three-point tolerance. |
 
-The local collector starts with ten A/B pairs and adds ten at a time until a verdict is measurable, the wall-clock budget expires, or the pair limit is reached. The live planner can stop early with an inconclusive report. The minimum detectable effect estimate adds the A/A floor to the adjusted interval radius. Additional pairs are projected using square-root scaling at the current dispersion. If the effect is within the floor, the projection asks how many pairs would separate the advertised effect from the noise band. The projection splits the remaining margin between the A/B interval and the A/A uncertainty, preserves the observed A/A bias as a floor, and returns additional counts for both. The estimate is unavailable when the target lies below that floor or the pilot was invalid.
+The local collector starts with ten A/B pairs and adds ten at a time until direction and claim verdict are resolved, the wall-clock budget expires, or the pair limit is reached. The live planner can stop early with an inconclusive report. The minimum detectable effect estimate adds the A/A floor to the adjusted interval radius. Additional pairs are projected using square-root scaling at the current dispersion. If the effect is within the floor, the projection asks how many pairs would separate the advertised effect from the noise band. The projection splits the remaining margin between the A/B interval and the A/A uncertainty, preserves the observed A/A bias as a floor, and returns additional counts for both. The estimate is unavailable when the target lies below that floor or the pilot was invalid.
 
-The two-pair diagnostic enumerates all two-pair subsets and compares their optimistic point verdict with the full interval verdict. Its conditional bootstrap interval resamples complete pairs while holding the full verdict and A/A threshold fixed. The overall figure weights each case equally. It describes sensitivity within this evidence set. An A/B fixed-budget comparison uses one hundred pairs per measured case and excludes the A/A controls from both totals.
+The two-pair diagnostic enumerates all two-pair subsets and compares their optimistic point verdict with the full interval verdict. For this comparison, full-sample MAGNITUDE_UNRESOLVED counts as CONFIRMED because a point cannot straddle the claim threshold. Its conditional bootstrap interval resamples complete pairs while holding the full verdict and A/A threshold fixed. The overall figure weights each case equally. It describes sensitivity within this evidence set. An A/B fixed-budget comparison uses one hundred pairs per measured case and excludes the A/A controls from both totals.
 
 ## Routing evaluation
 

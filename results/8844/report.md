@@ -2,7 +2,7 @@
 
 Simplifying _build_paths_from_predecessors - 10% faster — 4.24 ms to 3.77 ms for All shortest paths between opposite corners of an 8×8 grid
 
-**CONFIRMED**. the adjusted interval clears the measured A/A noise floor.
+**MAGNITUDE_UNRESOLVED**. speedup detected, but the decision interval does not establish the claimed size.
 
 Measured +8.0% with 95% interval [+6.7%, +8.9%]. Collected 10 A/B pairs and 10 A/A pairs.
 

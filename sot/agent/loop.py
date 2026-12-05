@@ -11,6 +11,7 @@ import httpx
 from sot.agent.policy import Blocked
 from sot.agent.tools import Tools, schemas
 from sot.bench.runner import BenchmarkError, decide_raw
+from sot.bench.stats import INCONCLUSIVE_VERDICTS
 from sot.claim.extract import extract
 from sot.claim.route import catalog, query_for, route
 from sot.io import read_json, write_json
@@ -129,7 +130,7 @@ class LiveAudit:
     def render_report(self):
         raw = self.session.raw()
         if not raw["stop_reason"]:
-            if self.decision["verdict"] != "NOT_DETECTABLE":
+            if self.decision["verdict"] not in INCONCLUSIVE_VERDICTS:
                 raw["stop_reason"] = "decisive"
             elif len(raw["ab"]) == self.max_pairs:
                 raw["stop_reason"] = "pair_budget"
@@ -167,7 +168,7 @@ class LiveAudit:
         if not session.reason and monotonic() >= session.deadline:
             session.reason = "wall_budget"
         if self.decision:
-            if self.decision["verdict"] == "NOT_DETECTABLE" and not session.reason:
+            if self.decision["verdict"] in INCONCLUSIVE_VERDICTS and not session.reason:
                 if len(session.ab) < self.max_pairs:
                     return ["run_ab", "render_report"]
             return ["render_report"]
